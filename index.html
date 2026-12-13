@@ -4538,6 +4538,9 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
 
   var STORE_KEY = 'gd3z_v1';
   var VIDEO_LINKS_KEY = 'gd3z_video_links_v1';
+  var API_BASE = '';
+  var AUTH_KEY = 'gd3z_auth_v1';
+  var account = loadAccount();
   var APP_VERSION = '1.4.0';
   var DEFAULT_EXAM_DATE = '2027-01-09';
   var DAILY_TARGET = 30;
@@ -5382,6 +5385,36 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     scrollTop: false,
     scrollFeedback: false
   };
+
+  function loadAccount() {
+    try {
+      var raw = window.localStorage.getItem(AUTH_KEY);
+      return raw ? JSON.parse(raw) : { token: null, user: null };
+    } catch (e) { return { token: null, user: null }; }
+  }
+
+  function saveAccount(next) {
+    account = next || { token: null, user: null };
+    try {
+      if (account.token) window.localStorage.setItem(AUTH_KEY, JSON.stringify(account));
+      else window.localStorage.removeItem(AUTH_KEY);
+    } catch (e) { /* ignore */ }
+  }
+
+  async function apiFetch(path, options) {
+    var opts = options || {};
+    var headers = Object.assign({ 'Content-Type': 'application/json' }, opts.headers || {});
+    if (account.token) headers.Authorization = 'Bearer ' + account.token;
+    var resp = await fetch(API_BASE + path, {
+      method: opts.method || 'GET',
+      headers: headers,
+      body: opts.body ? JSON.stringify(opts.body) : undefined
+    });
+    var data = null;
+    try { data = await resp.json(); } catch (e) { data = null; }
+    if (!resp.ok) { throw new Error((data && data.error) || '请求失败'); }
+    return data;
+  }
 
   function testStorage() {
     try {
@@ -6911,9 +6944,14 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       + icon('chevron')
       + '</button>'
       + '<section class="card backup-card">'
-      + '<div class="backup-card-head"><span class="backup-card-icon">' + icon('download') + '</span>'
-      + '<div><b>数据安全</b><p>清理浏览器或换设备前，务必先生成备份码。</p></div></div>'
-      + '<button type="button" class="btn btn-primary btn-block" data-action="backup">生成数据备份码</button>'
+      + '<div class="backup-card-head"><span class="backup-card-icon">' + icon('user') + '</span>'
+      + '<div><b>' + (account.user ? '已登录：' + esc(account.user.displayName) : '可选账号 · 不登录也能使用') + '</b><p>' + (account.user ? '登录后可把本机学习状态备份到云端；未登录时所有记录只保存在本机。' : '注册登录仅用于云端备份和后续小组交流；不采集通讯录、位置或真实身份信息。') + '</p></div></div>'
+      + (account.user
+        ? '<button type="button" class="btn btn-primary btn-block" data-action="cloud-backup">备份学习数据到云端</button>'
+          + '<button type="button" class="link-btn" data-action="cloud-restore">从云端备份恢复' + icon('chevron') + '</button>'
+          + '<button type="button" class="link-btn" data-action="logout">退出登录' + icon('chevron') + '</button>'
+        : '<button type="button" class="btn btn-primary btn-block" data-action="open-auth">登录 / 注册</button>'
+          + '<button type="button" class="link-btn" data-action="backup">先生成本机备份码' + icon('chevron') + '</button>')
       + '<button type="button" class="link-btn" data-action="restore">已有备份码？去恢复' + icon('chevron') + '</button>'
       + '<button type="button" class="link-btn" data-action="video-config">教学视频配置（隐藏入口）' + icon('chevron') + '</button>'
       + '</section>'
@@ -7791,6 +7829,76 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     return JSON.parse(decodeURIComponent(encoded));
   }
 
+  async function doAuth(mode) {
+    var username = String(document.getElementById('auth-username').value || '').trim().toLowerCase();
+    var display = String(document.getElementById('auth-display').value || '').trim();
+    var password = String(document.getElementById('auth-password').value || '');
+    if (!username || !password) return toast('请填写用户名和密码');
+    try {
+      var data = await apiFetch('/api/auth/' + mode, {
+        method: 'POST',
+        body: mode === 'register' ? { username: username, displayName: display, password: password } : { username: username, password: password }
+      });
+      saveAccount({ token: data.token, user: data.user });
+      closeSheet();
+      render();
+      toast(mode === 'register' ? '注册成功，已登录' : '登录成功');
+    } catch (e) {
+      toast(e.message || '登录失败，请稍后再试');
+    }
+  }
+
+  async function cloudBackup() {
+    if (!account.token) return toast('请先登录');
+    try {
+      await apiFetch('/api/backup', { method: 'POST', body: { state: state } });
+      toast('云端备份完成');
+    } catch (e) {
+      toast(e.message || '云端备份失败');
+    }
+  }
+
+  async function cloudRestore() {
+    if (!account.token) return toast('请先登录');
+    try {
+      var data = await apiFetch('/api/backup');
+      if (!data.state) return toast('云端暂无备份');
+      state = sanitizeState(data.state);
+      saveState();
+      closeSheet();
+      render();
+      toast('云端备份已恢复到本机');
+    } catch (e) {
+      toast(e.message || '云端恢复失败');
+    }
+  }
+
+  function openAuthSheet(mode) {
+    var isLogin = mode === 'login';
+    var body = sheetHead(isLogin ? '登录' : '注册')
+      + '<div class="sheet-body">'
+      + '<p class="sheet-note">账号为可选项；不登录仍可完整使用本机刷题、错题和备份码。登录后才会上传本机学习状态备份。</p>'
+      + '<label class="field-label" for="auth-username">用户名（英文、数字或下划线）</label>'
+      + '<input class="field" id="auth-username" type="text" autocomplete="username" placeholder="例如 xiaojing">'
+      + '<label class="field-label" for="auth-display">' + (isLogin ? '昵称（登录页可留空）' : '昵称') + '</label>'
+      + '<input class="field" id="auth-display" type="text" maxlength="24" placeholder="显示在个人资料中的昵称">'
+      + '<label class="field-label" for="auth-password">密码（至少 6 位）</label>'
+      + '<input class="field" id="auth-password" type="password" autocomplete="' + (isLogin ? 'current-password' : 'new-password') + '">'
+      + '<div class="sheet-actions"><button type="button" class="btn btn-primary" data-action="do-auth" data-mode="' + (isLogin ? 'login' : 'register') + '">' + (isLogin ? '登录' : '注册并登录') + '</button><button type="button" class="btn btn-secondary" data-action="close-sheet">取消</button></div>'
+      + '<button type="button" class="link-btn" data-action="open-auth" data-mode="' + (isLogin ? 'register' : 'login') + '">' + (isLogin ? '没有账号？切换到注册' : '已有账号？切换到登录') + '</button>'
+      + '</div>';
+    openSheet(body, isLogin ? '登录' : '注册');
+  }
+
+  function openCloudRestoreSheet() {
+    var body = sheetHead('从云端备份恢复')
+      + '<div class="sheet-body">'
+      + '<p class="sheet-note">云端备份会覆盖当前本机学习数据；请先确认已了解此覆盖规则。</p>'
+      + '<div class="sheet-actions"><button type="button" class="btn btn-primary" data-action="cloud-restore-confirm">确认恢复云端备份</button><button type="button" class="btn btn-secondary" data-action="close-sheet">取消</button></div>'
+      + '</div>';
+    openSheet(body, '云端备份恢复');
+  }
+
   function openBackupSheet() {
     var code = encodeBackupCode();
     var body = sheetHead('数据备份码')
@@ -8140,6 +8248,25 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
         break;
       case 'install-help':
         openInstallSheet();
+        break;
+      case 'open-auth':
+        openAuthSheet(element.getAttribute('data-mode') || 'login');
+        break;
+      case 'do-auth':
+        doAuth(element.getAttribute('data-mode') || 'login');
+        break;
+      case 'logout':
+        saveAccount({ token: null, user: null });
+        render();
+        break;
+      case 'cloud-backup':
+        cloudBackup();
+        break;
+      case 'cloud-restore':
+        openCloudRestoreSheet();
+        break;
+      case 'cloud-restore-confirm':
+        cloudRestore();
         break;
       case 'backup':
         openBackupSheet();
