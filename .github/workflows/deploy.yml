@@ -25,8 +25,7 @@ jobs:
           SITE_URL: https://aka.doubaocdn.com/s/6EdfgrAu22
           SW_URL: https://aka.doubaocdn.com/s/aNGKValODR
         run: |
-          curl -fsSL "$SITE_URL" -o index.html
-          curl -fsSL "$SW_URL" -o sw.js
+          node --input-type=module -e "import fs from 'node:fs'; import https from 'node:https'; const get = (u) => new Promise((resolve, reject) => { https.get(u, (res) => { if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) { res.resume(); return resolve(get(new URL(res.headers.location, u).href)); } const chunks = []; res.on('data', (c) => chunks.push(c)); res.on('end', () => resolve(Buffer.concat(chunks))); res.on('error', reject); }).on('error', reject); }); const [html, sw] = await Promise.all([get(process.env.SITE_URL), get(process.env.SW_URL)]); fs.writeFileSync('index.html', html); fs.writeFileSync('sw.js', sw);"
 
       - name: Commit updated study page
         run: |
