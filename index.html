@@ -4556,7 +4556,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
   var API_BASE = '';
   var AUTH_KEY = 'gd3z_auth_v1';
   var account = loadAccount();
-  var APP_VERSION = '1.5.0';
+  var APP_VERSION = '1.5.1';
   var DEFAULT_EXAM_DATE = '2027-01-09';
   var DAILY_TARGET = 30;
   var DAY_MS = 86400000;
@@ -5447,8 +5447,27 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     return data;
   }
 
-  // 后台检测线上版本号；发现新版本后弹出提示条，由用户手动选择是否更新，不自动刷新。
+  // 后台静默检测新版本；新版本安装完成后，当前不在答题/专注页时自动刷新接管。
   var updateBarDismissed = false;
+  var pendingUpdate = false;
+  var updateReloading = false;
+
+  function reloadToLatest() {
+    if (updateReloading) return;
+    updateReloading = true;
+    location.replace(location.pathname + '?fresh=' + Date.now());
+  }
+
+  function applyPendingUpdate() {
+    if (!pendingUpdate) return;
+    if (ui.route === 'quiz' || ui.route === 'focus' || ui.route === 'lesson') return;
+    reloadToLatest();
+  }
+
+  function markUpdatePending() {
+    pendingUpdate = true;
+    applyPendingUpdate();
+  }
 
   function showUpdateBar(latestVersion) {
     if (updateBarDismissed || document.getElementById('update-bar')) return;
@@ -5477,7 +5496,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
         .then(function (resp) { return resp.text(); })
         .then(function (html) {
           var match = html.match(/APP_VERSION = '([^']+)'/);
-          if (match && match[1] !== APP_VERSION) showUpdateBar(match[1]);
+          if (match && match[1] !== APP_VERSION) markUpdatePending();
         })
         .catch(function () { /* 网络异常时静默跳过 */ });
     } catch (e) { /* 忽略版本检测异常 */ }
@@ -7414,6 +7433,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
         try { fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (e) { fb.scrollIntoView(); }
       });
     }
+    applyPendingUpdate();
   }
 
   /* ---------- 业务动作 ---------- */
@@ -8564,10 +8584,14 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
         var newWorker = registration.installing;
         if (!newWorker) return;
         newWorker.addEventListener('statechange', function () {
-          /* 新版本缓存后台安装完成，等待用户在提示条点击「立即更新」后再接管，不自动刷新 */
+          if (newWorker.state === 'installed' || newWorker.state === 'activated') markUpdatePending();
         });
       });
     }
+
+    sw.addEventListener('controllerchange', function () {
+      markUpdatePending();
+    });
 
     try {
       sw.register('./sw.js', { scope: './' }).then(watchRegistration).catch(function () {
