@@ -22,7 +22,7 @@ jobs:
 
       - name: Download built index.html and service worker
         env:
-          SITE_URL: https://aka.doubaocdn.com/s/uSDV5jANve
+          SITE_URL: https://aka.doubaocdn.com/s/AbaOSsMUBw
           SW_URL: https://aka.doubaocdn.com/s/3vxPkWtc31
         run: |
           curl -fsSL "$SITE_URL" -o index.html
@@ -37,5 +37,5 @@ jobs:
             echo "No page change to commit."
             exit 0
           fi
-          git commit -m "feat: deploy v1.4.1 study site with optional account login and cloud backup entry"
+          git commit -m "feat: deploy v1.4.1 study site with phone login and cloud backup entry"
           git push
