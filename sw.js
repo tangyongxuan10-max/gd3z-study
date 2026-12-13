@@ -8,7 +8,7 @@
  */
 'use strict';
 
-const CACHE_NAME = 'gd3z-study-v1.4.1';
+const CACHE_NAME = 'gd3z-study-v1.4.2';
 const CACHE_PREFIX = 'gd3z-study-';
 const APP_SHELL = [
   './',
