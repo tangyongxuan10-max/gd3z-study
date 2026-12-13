@@ -700,6 +700,11 @@ svg {
   padding: 10px;
 }
 
+.recommend-card {
+  margin-top: 12px;
+  border-left: 3px solid var(--brand);
+}
+
 .plan-list {
   display: grid;
   gap: 2px;
@@ -4551,7 +4556,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
   var API_BASE = '';
   var AUTH_KEY = 'gd3z_auth_v1';
   var account = loadAccount();
-  var APP_VERSION = '1.4.5';
+  var APP_VERSION = '1.5.0';
   var DEFAULT_EXAM_DATE = '2027-01-09';
   var DAILY_TARGET = 30;
   var DAY_MS = 86400000;
@@ -4573,7 +4578,8 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     wrong: '错题复习',
     review: '单题重做',
     micro: '微任务',
-    'topic-wrong': '专题错题'
+    'topic-wrong': '专题错题',
+    recommend: '今日推荐'
   };
   var LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
   var MICRO_FULL_TARGET = 4;
@@ -4602,6 +4608,8 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     { key: 'method', label: '方法不熟', tip: '把解析里的第一步抄下来，照着重做一遍。' },
     { key: 'time', label: '时间紧张', tip: '先做会做的，别在一道题上停太久。' }
   ];
+  var WRONG_INTERVALS = [0, 86400000, 3 * 86400000, 7 * 86400000];
+
   var THINK_MODEL = {
     observe: { label: '观察审题', tag: '观察与提取', method: '先圈出题干条件、限制词和提问对象，把信息分成已知、未知和要求。', question: '题目给了什么条件？最后要我判断什么？' },
     model: { label: '模型推理', tag: '概念与方法', method: '调用对应定义、公式、句型或文本结构，先确定适用范围，再按步骤推理。', question: '这道题属于哪一类？应该用哪个概念、公式或句型？' },
@@ -5149,7 +5157,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     if (!MODE_LABELS[mode]) return null;
     var subject = raw.subject;
     if (subject !== 'all' && SUBJECT_KEYS.indexOf(subject) === -1) return null;
-    if (subject === 'all' && mode !== 'wrong' && mode !== 'review' && mode !== 'micro') return null;
+    if (subject === 'all' && mode !== 'wrong' && mode !== 'review' && mode !== 'micro' && mode !== 'recommend') return null;
     if (mode === 'micro' && subject !== 'all') return null;
     if (!Array.isArray(raw.ids)) return null;
     var ids = [];
@@ -5359,10 +5367,15 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
         var lastChoice = -1;
         var n = Number(w.lastChoice);
         if (n === Math.floor(n) && n >= 0 && n < q.options.length) lastChoice = n;
+        var level = Math.max(0, Math.min(2, toNum(w.level, 0)));
+        var reasonKey = ERROR_TAGS.some(function (tag) { return tag.key === w.reason; }) ? w.reason : null;
         s.wrong[id] = {
           times: Math.max(1, toNum(w.times, 1)),
           lastAt: toNum(w.lastAt, Date.now()) || Date.now(),
-          lastChoice: lastChoice
+          lastChoice: lastChoice,
+          level: level,
+          dueAt: toNum(w.dueAt, 0) || (toNum(w.lastAt, Date.now()) || Date.now()),
+          reason: reasonKey
         };
       });
     }
@@ -5611,13 +5624,35 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     return Math.round(state.totals.correct / state.totals.answered * 100);
   }
 
+  function wrongDueAt(rec) {
+    return toNum(rec && rec.dueAt, 0) || toNum(rec && rec.lastAt, 0) || Date.now();
+  }
+
+  function dueWrongIds(subject) {
+    var now = Date.now();
+    return Object.keys(state.wrong).filter(function (id) {
+      var q = BANK_MAP[id];
+      if (!q) return false;
+      if (subject && q.subject !== subject) return false;
+      return wrongDueAt(state.wrong[id]) <= now;
+    }).sort(function (a, b) {
+      return wrongDueAt(state.wrong[a]) - wrongDueAt(state.wrong[b]);
+    });
+  }
+
   function wrongIds(subject) {
+    var now = Date.now();
     return Object.keys(state.wrong).filter(function (id) {
       var q = BANK_MAP[id];
       if (!q) return false;
       return !subject || q.subject === subject;
     }).sort(function (a, b) {
-      return (state.wrong[b].lastAt || 0) - (state.wrong[a].lastAt || 0);
+      var adue = wrongDueAt(state.wrong[a]);
+      var bdue = wrongDueAt(state.wrong[b]);
+      var aDue = adue <= now ? 0 : 1;
+      var bDue = bdue <= now ? 0 : 1;
+      if (aDue !== bDue) return aDue - bDue;
+      return adue - bdue;
     });
   }
 
@@ -6211,6 +6246,18 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     return Math.max(0, active.startedAt + active.minutes * 60000 - Date.now());
   }
 
+  function recommendHomeHTML() {
+    var dueCount = dueWrongIds(null).length;
+    var wrongTotal = Object.keys(state.wrong).length;
+    var ids = recommendIds();
+    var desc = dueCount ? '到期错题 ' + dueCount + ' 道优先复习' : (wrongTotal ? '错题 ' + wrongTotal + ' 道，按节奏安排复习' : '根据薄弱点自动组队');
+    return '<section class="plan-card recommend-card">'
+      + '<div class="plan-head"><b>' + icon('target') + '今日推荐练习</b><small>' + esc(desc) + '</small></div>'
+      + '<p class="plan-desc">先复习到期错题，再补入未练和正确率偏低的题目，每组 10 题。</p>'
+      + '<button type="button" class="btn btn-primary btn-block" data-action="start-recommend">' + icon('refresh') + '开始推荐组 · ' + ids.length + ' 题</button>'
+      + '</section>';
+  }
+
   function focusEntryHTML() {
     var active = state.focus.active;
     var minutes = active ? Math.max(1, Math.ceil(focusRemainingMs() / 60000)) : 25;
@@ -6515,6 +6562,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       + '<main class="main home-main">'
       + notice
       + todayPlanHTML(goal)
+      + recommendHomeHTML()
       + focusEntryHTML()
       + '<section class="section">'
       + '<div class="section-head"><h2>科目练习</h2><span class="section-hint">共 ' + BANK.length + ' 道原创题</span></div>'
@@ -6841,13 +6889,15 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       }
     }
 
-    var ids = wrongIds(null);
+    var due = dueWrongIds(null);
+    var upcoming = wrongIds(null).filter(function (id) { return due.indexOf(id) === -1; });
+    var ids = due.concat(upcoming).slice(0, 5);
     if (!ids.length) {
       state.wrong_daily = null;
       return null;
     }
     var pairs = [];
-    ids.slice(0, 5).forEach(function (originalId) {
+    ids.forEach(function (originalId) {
       var variant = variantFor(originalId);
       if (!variant) return;
       if (pairs.some(function (pair) { return pair.variantId === variant.id; })) return;
@@ -6897,13 +6947,17 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
         + '<span class="wrong-daily-icon">' + icon('flag') + '</span>'
         + '<div><b>今天只处理 ' + Math.min(5, count) + ' 道</b><p>做对变式题，原错题会立刻移出；做错才留下。</p></div>'
         + '</section>'
-        + '<section class="section"><div class="section-head"><h2>待复习错题</h2><span class="section-hint">按最近出错排序</span></div><div class="wrong-list">' + ids.map(function (id) {
+        + '<section class="section"><div class="section-head"><h2>待复习错题</h2><span class="section-hint">到期错题优先</span></div><div class="wrong-list">' + ids.map(function (id) {
         var q = BANK_MAP[id];
         var rec = state.wrong[id];
+        var tagLabel = '';
+        ERROR_TAGS.forEach(function (tag) { if (tag.key === rec.reason) tagLabel = tag.label; });
+        var dueText = wrongDueAt(rec) <= Date.now() ? '待复习' : formatWhen(rec.dueAt);
+        var reasonHTML = tagLabel ? '<span class="pill">' + esc(tagLabel) + '</span>' : '';
         return '<button type="button" class="wrong-item" data-action="view-wrong" data-id="' + esc(id) + '">'
-          + '<span class="wrong-top"><span class="pill tone-' + q.subject + '">' + SUBJECTS[q.subject].name + '</span><span class="pill">' + esc(q.topic) + '</span><span class="wrong-times">错 ' + rec.times + ' 次</span></span>'
+          + '<span class="wrong-top"><span class="pill tone-' + q.subject + '">' + SUBJECTS[q.subject].name + '</span><span class="pill">' + esc(q.topic) + '</span>' + reasonHTML + '<span class="wrong-times">错 ' + rec.times + ' 次 · ' + esc(dueText) + '</span></span>'
           + '<span class="wrong-stem">' + esc(q.stem) + '</span>'
-          + '<span class="wrong-foot"><span>最近 ' + formatWhen(rec.lastAt) + '</span><span>查看解析' + icon('chevron') + '</span></span>'
+          + '<span class="wrong-foot"><span>复习等级 ' + ((rec.level || 0) + 1) + '</span><span>查看解析' + icon('chevron') + '</span></span>'
           + '</button>';
       }).join('') + '</div>'
         + '<button type="button" class="btn btn-primary btn-block review-start" data-action="start-wrong-daily">' + icon('play') + '开始今日消灭 · ' + (daily ? daily.pairs.length : 0) + ' 题</button>'
@@ -7078,14 +7132,24 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       + '</section>';
   }
 
-  function renderFeedback(q, picked) {
+  function renderFeedback(q, picked, session) {
     var ok = picked === q.answer;
     var html = '<div class="feedback ' + (ok ? 'ok' : 'bad') + '" aria-live="polite">';
     html += '<div class="feedback-title">' + icon(ok ? 'checkCircle' : 'closeCircle') + (ok ? '答对了' : '答错了，正确答案是 ' + letter(q.answer)) + '</div>';
     if (!ok) {
       html += '<p><b>你的选择：</b>' + letter(picked) + '. ' + esc(q.options[picked] || '') + '</p>';
     }
-    html += '<p class="explain"><b>解析：</b>' + escLines(q.explanation || '回顾相关知识点。') + (ok ? '' : '<br>本题已收进错题本，连续答对 2 次后移出。') + '</p>';
+    html += '<p class="explain"><b>解析：</b>' + escLines(q.explanation || '回顾相关知识点。') + (ok ? '' : '<br>本题已收进错题本，按间隔重复安排复习。') + '</p>';
+    if (!ok) {
+      var wrongId = session && session.mode === 'wrong' && session.originMap ? (session.originMap[q.id] || q.id) : q.id;
+      var current = state.wrong[wrongId] && state.wrong[wrongId].reason;
+      html += '<div class="error-tags" data-error-id="' + esc(wrongId) + '">'
+        + '<span class="error-tags-title">这次更像哪种原因？</span>'
+        + ERROR_TAGS.map(function (tag) {
+          return '<button type="button" class="error-chip' + (current === tag.key ? ' selected' : '') + '" data-action="mark-error" data-tag="' + tag.key + '">' + esc(tag.label) + '</button>';
+        }).join('')
+        + '</div>';
+    }
     return html + '</div>';
   }
 
@@ -7240,11 +7304,11 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       + '<div class="quiz-progress"><i style="width:' + progress + '%"></i></div>'
       + '</header>'
       + '<main class="quiz-main">'
-      + '<div class="q-meta"><span class="pill tone-' + q.subject + '">' + SUBJECTS[q.subject].name + '</span><span class="pill">' + esc(q.topic) + '</span><span class="pill">第 ' + (s.idx + 1) + ' 题</span></div>'
+      + '<div class="q-meta"><span class="pill tone-' + q.subject + '">' + SUBJECTS[q.subject].name + '</span><span class="pill">' + esc(q.topic) + '</span><span class="pill">' + MASTERY_LABELS[masteryState(q)] + '</span><span class="pill">第 ' + (s.idx + 1) + ' 题</span></div>'
       + '<p class="q-stem">' + escLines(q.stem) + '</p>'
       + thinkModelCard(q)
       + renderOptions(q, picked)
-      + (hasPicked ? renderFeedback(q, picked) : '')
+      + (hasPicked ? renderFeedback(q, picked, s) : '')
       + '<div class="quiz-actions">' + (hasPicked ? '<button type="button" class="btn btn-primary btn-block" data-action="quiz-next">' + (isLast ? '查看结果' : '下一题') + icon('chevron') + '</button>' : '') + '</div>'
       + (hasPicked ? '' : '<p class="quiz-tip">点击选项提交答案 · 答错自动收进错题本</p>')
       + '</main>';
@@ -7378,15 +7442,9 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     render();
   }
 
-  function markMicroError(element) {
-    if (!element) return;
-    var tag = element.getAttribute('data-tag');
-    var found = null;
-    ERROR_TAGS.forEach(function (item) {
-      if (item.key === tag) found = item;
-    });
-    if (!found) return;
-    state.error_stats[tag] = (state.error_stats[tag] || 0) + 1;
+  function selectErrorTag(element, found, recordId) {
+    state.error_stats[found.key] = (state.error_stats[found.key] || 0) + 1;
+    if (recordId && state.wrong[recordId]) state.wrong[recordId].reason = found.key;
     saveState();
     var wrap = element.closest ? element.closest('.error-tags') : null;
     if (wrap) {
@@ -7398,6 +7456,30 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       }
     }
     toast('已记录：' + found.label);
+  }
+
+  function markMicroError(element) {
+    if (!element) return;
+    var tag = element.getAttribute('data-tag');
+    var found = null;
+    ERROR_TAGS.forEach(function (item) {
+      if (item.key === tag) found = item;
+    });
+    if (!found) return;
+    selectErrorTag(element, found, null);
+  }
+
+  function markErrorReason(element) {
+    if (!element) return;
+    var tag = element.getAttribute('data-tag');
+    var found = null;
+    ERROR_TAGS.forEach(function (item) {
+      if (item.key === tag) found = item;
+    });
+    if (!found) return;
+    var wrap = element.closest ? element.closest('.error-tags') : null;
+    var recordId = wrap && wrap.getAttribute('data-error-id');
+    selectErrorTag(element, found, recordId);
   }
 
   function startToday() {
@@ -7466,6 +7548,39 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     render();
   }
 
+  var MASTERY_LABELS = {
+    new: '未学习',
+    learning: '学习中',
+    review: '错题复习',
+    mastered: '已掌握'
+  };
+
+  function masteryState(q) {
+    var p = state.perQuestion[q.id];
+    if (state.wrong[q.id]) return 'review';
+    if (!p || !p.a) return 'new';
+    if (p.streak >= 2) return 'mastered';
+    return 'learning';
+  }
+
+  function questionWeakness(q) {
+    var p = state.perQuestion[q.id];
+    if (!p || !p.a) return 0.5;
+    return p.c / Math.max(1, p.a);
+  }
+
+  function recommendIds() {
+    var ids = dueWrongIds(null).slice(0, 5);
+    var pool = BANK.filter(function (q) { return !state.wrong[q.id] && ids.indexOf(q.id) === -1; });
+    pool.sort(function (a, b) {
+      return questionWeakness(a) - questionWeakness(b) || Math.random() - 0.5;
+    });
+    pool.forEach(function (q) {
+      if (ids.length < 10) ids.push(q.id);
+    });
+    return ids;
+  }
+
   function startQuiz(subject, mode, topic) {
     if (!BANK.length) {
       toast('题库未能加载，暂时无法练习');
@@ -7482,6 +7597,21 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
 
     if (mode === 'wrong') {
       startWrongDaily();
+      return;
+    }
+    if (mode === 'recommend') {
+      ids = recommendIds();
+      if (!ids.length) { toast('暂时没有可用题目'); return; }
+      startSession({
+        subject: 'all',
+        mode: 'recommend',
+        topic: '',
+        ids: ids,
+        idx: 0,
+        picks: {},
+        startedAt: Date.now(),
+        nextCursor: null
+      });
       return;
     }
     if (mode === 'topic-wrong') {
@@ -7600,17 +7730,37 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     if (correct) state.totals.correct += 1;
 
     var removed = false;
+    var now = Date.now();
     if (!correct) {
       var wrongId = originId || q.id;
       var old = state.wrong[wrongId];
       state.wrong[wrongId] = {
         times: (old ? old.times : 0) + 1,
-        lastAt: Date.now(),
+        lastAt: now,
         lastChoice: selected,
-        lastVariant: originId ? q.id : ''
+        lastVariant: originId ? q.id : '',
+        level: 0,
+        dueAt: now,
+        reason: old && old.reason ? old.reason : null
       };
     } else if (originId) {
-      delete state.wrong[originId];
+      var oldRec = state.wrong[originId];
+      if (oldRec) {
+        var nextLevel = (oldRec.level || 0) + 1;
+        if (nextLevel >= 3) {
+          delete state.wrong[originId];
+        } else {
+          state.wrong[originId] = {
+            times: oldRec.times,
+            lastAt: oldRec.lastAt,
+            lastChoice: oldRec.lastChoice,
+            lastVariant: oldRec.lastVariant || '',
+            level: nextLevel,
+            dueAt: now + WRONG_INTERVALS[nextLevel],
+            reason: oldRec.reason || null
+          };
+        }
+      }
       if (state.wrong_daily && state.wrong_daily.date === todayKey() && state.wrong_daily.cleared.indexOf(originId) === -1) {
         state.wrong_daily.cleared.push(originId);
       }
@@ -8168,6 +8318,9 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       case 'start-today':
         startToday();
         break;
+      case 'start-recommend':
+        startQuiz('all', 'recommend');
+        break;
       case 'start-micro':
         startMicroSession();
         break;
@@ -8179,6 +8332,9 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
         break;
       case 'micro-error':
         markMicroError(element);
+        break;
+      case 'mark-error':
+        markErrorReason(element);
         break;
       case 'scroll-micro':
         scrollToPlan();
