@@ -4540,10 +4540,12 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
 
   var STORE_KEY = 'gd3z_v1';
   var VIDEO_LINKS_KEY = 'gd3z_video_links_v1';
+  // 后端部署到 Render 后填入服务地址，例如：https://gd3z-study-server.onrender.com
+  // 留空时账号与云端备份不可用，离线刷题、错题和本机备份码不受影响。
   var API_BASE = '';
   var AUTH_KEY = 'gd3z_auth_v1';
   var account = loadAccount();
-  var APP_VERSION = '1.4.2';
+  var APP_VERSION = '1.4.3';
   var DEFAULT_EXAM_DATE = '2027-01-09';
   var DAILY_TARGET = 30;
   var DAY_MS = 86400000;
@@ -8365,99 +8367,43 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
   /* ---------- Service Worker 更新提示 ---------- */
 
   function initServiceWorkerUpdatePrompt() {
-    if (window.__STANDALONE__ === true || window._STANDALONE__ === true) return;
     if (!('serviceWorker' in window.navigator)) return;
     if (!/^https?:$/.test(window.location.protocol)) return;
 
     var sw = window.navigator.serviceWorker;
-    var isRefreshing = false;
-    var isReloading = false;
+    var reloading = false;
 
+    // 新版本 Service Worker 接管后自动重载一次，不再弹出手动刷新提示。
     sw.addEventListener('controllerchange', function () {
-      if (!isRefreshing || isReloading) return;
-      isReloading = true;
-      isRefreshing = false;
+      if (reloading) return;
+      reloading = true;
       window.location.reload();
     });
 
-    function showUpdateToast(worker) {
-      if (document.getElementById('sw-update-toast')) return;
-
-      var toast = document.createElement('div');
-      toast.id = 'sw-update-toast';
-      toast.setAttribute('role', 'status');
-      toast.setAttribute('aria-live', 'polite');
-      toast.style.cssText =
-        'position:fixed;bottom:calc(60px + env(safe-area-inset-bottom, 0px));' +
-        'left:50%;transform:translateX(-50%);background:#123f33;color:#ffffff;' +
-        'padding:12px 16px;border-radius:12px;display:flex;align-items:center;' +
-        'gap:12px;z-index:9999;font-size:14px;line-height:1.4;' +
-        'box-shadow:0 6px 20px rgba(0,0,0,0.24);width:calc(100% - 32px);' +
-        'max-width:420px;box-sizing:border-box;';
-      toast.innerHTML =
-        '<span style="flex:1;min-width:0;">发现新版本，请刷新以获取最新内容</span>' +
-        '<button type="button" id="sw-refresh-btn" style="flex:0 0 auto;' +
-        'background:#d7b97a;color:#123f33;border:none;padding:7px 14px;' +
-        'border-radius:8px;font-size:14px;font-weight:700;cursor:pointer;' +
-        'white-space:nowrap;touch-action:manipulation;' +
-        '-webkit-tap-highlight-color:transparent;">刷新</button>';
-      document.body.appendChild(toast);
-
-      var btn = document.getElementById('sw-refresh-btn');
-      if (!btn) return;
-      btn.addEventListener('click', function () {
-        if (isRefreshing) return;
-        isRefreshing = true;
-        var label = toast.querySelector('span');
-        var fallback = null;
-        btn.disabled = true;
-        btn.textContent = '等待接管';
-        try {
-          if (worker) worker.postMessage({ type: 'SKIP_WAITING' });
-        } catch (e) {
-          label.textContent = '更新已下载，请完全关闭 App 后重新打开';
-        }
-        fallback = window.setTimeout(function () {
-          if (isRefreshing && !isReloading) {
-            label.textContent = '更新已下载，请完全关闭 App 后重新打开';
-            btn.textContent = '关闭';
-            btn.disabled = false;
-            btn.onclick = function () {
-              if (toast.parentNode) toast.parentNode.removeChild(toast);
-            };
-          }
-        }, 4000);
-        toast.__updateFallback = fallback;
-      });
+    function activateNewWorker(worker) {
+      if (!worker) return;
+      if (sw.controller) worker.postMessage({ type: 'SKIP_WAITING' });
     }
 
     function watchRegistration(registration) {
       if (!registration) return;
-      if (registration.waiting && sw.controller) showUpdateToast(registration.waiting);
-
+      if (registration.waiting) activateNewWorker(registration.waiting);
       registration.addEventListener('updatefound', function () {
         var newWorker = registration.installing;
         if (!newWorker) return;
         newWorker.addEventListener('statechange', function () {
-          if (newWorker.state === 'installed' && sw.controller) {
-            showUpdateToast(newWorker);
-          }
+          if (newWorker.state === 'installed') activateNewWorker(newWorker);
         });
       });
     }
 
-    function register() {
-      try {
-        sw.register('./sw.js', { scope: './' }).then(watchRegistration).catch(function () {
-          /* 注册失败不影响主功能 */
-        });
-      } catch (e) {
-        /* 忽略，离线缓存为增强能力 */
-      }
+    try {
+      sw.register('./sw.js', { scope: './' }).then(watchRegistration).catch(function () {
+        /* 注册失败不影响主功能 */
+      });
+    } catch (e) {
+      /* 忽略，离线缓存为增强能力 */
     }
-
-    if (document.readyState === 'complete') register();
-    else window.addEventListener('load', register, { once: true });
   }
 
   /* ---------- 启动 ---------- */
