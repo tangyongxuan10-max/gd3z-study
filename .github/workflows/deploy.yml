@@ -22,7 +22,7 @@ jobs:
 
       - name: Download built index.html and service worker
         env:
-          SITE_URL: https://aka.doubaocdn.com/s/VUgOJTsPsw
+          SITE_URL: https://aka.doubaocdn.com/s/uSDV5jANve
           SW_URL: https://aka.doubaocdn.com/s/HzgEcVBDbL
         run: |
           curl -fsSL "$SITE_URL" -o index.html
