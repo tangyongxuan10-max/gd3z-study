@@ -22,7 +22,7 @@ jobs:
 
       - name: Download built index.html
         env:
-          SITE_URL: https://aka.doubaocdn.com/s/DsvGmEzDLv
+          SITE_URL: https://aka.doubaocdn.com/s/qecp4BOrLZ
         run: |
           curl -fsSL "$SITE_URL" -o index.html
 
@@ -35,5 +35,5 @@ jobs:
             echo "No page change to commit."
             exit 0
           fi
-          git commit -m "feat: deploy reordered practice modes"
+          git commit -m "feat: polish v1.3.1 practice experience"
           git push
