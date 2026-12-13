@@ -4513,7 +4513,7 @@ textarea.field-code {
 }
 
 </style>
-<style>.topic-row{display:flex;gap:8px;margin-top:8px}.topic-chip{flex:1 1 auto;min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:6px;text-align:left;cursor:pointer;transition:opacity .12s ease,transform .12s ease}.topic-chip.topic-wrong{flex:0 0 92px;justify-content:center}.topic-chip:active{opacity:.72;transform:scale(.97)}.mode-card{transition:transform .15s ease,box-shadow .15s ease}.mode-card:hover{box-shadow:var(--shadow-sm)}.segmented button{transition:opacity .12s ease,background .15s ease}.segmented button:active{opacity:.8}.btn{transition:transform .12s ease,box-shadow .15s ease}</style></head>
+<style>.topic-row{display:flex;gap:8px;margin-top:8px}.topic-chip{flex:1 1 auto;min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:6px;text-align:left;cursor:pointer;transition:opacity .12s ease,transform .12s ease}.topic-chip.topic-wrong{flex:0 0 92px;justify-content:center}.topic-chip:active{opacity:.72;transform:scale(.97)}.mode-card{transition:transform .15s ease,box-shadow .15s ease}.mode-card:hover{box-shadow:var(--shadow-sm)}.segmented button{transition:opacity .12s ease,background .15s ease}.segmented button:active{opacity:.8}.btn{transition:transform .12s ease,box-shadow .15s ease}.mode-card:focus-visible,.topic-chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}.mode-card[disabled]:active,.topic-chip[disabled]:active{transform:none}@media (prefers-reduced-motion:reduce){.topic-chip,.mode-card,.segmented button,.btn{transition:none;transform:none!important}}</style></head>
 <body>
 <div class="status-underlay" aria-hidden="true"></div>
 <div id="app" class="app"></div>
@@ -4536,7 +4536,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
 
   var STORE_KEY = 'gd3z_v1';
   var VIDEO_LINKS_KEY = 'gd3z_video_links_v1';
-  var APP_VERSION = '1.0.0';
+  var APP_VERSION = '1.3.1';
   var DEFAULT_EXAM_DATE = '2027-01-09';
   var DAILY_TARGET = 30;
   var DAY_MS = 86400000;
@@ -6902,7 +6902,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       + meMenuRow('clear-data', 'trash', '清空学习数据', '仅清除本机浏览器中的记录', true)
       + meMenuRow('about', 'info', '关于本应用', '版本 ' + APP_VERSION + ' · 纯离线')
       + '</section>'
-      + '<p class="meta-footer"><b>3+证书学习 · v' + APP_VERSION + '</b><br>原创示例题库 · 数据仅保存在本机</p>'
+      + '<p class="meta-footer"><b>3+证书学习 · v' + APP_VERSION + '</b><br>281 道示例练习题 · 学习数据仅保存在本机</p>'
       + '</main>'
       + tabbar('me');
   }
@@ -7765,7 +7765,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     var body = sheetHead('关于本应用')
       + '<div class="sheet-badge">' + icon('info') + '版本 ' + APP_VERSION + '</div>'
       + '<div class="sheet-body">'
-      + '<p class="sheet-note">面向广东高职高考（3+证书）的轻量学习系统，语文、数学、英语各 32 道原创示例题，含顺序练习、随机练习、错题本、今日计划和考试倒计时。</p>'
+      + '<p class="sheet-note">面向广东高职高考（3+证书）的轻量学习系统，语文、数学、英语共 281 道示例练习题，含顺序练习、随机练习、专项练习、错题本、今日计划和考试倒计时。</p>'
       + '<p class="sheet-note">纯静态页面，无账号、无后端、无广告，也不会把你的数据发到任何服务器。全部进度保存在本机浏览器 localStorage 中。</p>'
       + '<p class="sheet-note">清除浏览器网站数据或更换设备前，请先使用「备份学习数据」复制 JSON。考试日期仅为个人提醒，具体安排以教育考试院公告为准。</p>'
       + '<div class="sheet-actions"><button type="button" class="btn btn-secondary" data-action="close-sheet">关闭</button></div>'
