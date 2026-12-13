@@ -22,8 +22,8 @@ jobs:
 
       - name: Download built index.html and service worker
         env:
-          SITE_URL: https://aka.doubaocdn.com/s/JOhRhImX1q
-          SW_URL: https://aka.doubaocdn.com/s/Y9GxnSQRSF
+          SITE_URL: https://aka.doubaocdn.com/s/6EdfgrAu22
+          SW_URL: https://aka.doubaocdn.com/s/aNGKValODR
         run: |
           curl -fsSL "$SITE_URL" -o index.html
           curl -fsSL "$SW_URL" -o sw.js
@@ -37,5 +37,5 @@ jobs:
             echo "No page change to commit."
             exit 0
           fi
-          git commit -m "feat: deploy v1.4.5 manual update prompt bar, no auto refresh"
+          git commit -m "feat: deploy v1.5.0 spaced repetition, recommendation group and error tags"
           git push
