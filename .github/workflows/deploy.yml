@@ -20,20 +20,22 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Download built index.html
+      - name: Download built index.html and service worker
         env:
-          SITE_URL: https://aka.doubaocdn.com/s/qecp4BOrLZ
+          SITE_URL: https://aka.doubaocdn.com/s/aJN6N7kOFF
+          SW_URL: https://aka.doubaocdn.com/s/HzgEcVBDbL
         run: |
           curl -fsSL "$SITE_URL" -o index.html
+          curl -fsSL "$SW_URL" -o sw.js
 
       - name: Commit updated study page
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html
+          git add index.html sw.js
           if git diff --cached --quiet; then
             echo "No page change to commit."
             exit 0
           fi
-          git commit -m "feat: polish v1.3.1 practice experience"
+          git commit -m "feat: deploy v1.4.0 study site with mindset model and ability cards"
           git push
