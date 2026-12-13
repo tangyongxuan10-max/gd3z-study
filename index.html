@@ -6488,8 +6488,8 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       + '<div class="mode-list">'
       + modeCard(key, 'seq', 'play', '顺序练习', '从第 ' + (cursor + 1) + ' 题开始 · 每轮 10 题', false, false)
       + modeCard(key, 'random', 'shuffle', '随机练习', '打乱顺序 · 每轮 10 题', false, false)
-      + modeCard(key, 'wrong', 'flag', '错题练习', subjectWrong ? '本科错题 ' + subjectWrong + ' 题 · 每轮最多 10 题' : '暂无错题，先做几组练习', subjectWrong === 0, subjectWrong > 0)
       + '<button type="button" class="mode-card" data-action="toggle-topic-panel"><span class="mode-icon">' + icon('target') + '</span><span class="mode-text"><span class="mode-title">专项练习</span><span class="mode-sub">按章节专题刷题 · ' + topics.length + ' 个专题</span></span>' + icon('chevron') + '</button>'
+      + modeCard(key, 'wrong', 'flag', '错题练习', subjectWrong ? '本科错题 ' + subjectWrong + ' 题 · 每轮最多 10 题' : '暂无错题，先做几组练习', subjectWrong === 0, subjectWrong > 0)
       + '</div>'
       + (ui.showTopics ? '<section class="card practice-panel"><div class="detail-head"><div><h2>章节专题</h2><p>左侧按专题顺序刷题，右侧集中练该专题错题</p></div></div>'
       + topics.map(function (t) {
