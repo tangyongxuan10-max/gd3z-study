@@ -7830,14 +7830,14 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
   }
 
   async function doAuth(mode) {
-    var username = String(document.getElementById('auth-username').value || '').trim().toLowerCase();
+    var phone = String(document.getElementById('auth-username').value || '').trim();
     var display = String(document.getElementById('auth-display').value || '').trim();
     var password = String(document.getElementById('auth-password').value || '');
-    if (!username || !password) return toast('请填写用户名和密码');
+    if (!phone || !password) return toast('请填写手机号和密码');
     try {
       var data = await apiFetch('/api/auth/' + mode, {
         method: 'POST',
-        body: mode === 'register' ? { username: username, displayName: display, password: password } : { username: username, password: password }
+        body: mode === 'register' ? { phone: phone, displayName: display, password: password } : { phone: phone, password: password }
       });
       saveAccount({ token: data.token, user: data.user });
       closeSheet();
@@ -7878,8 +7878,8 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     var body = sheetHead(isLogin ? '登录' : '注册')
       + '<div class="sheet-body">'
       + '<p class="sheet-note">账号为可选项；不登录仍可完整使用本机刷题、错题和备份码。登录后才会上传本机学习状态备份。</p>'
-      + '<label class="field-label" for="auth-username">用户名（英文、数字或下划线）</label>'
-      + '<input class="field" id="auth-username" type="text" autocomplete="username" placeholder="例如 xiaojing">'
+      + '<label class="field-label" for="auth-username">手机号</label>'
+      + '<input class="field" id="auth-username" type="tel" inputmode="numeric" maxlength="11" autocomplete="tel" placeholder="请输入 11 位手机号">'
       + '<label class="field-label" for="auth-display">' + (isLogin ? '昵称（登录页可留空）' : '昵称') + '</label>'
       + '<input class="field" id="auth-display" type="text" maxlength="24" placeholder="显示在个人资料中的昵称">'
       + '<label class="field-label" for="auth-password">密码（至少 6 位）</label>'
