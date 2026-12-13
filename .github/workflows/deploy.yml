@@ -1,0 +1,39 @@
+name: deploy-built-site
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download built index.html
+        env:
+          SITE_URL: https://aka.doubaocdn.com/s/Byt4WvRfph
+        run: |
+          curl -fsSL "$SITE_URL" -o index.html
+
+      - name: Commit updated study page
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if git diff --cached --quiet; then
+            echo "No page change to commit."
+            exit 0
+          fi
+          git commit -m "feat: deploy v1.3.0 study site with 281 questions"
+          git push
