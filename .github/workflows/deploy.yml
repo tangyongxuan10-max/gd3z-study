@@ -22,8 +22,8 @@ jobs:
 
       - name: Download built index.html and service worker
         env:
-          SITE_URL: https://aka.doubaocdn.com/s/lYnV2hMl6H
-          SW_URL: https://aka.doubaocdn.com/s/MaQmARiox4
+          SITE_URL: https://aka.doubaocdn.com/s/IxGZeXXhfg
+          SW_URL: https://aka.doubaocdn.com/s/Nb4vCvQfx3
         run: |
           curl -fsSL "$SITE_URL" -o index.html
           curl -fsSL "$SW_URL" -o sw.js
@@ -37,5 +37,5 @@ jobs:
             echo "No page change to commit."
             exit 0
           fi
-          git commit -m "feat: deploy v1.4.2 phone-number login label, offline service notice, refresh button"
+          git commit -m "feat: deploy v1.4.3 auto SW update and persistent refresh button"
           git push
