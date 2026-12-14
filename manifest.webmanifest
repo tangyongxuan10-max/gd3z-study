@@ -1,1 +1,41 @@
-ewogICJuYW1lIjogIuW5v+S4nOmrmOiBjOmrmOiAgyAzK+ivgeS5puWtpuS5oCIsCiAgInNob3J0X25hbWUiOiAiMyvor4HkuablrabkuaAiLAogICJkZXNjcmlwdGlvbiI6ICLlub/kuJzpq5jogYzpq5jogIPvvIgzK+ivgeS5pu+8ieivreaWh+OAgeaVsOWtpuOAgeiLseivreWOn+WIm+mimOW6k+OAgeavj+aXpeiuoeWIkuS4jumUmemimOWkjeS5oOOAgue6r+acrOWcsOi/kOihjO+8jOWPr+emu+e6v+S9v+eUqOOAgiIsCiAgImxhbmciOiAiemgtQ04iLAogICJpZCI6ICIuLyIsCiAgInN0YXJ0X3VybCI6ICIuLyIsCiAgInNjb3BlIjogIi4vIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAiZGlzcGxheV9vdmVycmlkZSI6IFsic3RhbmRhbG9uZSIsICJtaW5pbWFsLXVpIl0sCiAgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjZjdmN2Y1IiwKICAidGhlbWVfY29sb3IiOiAiI2Y3ZjdmNSIsCiAgImNhdGVnb3JpZXMiOiBbImVkdWNhdGlvbiIsICJwcm9kdWN0aXZpdHkiXSwKICAiaWNvbnMiOiBbCiAgICB7CiAgICAgICJzcmMiOiAiaWNvbnMvaWNvbi0xODAucG5nIiwKICAgICAgInNpemVzIjogIjE4MHgxODAiLAogICAgICAidHlwZSI6ICJpbWFnZS9wbmciLAogICAgICAicHVycG9zZSI6ICJhbnkiCiAgICB9LAogICAgewogICAgICAic3JjIjogImljb25zL2ljb24tMTkyLnBuZyIsCiAgICAgICJzaXplcyI6ICIxOTJ4MTkyIiwKICAgICAgInR5cGUiOiAiaW1hZ2UvcG5nIiwKICAgICAgInB1cnBvc2UiOiAiYW55IgogICAgfSwKICAgIHsKICAgICAgInNyYyI6ICJpY29ucy9pY29uLTUxMi5wbmciLAogICAgICAic2l6ZXMiOiAiNTEyeDUxMiIsCiAgICAgICJ0eXBlIjogImltYWdlL3BuZyIsCiAgICAgICJwdXJwb3NlIjogImFueSIKICAgIH0sCiAgICB7CiAgICAgICJzcmMiOiAiaWNvbnMvaWNvbi1tYXNrYWJsZS01MTIucG5nIiwKICAgICAgInNpemVzIjogIjUxMng1MTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9wbmciLAogICAgICAicHVycG9zZSI6ICJtYXNrYWJsZSIKICAgIH0KICBdCn0K
+{
+  "name": "广东高职高考 3+证书学习",
+  "short_name": "3+证书学习",
+  "description": "广东高职高考（3+证书）语文、数学、英语原创题库、每日计划与错题复习。纯本地运行，可离线使用。",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#f7f7f5",
+  "theme_color": "#f7f7f5",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
