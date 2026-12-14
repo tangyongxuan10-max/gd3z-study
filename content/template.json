@@ -1,1 +1,41 @@
-ewogICJmb3JtYXQiOiAiZ2Qzei1xdWVzdGlvbi1iYW5rLXYxIiwKICAic3ViamVjdCI6ICJlbmdsaXNoIiwKICAicXVlc3Rpb25zIjogWwogICAgewogICAgICAiaWQiOiAiZW4tdGVtcGxhdGUtYnZpZCIsCiAgICAgICJzdWJqZWN0IjogImVuZ2xpc2giLAogICAgICAidG9waWMiOiAi6ZiF6K+755CG6KejIiwKICAgICAgInN0ZW0iOiAiVGVtcGxhdGUgZXhhbXBsZTogY2hvb3NlIHRoZSBiZXN0IHRpdGxlIGZvciB0aGUgcGFzc2FnZS4iLAogICAgICAib3B0aW9ucyI6IFsiQS4gQSIsICJCLiBCIiwgIkMuIEMiLCAiRC4gRCJdLAogICAgICAiYW5zd2VyIjogMSwKICAgICAgImV4cGxhbmF0aW9uIjogIlJlcGxhY2UgdGhpcyBleHBsYW5hdGlvbiB3aXRoIHlvdXIgb3duLiIsCiAgICAgICJ2aWRlbyI6IHsKICAgICAgICAiYnZpZCI6ICJCVjF4eDQxMWM3bUQiLAogICAgICAgICJpZnJhbWUiOiAiaHR0cHM6Ly9wbGF5ZXIuYmlsaWJpbGkuY29tL3BsYXllci5odG1sP2J2aWQ9QlYxeHg0MTFjN21EJnBhZ2U9MSZoaWdoX3F1YWxpdHk9MSZkYW5tYWt1PTAiCiAgICAgIH0sCiAgICAgICJjYXJkX3RpdGxlIjogIumYheivu+eQhuino++8muWFiOWumuS9je+8jOWGjeabv+aNoiIsCiAgICAgICJjYXJkX3BvaW50cyI6IFsKICAgICAgICAi5YWI55yL6aKY5bmy5pyJ5rKh5pyJ5riF5pmw5a6a5L2N54K544CCIiwKICAgICAgICAi5pyJ5a6a5L2N54K55YGa5Z+65pys5a6a5L2N5pu/5o2i77yM5rKh5pyJ5a6a5L2N54K55YGa5a696IyD5Zu05o6o5pat44CCIgogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAiZW4tdGVtcGxhdGUtaWZyYW1lIiwKICAgICAgInN1YmplY3QiOiAiZW5nbGlzaCIsCiAgICAgICJ0b3BpYyI6ICLpmIXor7vnkIbop6MiLAogICAgICAic3RlbSI6ICJUZW1wbGF0ZSBleGFtcGxlOiB3aGljaCBzZW50ZW5jZSBpcyBjbG9zZXN0IGluIG1lYW5pbmc/IiwKICAgICAgIm9wdGlvbnMiOiBbIkEuIEEiLCAiQi4gQiIsICJDLiBDIiwgIkQuIEQiXSwKICAgICAgImFuc3dlciI6IDAsCiAgICAgICJleHBsYW5hdGlvbiI6ICJSZXBsYWNlIHRoaXMgZXhwbGFuYXRpb24gd2l0aCB5b3VyIG93bi4iLAogICAgICAidmlkZW8iOiB7CiAgICAgICAgImlmcmFtZSI6ICI8aWZyYW1lIHNyYz1cImh0dHBzOi8vcGxheWVyLmJpbGliaWxpLmNvbS9wbGF5ZXIuaHRtbD9idmlkPUJWMXh4NDExYzdtRCZwYWdlPTFcIiBhbGxvd2Z1bGxzY3JlZW49XCJ0cnVlXCI+PC9pZnJhbWU+IgogICAgICB9LAogICAgICAiY2FyZF90aXRsZSI6ICLpmIXor7vnkIbop6PvvJrlkIzkuYnmm7/mjaIiLAogICAgICAiY2FyZF9wb2ludHMiOiBbCiAgICAgICAgIuWumuS9jeWIsOWOn+aWh+WQju+8jOWFiOavlOWvueWQjOS5ieabv+aNouOAgiIsCiAgICAgICAgIumAiemhuei2iuWDj+WOn+aWh++8jOi2iuimgeehruiupOaYr+WQpuWBt+aNouiMg+WbtOOAgiIKICAgICAgXQogICAgfQogIF0KfQo=
+{
+  "format": "gd3z-question-bank-v1",
+  "subject": "english",
+  "questions": [
+    {
+      "id": "en-template-bvid",
+      "subject": "english",
+      "topic": "阅读理解",
+      "stem": "Template example: choose the best title for the passage.",
+      "options": ["A. A", "B. B", "C. C", "D. D"],
+      "answer": 1,
+      "explanation": "Replace this explanation with your own.",
+      "video": {
+        "bvid": "BV1xx411c7mD",
+        "iframe": "https://player.bilibili.com/player.html?bvid=BV1xx411c7mD&page=1&high_quality=1&danmaku=0"
+      },
+      "card_title": "阅读理解：先定位，再替换",
+      "card_points": [
+        "先看题干有没有清晰定位点。",
+        "有定位点做基本定位替换，没有定位点做宽范围推断。"
+      ]
+    },
+    {
+      "id": "en-template-iframe",
+      "subject": "english",
+      "topic": "阅读理解",
+      "stem": "Template example: which sentence is closest in meaning?",
+      "options": ["A. A", "B. B", "C. C", "D. D"],
+      "answer": 0,
+      "explanation": "Replace this explanation with your own.",
+      "video": {
+        "iframe": "<iframe src=\"https://player.bilibili.com/player.html?bvid=BV1xx411c7mD&page=1\" allowfullscreen=\"true\"></iframe>"
+      },
+      "card_title": "阅读理解：同义替换",
+      "card_points": [
+        "定位到原文后，先比对同义替换。",
+        "选项越像原文，越要确认是否偷换范围。"
+      ]
+    }
+  ]
+}
