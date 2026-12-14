@@ -1,1 +1,610 @@
-Ww0KICB7DQogICAgImlkIjogIm1hLTAwMSIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIumbhuWQiCIsDQogICAgInN0ZW0iOiAi5bey55+l6ZuG5ZCIIEE9ey0xLDAsMSwyfe+8jEI9ezAsMSwyLDN977yM5YiZIEHiiKlCPSIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAiezAsMSwyfSIsDQogICAgICAiey0xLDAsMSwyLDN9IiwNCiAgICAgICJ7LTEsM30iLA0KICAgICAgInswLDF9Ig0KICAgIF0sDQogICAgImFuc3dlciI6IDAsDQogICAgImV4cGxhbmF0aW9uIjogIuS6pOmbhueUseWQjOaXtuWxnuS6jkHlkoxC55qE5YWD57Sg57uE5oiQ44CCMOOAgTHjgIEy5ZCM5pe25bGe5LqOQeWSjELvvIwtMeWPquWxnuS6jkHvvIwz5Y+q5bGe5LqOQu+8jOaJgOS7pUHiiKlCPXswLDEsMn3jgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJzaW5nbGVfY2hvaWNlIiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDYwDQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAwMiIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIumbhuWQiCIsDQogICAgInN0ZW0iOiAi5bey55+l5YWo6ZuGIFU9ezEsMiwzLDQsNX3vvIzpm4blkIggQT17MSwzLDV977yM5YiZQeWcqFXkuK3nmoTooaXpm4bmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgInsxLDMsNX0iLA0KICAgICAgInsxLDIsMyw0LDV9IiwNCiAgICAgICJ7Miw0fSIsDQogICAgICAiezIsMyw0fSINCiAgICBdLA0KICAgICJhbnN3ZXIiOiAyLA0KICAgICJleHBsYW5hdGlvbiI6ICLooaXpm4bnlLFV5Lit5omA5pyJ5LiN5bGe5LqOQeeahOWFg+e0oOe7hOaIkOOAglXkuK3ljrvmjokx44CBM+OAgTXlkI7liankuIsy44CBNO+8jOaJgOS7peihpembhuS4unsyLDR944CCIiwNCiAgICAibWljcm9fc3RlcCI6IHsNCiAgICAgICJzdGVwX3R5cGUiOiAidmFyaWFudCIsDQogICAgICAiZXN0aW1hdGVkX3NlY29uZHMiOiA3NQ0KICAgIH0sDQogICAgInZpZGVvVXJsIjogIiINCiAgfSwNCiAgew0KICAgICJpZCI6ICJtYS0wMDMiLA0KICAgICJzdWJqZWN0IjogIm1hdGgiLA0KICAgICJ0b3BpYyI6ICLkuI3nrYnlvI8iLA0KICAgICJzdGVtIjogIuS4jeetieW8jyAyeC0zPDUg55qE6Kej6ZuG5pivIiwNCiAgICAib3B0aW9ucyI6IFsNCiAgICAgICJ7eHx4PjR9IiwNCiAgICAgICJ7eHx4PDR9IiwNCiAgICAgICJ7eHx4PjF9IiwNCiAgICAgICJ7eHx4PDF9Ig0KICAgIF0sDQogICAgImFuc3dlciI6IDEsDQogICAgImV4cGxhbmF0aW9uIjogIuenu+mhueW+lzJ4PDjvvIzkuKTovrnlkIzml7bpmaTku6Uy77yI5q2j5pWw77yM5LiN562J5Y+35pa55ZCR5LiN5Y+Y77yJ77yM5b6XeDw077yM5omA5Lul6Kej6ZuG5Li6e3h8eDw0feOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInNpbmdsZV9jaG9pY2UiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNjANCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDA0IiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi5LiN562J5byPIiwNCiAgICAic3RlbSI6ICLkuI3nrYnlvI8geMKyLTV4KzbiiaQwIOeahOino+mbhuaYryIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAie3h8eOKJpDLmiJZ44omlM30iLA0KICAgICAgInt4fHg8MuaIlng+M30iLA0KICAgICAgInt4fDLiiaR44omkM30iLA0KICAgICAgInt4fHjiiaUzfSINCiAgICBdLA0KICAgICJhbnN3ZXIiOiAyLA0KICAgICJleHBsYW5hdGlvbiI6ICLlm6DlvI/liIbop6PlvpcoeC0yKSh4LTMp4omkMOOAguWvueW6lOaWueeoi+eahOS4pOagueS4ujLlkowz77yM5LqM5qyh5Ye95pWw5byA5Y+j5ZCR5LiK77yM5Ye95pWw5YC85bCP5LqO562J5LqOMOeahOWMuumXtOWcqOS4pOagueS5i+mXtO+8jOaVheino+mbhuS4unt4fDLiiaR44omkM33jgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJ2YXJpYW50IiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDc1DQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAwNSIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIuWHveaVsOamguW/teS4juaAp+i0qCIsDQogICAgInN0ZW0iOiAi5bey55+l5Ye95pWwIGYoeCk9MnjCsi0x77yM5YiZIGYoLTEpPSIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAiLTMiLA0KICAgICAgIjMiLA0KICAgICAgIi0xIiwNCiAgICAgICIxIg0KICAgIF0sDQogICAgImFuc3dlciI6IDMsDQogICAgImV4cGxhbmF0aW9uIjogIuaKing9LTHku6PlhaXvvJpmKC0xKT0yw5coLTEpwrItMT0yw5cxLTE9MeOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInNpbmdsZV9jaG9pY2UiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNjANCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDA2IiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi5Ye95pWw5qaC5b+15LiO5oCn6LSoIiwNCiAgICAic3RlbSI6ICLlh73mlbAgZih4KT0xLyh4LTIpIOeahOWumuS5ieWfn+aYryIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAie3h8eD4yfSIsDQogICAgICAie3h8eOKJoDJ9IiwNCiAgICAgICJ7eHx44omlMn0iLA0KICAgICAgInt4fHg8Mn0iDQogICAgXSwNCiAgICAiYW5zd2VyIjogMSwNCiAgICAiZXhwbGFuYXRpb24iOiAi5YiG5byP5pyJ5oSP5LmJ6KaB5rGC5YiG5q+N5LiN5Li6MO+8jOWNs3gtMuKJoDDvvIzmiYDku6V44omgMu+8jOWumuS5ieWfn+S4unt4fHjiiaAyfeOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInZhcmlhbnQiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNzUNCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDA3IiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi5Ye95pWw5qaC5b+15LiO5oCn6LSoIiwNCiAgICAic3RlbSI6ICLkuIvliJflh73mlbDkuK3vvIzmmK/lpYflh73mlbDnmoTmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgInk9eMKyIiwNCiAgICAgICJ5PXjCsisxIiwNCiAgICAgICJ5PXjCsyIsDQogICAgICAieT18eHwiDQogICAgXSwNCiAgICAiYW5zd2VyIjogMiwNCiAgICAiZXhwbGFuYXRpb24iOiAi5aWH5Ye95pWw5ruh6LazZigteCk9LWYoeCnjgILlr7nkuo55PXjCs++8jGYoLXgpPSgteCnCsz0teMKzPS1mKHgp77yM5omA5Lul5a6D5piv5aWH5Ye95pWw77yb5YW25L2Z5LiJ5Liq6YO95ruh6LazZigteCk9Zih4Ke+8jOaYr+WBtuWHveaVsOOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInNpbmdsZV9jaG9pY2UiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNjANCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDA4IiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi5Ye95pWw5qaC5b+15LiO5oCn6LSoIiwNCiAgICAic3RlbSI6ICLlh73mlbAgZih4KT14wrItNHgrMyDlnKjljLrpl7RbMCwzXeS4iueahOacgOWwj+WAvOaYryIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAiLTEiLA0KICAgICAgIjAiLA0KICAgICAgIjMiLA0KICAgICAgIjIiDQogICAgXSwNCiAgICAiYW5zd2VyIjogMCwNCiAgICAiZXhwbGFuYXRpb24iOiAi6YWN5pa55b6XZih4KT0oeC0yKcKyLTHjgILlvZN4PTLml7blj5bmnIDlsI/lgLwtMe+8jOS4lDLlnKjljLrpl7RbMCwzXeWGhe+8jOaJgOS7peacgOWwj+WAvOaYry0x44CCIiwNCiAgICAibWljcm9fc3RlcCI6IHsNCiAgICAgICJzdGVwX3R5cGUiOiAidmFyaWFudCIsDQogICAgICAiZXN0aW1hdGVkX3NlY29uZHMiOiA3NQ0KICAgIH0sDQogICAgInZpZGVvVXJsIjogIiINCiAgfSwNCiAgew0KICAgICJpZCI6ICJtYS0wMDkiLA0KICAgICJzdWJqZWN0IjogIm1hdGgiLA0KICAgICJ0b3BpYyI6ICLmjIfmlbDkuI7lr7nmlbAiLA0KICAgICJzdGVtIjogIuiuoeeulyAywrMrbG9n4oKCOCDnmoTlgLzmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjkiLA0KICAgICAgIjEwIiwNCiAgICAgICIxNCIsDQogICAgICAiMTEiDQogICAgXSwNCiAgICAiYW5zd2VyIjogMywNCiAgICAiZXhwbGFuYXRpb24iOiAiMsKzPTjvvJvlm6DkuLoywrM9OO+8jOaJgOS7pWxvZ+KCgjg9M+OAguS4pOiAheebuOWKoOW+lzgrMz0xMeOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInNpbmdsZV9jaG9pY2UiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNjANCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDEwIiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi5oyH5pWw5LiO5a+55pWwIiwNCiAgICAic3RlbSI6ICLorqHnrpcgbG9n4oKCMTYg55qE5YC85pivIiwNCiAgICAib3B0aW9ucyI6IFsNCiAgICAgICI4IiwNCiAgICAgICI0IiwNCiAgICAgICIyIiwNCiAgICAgICIxNiINCiAgICBdLA0KICAgICJhbnN3ZXIiOiAxLA0KICAgICJleHBsYW5hdGlvbiI6ICLorr5sb2figoIxNj1077yM5YiZMl50PTE244CC5Zug5Li6MuKBtD0xNu+8jOaJgOS7pXQ9NO+8jOWNs2xvZ+KCgjE2PTTjgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJ2YXJpYW50IiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDc1DQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAxMSIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIuaMh+aVsOS4juWvueaVsCIsDQogICAgInN0ZW0iOiAi6K6h566XICgxLzIp4oG7wrIg55qE5YC85pivIiwNCiAgICAib3B0aW9ucyI6IFsNCiAgICAgICI0IiwNCiAgICAgICItNCIsDQogICAgICAiMS80IiwNCiAgICAgICIyIg0KICAgIF0sDQogICAgImFuc3dlciI6IDAsDQogICAgImV4cGxhbmF0aW9uIjogIui0n+aMh+aVsOihqOekuuWPluWAkuaVsO+8migxLzIp4oG7wrI9MS8oKDEvMinCsik9MS8oMS80KT0077yM5Lmf5Y+v5Lul5YaZ5oiQMsKyPTTjgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJzaW5nbGVfY2hvaWNlIiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDYwDQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAxMiIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIuS4ieinkuWHveaVsCIsDQogICAgInN0ZW0iOiAi6K6h566XIHNpbjMwwrArY29zNjDCsCDnmoTlgLzmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjAiLA0KICAgICAgIjEvMiIsDQogICAgICAiMSIsDQogICAgICAi4oiaMy8yIg0KICAgIF0sDQogICAgImFuc3dlciI6IDIsDQogICAgImV4cGxhbmF0aW9uIjogInNpbjMwwrA9MS8y77yMY29zNjDCsD0xLzLvvIzmiYDku6Xljp/lvI89MS8yKzEvMj0x44CCIiwNCiAgICAibWljcm9fc3RlcCI6IHsNCiAgICAgICJzdGVwX3R5cGUiOiAidmFyaWFudCIsDQogICAgICAiZXN0aW1hdGVkX3NlY29uZHMiOiA3NQ0KICAgIH0sDQogICAgInZpZGVvVXJsIjogIiINCiAgfSwNCiAgew0KICAgICJpZCI6ICJtYS0wMTMiLA0KICAgICJzdWJqZWN0IjogIm1hdGgiLA0KICAgICJ0b3BpYyI6ICLkuInop5Llh73mlbAiLA0KICAgICJzdGVtIjogIuiuoeeulyBjb3MxMjDCsCDnmoTlgLzmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjEvMiIsDQogICAgICAi4oiaMy8yIiwNCiAgICAgICIt4oiaMy8yIiwNCiAgICAgICItMS8yIg0KICAgIF0sDQogICAgImFuc3dlciI6IDMsDQogICAgImV4cGxhbmF0aW9uIjogIjEyMMKw5piv56ys5LqM6LGh6ZmQ6KeS77yM5YW25L2Z5bym5YC85Li66LSf44CC55SxY29zKDE4MMKwLTYwwrApPS1jb3M2MMKw77yM5b6XY29zMTIwwrA9LTEvMuOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInNpbmdsZV9jaG9pY2UiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNjANCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDE0IiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi5LiJ6KeS5Ye95pWwIiwNCiAgICAic3RlbSI6ICLlh73mlbAgeT0yc2luIHgg55qE5pyA5bCP5q2j5ZGo5pyf5pivIiwNCiAgICAib3B0aW9ucyI6IFsNCiAgICAgICLPgC8yIiwNCiAgICAgICIyz4AiLA0KICAgICAgIs+AIiwNCiAgICAgICI0z4AiDQogICAgXSwNCiAgICAiYW5zd2VyIjogMSwNCiAgICAiZXhwbGFuYXRpb24iOiAi5Ye95pWweT1Bc2luKM+JeCvPhinnmoTmnIDlsI/mraPlkajmnJ/kuLoyz4AvfM+JfOOAgui/memHjM+JPTHvvIzmiYDku6XlkajmnJ9UPTLPgC8xPTLPgO+8jOezu+aVsDLkuI3lvbHlk43lkajmnJ/jgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJ2YXJpYW50IiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDc1DQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAxNSIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIuS4ieinkuWHveaVsCIsDQogICAgInN0ZW0iOiAi5bey55+lIHNpbs6xPTMvNe+8jOS4lM6x5piv56ys5LqM6LGh6ZmQ6KeS77yM5YiZIGNvc86xPSIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAiLTQvNSIsDQogICAgICAiNC81IiwNCiAgICAgICItMy81IiwNCiAgICAgICIzLzUiDQogICAgXSwNCiAgICAiYW5zd2VyIjogMCwNCiAgICAiZXhwbGFuYXRpb24iOiAi55Sxc2luwrLOsStjb3PCss6xPTHvvIzlvpdjb3PCss6xPTEtKDMvNSnCsj0xNi8yNe+8jOaJgOS7pWNvc86xPcKxNC8144CC5Zug5Li6zrHlnKjnrKzkuozosaHpmZDvvIzkvZnlvKblgLzkuLrotJ/vvIzmlYVjb3POsT0tNC8144CCIiwNCiAgICAibWljcm9fc3RlcCI6IHsNCiAgICAgICJzdGVwX3R5cGUiOiAic2luZ2xlX2Nob2ljZSIsDQogICAgICAiZXN0aW1hdGVkX3NlY29uZHMiOiA2MA0KICAgIH0sDQogICAgInZpZGVvVXJsIjogIiINCiAgfSwNCiAgew0KICAgICJpZCI6ICJtYS0wMTYiLA0KICAgICJzdWJqZWN0IjogIm1hdGgiLA0KICAgICJ0b3BpYyI6ICLmlbDliJciLA0KICAgICJzdGVtIjogIuWcqOetieW3ruaVsOWIl+S4re+8jOesrDPpobnkuLo377yM56ysNemhueS4ujEx77yM5YiZ6aaW6aG55Li6IiwNCiAgICAib3B0aW9ucyI6IFsNCiAgICAgICIxIiwNCiAgICAgICI1IiwNCiAgICAgICIzIiwNCiAgICAgICI3Ig0KICAgIF0sDQogICAgImFuc3dlciI6IDIsDQogICAgImV4cGxhbmF0aW9uIjogIuiuvuWFrOW3ruS4umTvvIzliJlhNS1hMz0yZO+8jOWNszExLTc9MmTvvIzlvpdkPTLjgILlho3nlLFhMz1hMSsyZO+8jOW+lzc9YTErNO+8jOaJgOS7pWExPTPjgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJ2YXJpYW50IiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDc1DQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAxNyIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIuaVsOWIlyIsDQogICAgInN0ZW0iOiAi562J5q+U5pWw5YiXIDEsMiw0LDgs4oCmIOeahOWJjTXpobnlkozmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjE1IiwNCiAgICAgICIxNiIsDQogICAgICAiMzIiLA0KICAgICAgIjMxIg0KICAgIF0sDQogICAgImFuc3dlciI6IDMsDQogICAgImV4cGxhbmF0aW9uIjogIuivpeaVsOWIl+mmlumhueS4ujHvvIzlhazmr5TkuLoy44CC5YmNNemhueS+neasoeS4ujHjgIEy44CBNOOAgTjjgIExNu+8jOebuOWKoOW+lzErMis0KzgrMTY9MzHjgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJzaW5nbGVfY2hvaWNlIiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDYwDQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAxOCIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIuaVsOWIlyIsDQogICAgInN0ZW0iOiAi5bey55+l562J5beu5pWw5YiX55qE6aaW6aG55Li6Me+8jOWFrOW3ruS4ujLvvIzliJnlroPnmoTliY0xMOmhueWSjOS4uiIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAiOTAiLA0KICAgICAgIjEwMCIsDQogICAgICAiMTEwIiwNCiAgICAgICI1NSINCiAgICBdLA0KICAgICJhbnN3ZXIiOiAxLA0KICAgICJleHBsYW5hdGlvbiI6ICLnrKwxMOmhuWExMD0xKygxMC0xKcOXMj0xOeOAguWJjTEw6aG55ZKMUzEwPSgxKzE5KcOXMTAvMj0xMDDjgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJ2YXJpYW50IiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDc1DQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAxOSIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIuW5s+mdouWQkemHjyIsDQogICAgInN0ZW0iOiAi5bey55+l5ZCR6YePIGE9KDEsMinvvIxiPSgzLC0xKe+8jOWImSBhK2I9IiwNCiAgICAib3B0aW9ucyI6IFsNCiAgICAgICIoNCwxKSIsDQogICAgICAiKDIsMykiLA0KICAgICAgIigtMiwtMykiLA0KICAgICAgIigzLC0yKSINCiAgICBdLA0KICAgICJhbnN3ZXIiOiAwLA0KICAgICJleHBsYW5hdGlvbiI6ICLlkJHph4/liqDms5XmjInlnZDmoIfliIbliKvnm7jliqDvvJphK2I9KDErMywyKygtMSkpPSg0LDEp44CCIiwNCiAgICAibWljcm9fc3RlcCI6IHsNCiAgICAgICJzdGVwX3R5cGUiOiAic2luZ2xlX2Nob2ljZSIsDQogICAgICAiZXN0aW1hdGVkX3NlY29uZHMiOiA2MA0KICAgIH0sDQogICAgInZpZGVvVXJsIjogIiINCiAgfSwNCiAgew0KICAgICJpZCI6ICJtYS0wMjAiLA0KICAgICJzdWJqZWN0IjogIm1hdGgiLA0KICAgICJ0b3BpYyI6ICLlubPpnaLlkJHph48iLA0KICAgICJzdGVtIjogIuW3suefpeWQkemHjyBhPSgyLDEp77yMYj0oMSwzKe+8jOWImSBhwrdiPSIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAiNCIsDQogICAgICAiNiIsDQogICAgICAiNyIsDQogICAgICAiNSINCiAgICBdLA0KICAgICJhbnN3ZXIiOiAzLA0KICAgICJleHBsYW5hdGlvbiI6ICLmlbDph4/np6/nrYnkuo7lr7nlupTlnZDmoIfkuZjnp6/kuYvlkozvvJphwrdiPTLDlzErMcOXMz0yKzM9NeOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInZhcmlhbnQiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNzUNCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDIxIiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi5bmz6Z2i5ZCR6YePIiwNCiAgICAic3RlbSI6ICLlt7Lnn6XlkJHph48gYT0oMSwyKe+8jGI9KDIsbSnvvIzkuJQgYeS4jmLlhbHnur/vvIzliJkgbT0iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjEiLA0KICAgICAgIjIiLA0KICAgICAgIjQiLA0KICAgICAgIi00Ig0KICAgIF0sDQogICAgImFuc3dlciI6IDIsDQogICAgImV4cGxhbmF0aW9uIjogIuS4pOWQkemHj+WFsee6v+eahOadoeS7tuaYr+WdkOagh+S6pOWPieebuOS5mOebuOetie+8mjHDl209MsOXMu+8jOWNs209NOOAguS5n+WPr+eUsWI9MmHnm7TmjqXnnIvlh7ptPTTjgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJzaW5nbGVfY2hvaWNlIiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDYwDQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAyMiIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIuebtOe6v+S4juWchiIsDQogICAgInN0ZW0iOiAi5bey55+l54K5IEEoMSwyKe+8jEIoNCw2Ke+8jOWImee6v+autUFC55qE6ZW/5bqm5Li6IiwNCiAgICAib3B0aW9ucyI6IFsNCiAgICAgICIzIiwNCiAgICAgICI1IiwNCiAgICAgICI0IiwNCiAgICAgICI3Ig0KICAgIF0sDQogICAgImFuc3dlciI6IDEsDQogICAgImV4cGxhbmF0aW9uIjogIueUseS4pOeCuemXtOi3neemu+WFrOW8j++8jHxBQnw94oiaKCg0LTEpwrIrKDYtMinCsik94oiaKDkrMTYpPeKImjI1PTXjgIIiLA0KICAgICJtaWNyb19zdGVwIjogew0KICAgICAgInN0ZXBfdHlwZSI6ICJ2YXJpYW50IiwNCiAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IDc1DQogICAgfSwNCiAgICAidmlkZW9VcmwiOiAiIg0KICB9LA0KICB7DQogICAgImlkIjogIm1hLTAyMyIsDQogICAgInN1YmplY3QiOiAibWF0aCIsDQogICAgInRvcGljIjogIuebtOe6v+S4juWchiIsDQogICAgInN0ZW0iOiAi6L+H54K5ICgxLDIpIOWSjCAoMyw2KSDnmoTnm7Tnur/nmoTmlpznjofmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjEiLA0KICAgICAgIjEvMiIsDQogICAgICAiMyIsDQogICAgICAiMiINCiAgICBdLA0KICAgICJhbnN3ZXIiOiAzLA0KICAgICJleHBsYW5hdGlvbiI6ICLnlLHmlpznjoflhazlvI9rPSh5Mi15MSkvKHgyLXgxKT0oNi0yKS8oMy0xKT00LzI9MuOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInNpbmdsZV9jaG9pY2UiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNjANCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDI0IiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi55u057q/5LiO5ZyGIiwNCiAgICAic3RlbSI6ICLlnIYgKHgtMSnCsisoeSsyKcKyPTkg55qE5ZyG5b+D5ZKM5Y2K5b6E5YiG5Yir5pivIiwNCiAgICAib3B0aW9ucyI6IFsNCiAgICAgICLlnIblv4MoMSwyKe+8jOWNiuW+hDMiLA0KICAgICAgIuWchuW/gygtMSwyKe+8jOWNiuW+hDMiLA0KICAgICAgIuWchuW/gygxLC0yKe+8jOWNiuW+hDMiLA0KICAgICAgIuWchuW/gygtMSwtMinvvIzljYrlvoQ5Ig0KICAgIF0sDQogICAgImFuc3dlciI6IDIsDQogICAgImV4cGxhbmF0aW9uIjogIuWchueahOagh+WHhuaWueeoi+S4uih4LWEpwrIrKHktYinCsj1ywrLvvIzlnIblv4PkuLooYSxiKe+8jOWNiuW+hOS4unLjgILlr7nmr5Tlj6/lvpflnIblv4MoMSwtMinvvIxywrI9Oe+8jOWNs3I9M+OAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInZhcmlhbnQiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNzUNCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDI1IiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi55u057q/5LiO5ZyGIiwNCiAgICAic3RlbSI6ICLnm7Tnur8geT14KzIg5LiO5ZyGIHjCsit5wrI9MSDnmoTkvY3nva7lhbPns7vmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIuebuOemuyIsDQogICAgICAi55u45LqkIiwNCiAgICAgICLnm7jliIciLA0KICAgICAgIuaXoOazleehruWumiINCiAgICBdLA0KICAgICJhbnN3ZXIiOiAwLA0KICAgICJleHBsYW5hdGlvbiI6ICLnm7Tnur/ljJbkuLp4LXkrMj0w77yM5ZyG5b+DKDAsMCnliLDnm7Tnur/nmoTot53nprtkPXwyfC/iiJooMcKyKygtMSnCsik94oiaMuOAguWboOS4umQ94oiaMj4x77yI5ZyG55qE5Y2K5b6E77yJ77yM5omA5Lul55u057q/5LiO5ZyG55u456a744CCIiwNCiAgICAibWljcm9fc3RlcCI6IHsNCiAgICAgICJzdGVwX3R5cGUiOiAic2luZ2xlX2Nob2ljZSIsDQogICAgICAiZXN0aW1hdGVkX3NlY29uZHMiOiA2MA0KICAgIH0sDQogICAgInZpZGVvVXJsIjogIiINCiAgfSwNCiAgew0KICAgICJpZCI6ICJtYS0wMjYiLA0KICAgICJzdWJqZWN0IjogIm1hdGgiLA0KICAgICJ0b3BpYyI6ICLlnIbplKXmm7Lnur/ln7rnoYAiLA0KICAgICJzdGVtIjogIuakreWchiB4wrIvMjUrecKyLzk9MSDnmoTnhKbot53mmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjQiLA0KICAgICAgIjgiLA0KICAgICAgIjE2IiwNCiAgICAgICIzNCINCiAgICBdLA0KICAgICJhbnN3ZXIiOiAxLA0KICAgICJleHBsYW5hdGlvbiI6ICLmpK3lnIbnmoRhwrI9MjXvvIxiwrI9Oe+8jOWImWPCsj1hwrItYsKyPTI1LTk9MTbvvIxjPTTjgILnhKbot53kuLoyYz0477yM5rOo5oSP5LiN5pivY+OAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInZhcmlhbnQiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNzUNCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDI3IiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi5ZyG6ZSl5puy57q/5Z+656GAIiwNCiAgICAic3RlbSI6ICLlj4zmm7Lnur8geMKyLzQtecKyLzU9MSDnmoTnprvlv4PnjofmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjEvMiIsDQogICAgICAiMi8zIiwNCiAgICAgICIzIiwNCiAgICAgICIzLzIiDQogICAgXSwNCiAgICAiYW5zd2VyIjogMywNCiAgICAiZXhwbGFuYXRpb24iOiAi5Y+M5puy57q/5LitYcKyPTTvvIxiwrI9Ne+8jOWImWPCsj1hwrIrYsKyPTQrNT0577yMYz0z77yMYT0y44CC56a75b+D546HZT1jL2E9My8y44CCIiwNCiAgICAibWljcm9fc3RlcCI6IHsNCiAgICAgICJzdGVwX3R5cGUiOiAic2luZ2xlX2Nob2ljZSIsDQogICAgICAiZXN0aW1hdGVkX3NlY29uZHMiOiA2MA0KICAgIH0sDQogICAgInZpZGVvVXJsIjogIiINCiAgfSwNCiAgew0KICAgICJpZCI6ICJtYS0wMjgiLA0KICAgICJzdWJqZWN0IjogIm1hdGgiLA0KICAgICJ0b3BpYyI6ICLmpoLnjofkuI7nu5/orqEiLA0KICAgICJzdGVtIjogIuiii+S4reaciTPkuKrnuqLnkIPlkowy5Liq55m955CD77yM6Zmk6aKc6Imy5aSW5a6M5YWo55u45ZCM44CC5LuO5Lit6ZqP5py65pG45Ye6MeS4queQg++8jOaRuOWIsOe6oueQg+eahOamgueOh+aYryIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAiMy81IiwNCiAgICAgICIyLzUiLA0KICAgICAgIjEvMiIsDQogICAgICAiMy8yIg0KICAgIF0sDQogICAgImFuc3dlciI6IDAsDQogICAgImV4cGxhbmF0aW9uIjogIueQg+eahOaAu+aVsOS4ujMrMj0177yM57qi55CD5pyJM+S4qu+8jOaJgOS7peaRuOWIsOe6oueQg+eahOamgueOh1A9My8144CC5qaC546H5LiN5Y+v6IO95aSn5LqOMe+8jOWPr+aNruatpOaOkumZpDMvMuOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInZhcmlhbnQiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNzUNCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDI5IiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi5qaC546H5LiO57uf6K6hIiwNCiAgICAic3RlbSI6ICLmlbDmja4gMyw1LDcsOSwxMSDnmoTlubPlnYfmlbDmmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjUiLA0KICAgICAgIjciLA0KICAgICAgIjYiLA0KICAgICAgIjkiDQogICAgXSwNCiAgICAiYW5zd2VyIjogMSwNCiAgICAiZXhwbGFuYXRpb24iOiAi5bmz5Z2H5pWw562J5LqO5omA5pyJ5pWw5o2u5LmL5ZKM6Zmk5Lul5pWw5o2u5Liq5pWw77yaKDMrNSs3KzkrMTEpLzU9MzUvNT0344CCIiwNCiAgICAibWljcm9fc3RlcCI6IHsNCiAgICAgICJzdGVwX3R5cGUiOiAic2luZ2xlX2Nob2ljZSIsDQogICAgICAiZXN0aW1hdGVkX3NlY29uZHMiOiA2MA0KICAgIH0sDQogICAgInZpZGVvVXJsIjogIiINCiAgfSwNCiAgew0KICAgICJpZCI6ICJtYS0wMzAiLA0KICAgICJzdWJqZWN0IjogIm1hdGgiLA0KICAgICJ0b3BpYyI6ICLmpoLnjofkuI7nu5/orqEiLA0KICAgICJzdGVtIjogIuaVsOaNriAyLDUsMyw4LDcg55qE5Lit5L2N5pWw5pivIiwNCiAgICAib3B0aW9ucyI6IFsNCiAgICAgICIzIiwNCiAgICAgICI3IiwNCiAgICAgICI1IiwNCiAgICAgICI4Ig0KICAgIF0sDQogICAgImFuc3dlciI6IDIsDQogICAgImV4cGxhbmF0aW9uIjogIuS4reS9jeaVsOimgeWFiOaOkuW6j+OAguWwhuaVsOaNruS7juWwj+WIsOWkp+aOkuWIl+S4ujIsMyw1LDcsOO+8jOato+S4remXtOeahOaVsOaYrzXvvIzmiYDku6XkuK3kvY3mlbDkuLo144CCIiwNCiAgICAibWljcm9fc3RlcCI6IHsNCiAgICAgICJzdGVwX3R5cGUiOiAidmFyaWFudCIsDQogICAgICAiZXN0aW1hdGVkX3NlY29uZHMiOiA3NQ0KICAgIH0sDQogICAgInZpZGVvVXJsIjogIiINCiAgfSwNCiAgew0KICAgICJpZCI6ICJtYS0wMzEiLA0KICAgICJzdWJqZWN0IjogIm1hdGgiLA0KICAgICJ0b3BpYyI6ICLnq4vkvZPlh6DkvZXln7rnoYAiLA0KICAgICJzdGVtIjogIuajsemVv+S4ujLnmoTmraPmlrnkvZPnmoTkvZPnp6/mmK8iLA0KICAgICJvcHRpb25zIjogWw0KICAgICAgIjgiLA0KICAgICAgIjQiLA0KICAgICAgIjYiLA0KICAgICAgIjEyIg0KICAgIF0sDQogICAgImFuc3dlciI6IDAsDQogICAgImV4cGxhbmF0aW9uIjogIuato+aWueS9k+S9k+enr+WFrOW8j+S4ulY9YcKz44CC5Luj5YWl5qOx6ZW/YT0y77yM5b6XVj0ywrM9OOOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInNpbmdsZV9jaG9pY2UiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNjANCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0sDQogIHsNCiAgICAiaWQiOiAibWEtMDMyIiwNCiAgICAic3ViamVjdCI6ICJtYXRoIiwNCiAgICAidG9waWMiOiAi56uL5L2T5Yeg5L2V5Z+656GAIiwNCiAgICAic3RlbSI6ICLlupXpnaLljYrlvoTkuLoy44CB6auY5Li6M+eahOWchuafseeahOS9k+enr+aYryIsDQogICAgIm9wdGlvbnMiOiBbDQogICAgICAiNs+AIiwNCiAgICAgICI4z4AiLA0KICAgICAgIjI0z4AiLA0KICAgICAgIjEyz4AiDQogICAgXSwNCiAgICAiYW5zd2VyIjogMywNCiAgICAiZXhwbGFuYXRpb24iOiAi5ZyG5p+x5L2T56ev5YWs5byP5Li6Vj3PgHLCsmjjgILku6PlhaVyPTLjgIFoPTPvvIzlvpdWPc+Aw5cywrLDlzM9MTLPgOOAgiIsDQogICAgIm1pY3JvX3N0ZXAiOiB7DQogICAgICAic3RlcF90eXBlIjogInZhcmlhbnQiLA0KICAgICAgImVzdGltYXRlZF9zZWNvbmRzIjogNzUNCiAgICB9LA0KICAgICJ2aWRlb1VybCI6ICIiDQogIH0NCl0NCg==
+[
+  {
+    "id": "ma-001",
+    "subject": "math",
+    "topic": "集合",
+    "stem": "已知集合 A={-1,0,1,2}，B={0,1,2,3}，则 A∩B=",
+    "options": [
+      "{0,1,2}",
+      "{-1,0,1,2,3}",
+      "{-1,3}",
+      "{0,1}"
+    ],
+    "answer": 0,
+    "explanation": "交集由同时属于A和B的元素组成。0、1、2同时属于A和B，-1只属于A，3只属于B，所以A∩B={0,1,2}。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-002",
+    "subject": "math",
+    "topic": "集合",
+    "stem": "已知全集 U={1,2,3,4,5}，集合 A={1,3,5}，则A在U中的补集是",
+    "options": [
+      "{1,3,5}",
+      "{1,2,3,4,5}",
+      "{2,4}",
+      "{2,3,4}"
+    ],
+    "answer": 2,
+    "explanation": "补集由U中所有不属于A的元素组成。U中去掉1、3、5后剩下2、4，所以补集为{2,4}。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-003",
+    "subject": "math",
+    "topic": "不等式",
+    "stem": "不等式 2x-3<5 的解集是",
+    "options": [
+      "{x|x>4}",
+      "{x|x<4}",
+      "{x|x>1}",
+      "{x|x<1}"
+    ],
+    "answer": 1,
+    "explanation": "移项得2x<8，两边同时除以2（正数，不等号方向不变），得x<4，所以解集为{x|x<4}。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-004",
+    "subject": "math",
+    "topic": "不等式",
+    "stem": "不等式 x²-5x+6≤0 的解集是",
+    "options": [
+      "{x|x≤2或x≥3}",
+      "{x|x<2或x>3}",
+      "{x|2≤x≤3}",
+      "{x|x≥3}"
+    ],
+    "answer": 2,
+    "explanation": "因式分解得(x-2)(x-3)≤0。对应方程的两根为2和3，二次函数开口向上，函数值小于等于0的区间在两根之间，故解集为{x|2≤x≤3}。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-005",
+    "subject": "math",
+    "topic": "函数概念与性质",
+    "stem": "已知函数 f(x)=2x²-1，则 f(-1)=",
+    "options": [
+      "-3",
+      "3",
+      "-1",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "把x=-1代入：f(-1)=2×(-1)²-1=2×1-1=1。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-006",
+    "subject": "math",
+    "topic": "函数概念与性质",
+    "stem": "函数 f(x)=1/(x-2) 的定义域是",
+    "options": [
+      "{x|x>2}",
+      "{x|x≠2}",
+      "{x|x≥2}",
+      "{x|x<2}"
+    ],
+    "answer": 1,
+    "explanation": "分式有意义要求分母不为0，即x-2≠0，所以x≠2，定义域为{x|x≠2}。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-007",
+    "subject": "math",
+    "topic": "函数概念与性质",
+    "stem": "下列函数中，是奇函数的是",
+    "options": [
+      "y=x²",
+      "y=x²+1",
+      "y=x³",
+      "y=|x|"
+    ],
+    "answer": 2,
+    "explanation": "奇函数满足f(-x)=-f(x)。对于y=x³，f(-x)=(-x)³=-x³=-f(x)，所以它是奇函数；其余三个都满足f(-x)=f(x)，是偶函数。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-008",
+    "subject": "math",
+    "topic": "函数概念与性质",
+    "stem": "函数 f(x)=x²-4x+3 在区间[0,3]上的最小值是",
+    "options": [
+      "-1",
+      "0",
+      "3",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "配方得f(x)=(x-2)²-1。当x=2时取最小值-1，且2在区间[0,3]内，所以最小值是-1。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-009",
+    "subject": "math",
+    "topic": "指数与对数",
+    "stem": "计算 2³+log₂8 的值是",
+    "options": [
+      "9",
+      "10",
+      "14",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "2³=8；因为2³=8，所以log₂8=3。两者相加得8+3=11。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-010",
+    "subject": "math",
+    "topic": "指数与对数",
+    "stem": "计算 log₂16 的值是",
+    "options": [
+      "8",
+      "4",
+      "2",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "设log₂16=t，则2^t=16。因为2⁴=16，所以t=4，即log₂16=4。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-011",
+    "subject": "math",
+    "topic": "指数与对数",
+    "stem": "计算 (1/2)⁻² 的值是",
+    "options": [
+      "4",
+      "-4",
+      "1/4",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "负指数表示取倒数：(1/2)⁻²=1/((1/2)²)=1/(1/4)=4，也可以写成2²=4。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-012",
+    "subject": "math",
+    "topic": "三角函数",
+    "stem": "计算 sin30°+cos60° 的值是",
+    "options": [
+      "0",
+      "1/2",
+      "1",
+      "√3/2"
+    ],
+    "answer": 2,
+    "explanation": "sin30°=1/2，cos60°=1/2，所以原式=1/2+1/2=1。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-013",
+    "subject": "math",
+    "topic": "三角函数",
+    "stem": "计算 cos120° 的值是",
+    "options": [
+      "1/2",
+      "√3/2",
+      "-√3/2",
+      "-1/2"
+    ],
+    "answer": 3,
+    "explanation": "120°是第二象限角，其余弦值为负。由cos(180°-60°)=-cos60°，得cos120°=-1/2。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-014",
+    "subject": "math",
+    "topic": "三角函数",
+    "stem": "函数 y=2sin x 的最小正周期是",
+    "options": [
+      "π/2",
+      "2π",
+      "π",
+      "4π"
+    ],
+    "answer": 1,
+    "explanation": "函数y=Asin(ωx+φ)的最小正周期为2π/|ω|。这里ω=1，所以周期T=2π/1=2π，系数2不影响周期。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-015",
+    "subject": "math",
+    "topic": "三角函数",
+    "stem": "已知 sinα=3/5，且α是第二象限角，则 cosα=",
+    "options": [
+      "-4/5",
+      "4/5",
+      "-3/5",
+      "3/5"
+    ],
+    "answer": 0,
+    "explanation": "由sin²α+cos²α=1，得cos²α=1-(3/5)²=16/25，所以cosα=±4/5。因为α在第二象限，余弦值为负，故cosα=-4/5。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-016",
+    "subject": "math",
+    "topic": "数列",
+    "stem": "在等差数列中，第3项为7，第5项为11，则首项为",
+    "options": [
+      "1",
+      "5",
+      "3",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "设公差为d，则a5-a3=2d，即11-7=2d，得d=2。再由a3=a1+2d，得7=a1+4，所以a1=3。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-017",
+    "subject": "math",
+    "topic": "数列",
+    "stem": "等比数列 1,2,4,8,… 的前5项和是",
+    "options": [
+      "15",
+      "16",
+      "32",
+      "31"
+    ],
+    "answer": 3,
+    "explanation": "该数列首项为1，公比为2。前5项依次为1、2、4、8、16，相加得1+2+4+8+16=31。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-018",
+    "subject": "math",
+    "topic": "数列",
+    "stem": "已知等差数列的首项为1，公差为2，则它的前10项和为",
+    "options": [
+      "90",
+      "100",
+      "110",
+      "55"
+    ],
+    "answer": 1,
+    "explanation": "第10项a10=1+(10-1)×2=19。前10项和S10=(1+19)×10/2=100。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-019",
+    "subject": "math",
+    "topic": "平面向量",
+    "stem": "已知向量 a=(1,2)，b=(3,-1)，则 a+b=",
+    "options": [
+      "(4,1)",
+      "(2,3)",
+      "(-2,-3)",
+      "(3,-2)"
+    ],
+    "answer": 0,
+    "explanation": "向量加法按坐标分别相加：a+b=(1+3,2+(-1))=(4,1)。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-020",
+    "subject": "math",
+    "topic": "平面向量",
+    "stem": "已知向量 a=(2,1)，b=(1,3)，则 a·b=",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "数量积等于对应坐标乘积之和：a·b=2×1+1×3=2+3=5。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-021",
+    "subject": "math",
+    "topic": "平面向量",
+    "stem": "已知向量 a=(1,2)，b=(2,m)，且 a与b共线，则 m=",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "-4"
+    ],
+    "answer": 2,
+    "explanation": "两向量共线的条件是坐标交叉相乘相等：1×m=2×2，即m=4。也可由b=2a直接看出m=4。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-022",
+    "subject": "math",
+    "topic": "直线与圆",
+    "stem": "已知点 A(1,2)，B(4,6)，则线段AB的长度为",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "由两点间距离公式，|AB|=√((4-1)²+(6-2)²)=√(9+16)=√25=5。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-023",
+    "subject": "math",
+    "topic": "直线与圆",
+    "stem": "过点 (1,2) 和 (3,6) 的直线的斜率是",
+    "options": [
+      "1",
+      "1/2",
+      "3",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "由斜率公式k=(y2-y1)/(x2-x1)=(6-2)/(3-1)=4/2=2。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-024",
+    "subject": "math",
+    "topic": "直线与圆",
+    "stem": "圆 (x-1)²+(y+2)²=9 的圆心和半径分别是",
+    "options": [
+      "圆心(1,2)，半径3",
+      "圆心(-1,2)，半径3",
+      "圆心(1,-2)，半径3",
+      "圆心(-1,-2)，半径9"
+    ],
+    "answer": 2,
+    "explanation": "圆的标准方程为(x-a)²+(y-b)²=r²，圆心为(a,b)，半径为r。对比可得圆心(1,-2)，r²=9，即r=3。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-025",
+    "subject": "math",
+    "topic": "直线与圆",
+    "stem": "直线 y=x+2 与圆 x²+y²=1 的位置关系是",
+    "options": [
+      "相离",
+      "相交",
+      "相切",
+      "无法确定"
+    ],
+    "answer": 0,
+    "explanation": "直线化为x-y+2=0，圆心(0,0)到直线的距离d=|2|/√(1²+(-1)²)=√2。因为d=√2>1（圆的半径），所以直线与圆相离。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-026",
+    "subject": "math",
+    "topic": "圆锥曲线基础",
+    "stem": "椭圆 x²/25+y²/9=1 的焦距是",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "34"
+    ],
+    "answer": 1,
+    "explanation": "椭圆的a²=25，b²=9，则c²=a²-b²=25-9=16，c=4。焦距为2c=8，注意不是c。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-027",
+    "subject": "math",
+    "topic": "圆锥曲线基础",
+    "stem": "双曲线 x²/4-y²/5=1 的离心率是",
+    "options": [
+      "1/2",
+      "2/3",
+      "3",
+      "3/2"
+    ],
+    "answer": 3,
+    "explanation": "双曲线中a²=4，b²=5，则c²=a²+b²=4+5=9，c=3，a=2。离心率e=c/a=3/2。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-028",
+    "subject": "math",
+    "topic": "概率与统计",
+    "stem": "袋中有3个红球和2个白球，除颜色外完全相同。从中随机摸出1个球，摸到红球的概率是",
+    "options": [
+      "3/5",
+      "2/5",
+      "1/2",
+      "3/2"
+    ],
+    "answer": 0,
+    "explanation": "球的总数为3+2=5，红球有3个，所以摸到红球的概率P=3/5。概率不可能大于1，可据此排除3/2。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-029",
+    "subject": "math",
+    "topic": "概率与统计",
+    "stem": "数据 3,5,7,9,11 的平均数是",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "平均数等于所有数据之和除以数据个数：(3+5+7+9+11)/5=35/5=7。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-030",
+    "subject": "math",
+    "topic": "概率与统计",
+    "stem": "数据 2,5,3,8,7 的中位数是",
+    "options": [
+      "3",
+      "7",
+      "5",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "中位数要先排序。将数据从小到大排列为2,3,5,7,8，正中间的数是5，所以中位数为5。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-031",
+    "subject": "math",
+    "topic": "立体几何基础",
+    "stem": "棱长为2的正方体的体积是",
+    "options": [
+      "8",
+      "4",
+      "6",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "正方体体积公式为V=a³。代入棱长a=2，得V=2³=8。",
+    "micro_step": {
+      "step_type": "single_choice",
+      "estimated_seconds": 60
+    },
+    "videoUrl": ""
+  },
+  {
+    "id": "ma-032",
+    "subject": "math",
+    "topic": "立体几何基础",
+    "stem": "底面半径为2、高为3的圆柱的体积是",
+    "options": [
+      "6π",
+      "8π",
+      "24π",
+      "12π"
+    ],
+    "answer": 3,
+    "explanation": "圆柱体积公式为V=πr²h。代入r=2、h=3，得V=π×2²×3=12π。",
+    "micro_step": {
+      "step_type": "variant",
+      "estimated_seconds": 75
+    },
+    "videoUrl": ""
+  }
+]
