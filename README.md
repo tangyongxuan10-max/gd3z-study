@@ -1,1 +1,310 @@
-IyDlub/kuJzpq5jogYzpq5jogIPvvIgzK+ivgeS5pu+8ieWtpuS5oOezu+e7nwoK5LiA5Liq6Z2i5ZCRIGlQaG9uZSDnmoTnuq/pnZnmgIHlpIfogIPlupTnlKjvvJror63mlofjgIHmlbDlrabjgIHoi7Hor63kuInnp5Hljp/liJvpgInmi6npopjvvIzpu5jorqTlj6rnu5nigJzku4rml6UgMyDkuKrlsI/mraXigJ3nmoTmnoHnroDor77ooajvvIzmlK/mjIHnn6Xor4blnLDlm77jgIHlm5vmraXlsI/oioLjgIEyNSDliIbpkp/kuJPms6jjgIHmr4/ml6Xmtojnga3ml6fplJnpopjjgIHnu4PkuaDov5vluqboh6rliqjkv53lrZjjgIHogIPor5XlgJLorqHml7bkuI4gQmFzZTY0IOaVsOaNruWkh+S7ve+8jOW5tuWPr+WuieijheWIsCBpUGhvbmUg5Li75bGP5bmV56a757q/5L2/55So44CCCgoqKue6v+S4iuWcsOWdgO+8iEdpdEh1YiBQYWdlc++8ie+8mioqIDxodHRwczovL3Rhbmd5b25neHVhbjEwLW1heC5naXRodWIuaW8vZ2Qzei1zdHVkeS8+CgotICoq6Zu25ZCO56uv44CB6Zu25qGG5p625L6d6LWWKirvvJrlhajpg6ggSFRNTC9DU1MvSlMg5ZKM6aKY5bqT5YaF6IGU5Zyo6aG16Z2i5Lit77yb6Iux6K+t6ZiF6K+76KeG6aKR6ZqP6aG555uu5LiA6LW36YOo572y77yM6YCa6L+H5ZCM5rqQIGA8aWZyYW1lPmAg5YaF5bWM5pKt5pS+77yM5LiN5b2x5ZON5YW25L2Z56a757q/5Yqf6IO944CCCi0gKirnp7vliqjkvJjlhYgqKu+8muaMiSAzMjDigJM0MzBweCDnq5blsY/orr7orqHvvIwzNzXDlzgxMiDkuLrln7rlh4bvvIzpobXpnaLkuI3lh7rnjrDmqKrlkJHmu5rliqjjgIIKLSAqKuacrOWcsOaVsOaNrioq77ya5omA5pyJ5a2m5Lmg5pWw5o2u5L+d5a2Y5ZyoIGBsb2NhbFN0b3JhZ2Vg77yM5LiN5LiK5Lyg5Lu75L2V5pyN5Yqh5Zmo44CCCi0gKirkuKTlpZflvaLmgIEqKu+8mkhUVFBTL1BXQSDniYjvvIjlj6/mt7vliqDliLDkuLvlsY/luZXvvInvvIsg5Y2V5paH5Lu256a757q/54mI77yI5Y+vIEFpckRyb3Ag5YiwIGlQaG9uZe+8ieOAggoKLS0tCgojIyDkuIDjgIHpobnnm67mlofku7YKCmBgYHRleHQK5bm/5LicMyvor4HkuablrabkuaDns7vnu58vCuKUnOKUgOKUgCBpbmRleC5odG1sICAgICAgICAgICAgICAgICAgICAgICMg5Li75bqU55So77yI5bey5YaF6IGUIENTUy9KUy/popjlupPvvIzpg6jnvbLlhaXlj6PvvIkK4pSc4pSA4pSAIG1hbmlmZXN0LndlYm1hbmlmZXN0ICAgICAgICAgICAgIyBQV0Eg6YWN572u77yIc3RhbmRhbG9uZSAvIOebuOWvuSBzdGFydF91cmzjgIFzY29wZe+8iQrilJzilIDilIAgc3cuanMgICAgICAgICAgICAgICAgICAgICAgICAgICAjIOWPr+mAiSBTZXJ2aWNlIFdvcmtlcu+8jOemu+e6v+e8k+WtmCBhcHAgc2hlbGwK4pSc4pSA4pSAIGljb25zLwrilIIgICDilJzilIDilIAgaWNvbi0xODAucG5nICAgICAgICAgICAgICAgICMgaU9TIOS4u+Wxj+W5leWbvuagh++8iGFwcGxlLXRvdWNoLWljb27vvIkK4pSCICAg4pSc4pSA4pSAIGljb24tMTkyLnBuZyAgICAgICAgICAgICAgICAjIEFuZHJvaWQvUFdBIOW4uOeUqOWbvuaghwrilIIgICDilJzilIDilIAgaWNvbi01MTIucG5nICAgICAgICAgICAgICAgICMgUFdBIOmrmOWIhui+qOeOh+WbvuaghwrilIIgICDilJTilIDilIAgaWNvbi1tYXNrYWJsZS01MTIucG5nICAgICAgICMgQW5kcm9pZCDoh6rpgILlupTpga7nvanlm77moIcK4pSc4pSA4pSAIHN0YW5kYWxvbmUvCuKUgiAgIOKUlOKUgOKUgCBpbmRleC1zdGFuZGFsb25lLmh0bWwgICAgICAgIyDljZXmlofku7bnprvnur/niYjvvIjlm77moIfjgIHpopjlupPjgIHpgLvovpHlhajpg6jlhoXogZTvvIkK4pSc4pSA4pSAIGNvbnRlbnQvICAgICAgICAgICAgICAgICAgICAgICAgIyDljp/lp4vpopjlupPvvIjmnoTlu7rmupDvvIzpnZ7ov5DooYzml7bkvp3otZbvvIkK4pSCICAg4pSc4pSA4pSAIGNoaW5lc2UuanNvbgrilIIgICDilJzilIDilIAgbWF0aC5qc29uCuKUgiAgIOKUlOKUgOKUgCBlbmdsaXNoLmpzb24K4pSc4pSA4pSAIHNyYy8gICAgICAgICAgICAgICAgICAgICAgICAgICAgIyDmnoTlu7rmupDvvIjmlLnov5nph4znmoTmlofku7blkI7ph43mlrDnlJ/miJDvvIkK4pSCICAg4pSc4pSA4pSAIHNoZWxsLmh0bWwgICAgICAgICAgICAgICAgICAjIEhUTUwg6aqo5p625LiOIFBXQSBtZXRhCuKUgiAgIOKUnOKUgOKUgCBhcHAuY3NzICAgICAgICAgICAgICAgICAgICAgIyDlhajpg6jmoLflvI8K4pSCICAg4pSU4pSA4pSAIGFwcC5qcyAgICAgICAgICAgICAgICAgICAgICAjIOWFqOmDqOS6pOS6kumAu+i+kQrilJzilIDilIAgdG9vbHMvCuKUgiAgIOKUnOKUgOKUgCBidWlsZC5weSAgICAgICAgICAgICAgICAgICAgIyDmnoTlu7rvvJrmoKHpqozpopjlupMg4oaSIOWGheiBlOeUn+aIkOS4pOS4qiBIVE1MCuKUgiAgIOKUnOKUgOKUgCBtYWtlX2ljb25zLnB5ICAgICAgICAgICAgICAgIyDph43mlrDnlJ/miJAgaWNvbnMvIOS4i+eahCBQTkcg5Zu+5qCHCuKUgiAgIOKUnOKUgOKUgCBxYS5tanMgICAgICAgICAgICAgICAgICAgICAgIyDlhajph48gRWRnZS9DaHJvbWl1bSDpqozmlLbvvIg5MyDpobnvvIkK4pSCICAg4pSc4pSA4pSAIHN3LXVwZGF0ZS10ZXN0Lm1qcyAgICAgICAgICAjIFNXIOabtOaWsOaPkOekuiAvIOaOpeeuoSAvIOWuieijheWksei0peS4k+mhue+8iDE1IOmhue+8iQrilIIgICDilJzilIDilIAgbWljcm8tdGVzdC5tanMgICAgICAgICAgICAgICMg5b6u5a2m5Lmg5LiT6aG56aqM5pS2CuKUgiAgIOKUnOKUgOKUgCBwcm9kdWN0LXRlc3QubWpzICAgICAgICAgICAgIyDkuqflk4HljJbkuJPpobnpqozmlLbvvIjor77ooagv5bCP6IqCL+mUmemimC/kuJPms6gv5aSH5Lu977yJCuKUgiAgIOKUnOKUgOKUgCB2aWRlby10ZXN0Lm1qcyAgICAgICAgICAgICAgIyDmlZnlrabop4bpopHmkq3mlL7kuJPpobnpqozmlLYK4pSCICAg4pSc4pSA4pSAIHJlbmRlcl9yZXBvcnQucHkgICAgICAgICAgICAjIOeUn+aIkOmAgeWuoeaKpeWRiiBIVE1MCuKUgiAgIOKUlOKUgOKUgCBwYWNrYWdlX3N1Ym1pc3Npb24ucHkgICAgICAgIyDnlJ/miJDkuqTku5ggemlwCuKUnOKUgOKUgCBhdXRvX3Byb2Nlc3NfdmlkZW9zLnB5ICAgICAgICAgICMg6KeG6aKRIOKGkiDpn7PpopEg4oaSIFdoaXNwZXIg6L2s5YaZ77yI6Zi25q615LiA77yJCuKUnOKUgOKUgCBhaV9leHRyYWN0X2NhcmRzLnB5ICAgICAgICAgICAgICMg6L2s5YaZIOKGkiDnn6Xor4bljaEgKyDphY3lpZfpopjvvIjpmLbmrrXkuozvvIkK4pSc4pSA4pSAIGRvY3MvCuKUgiAgIOKUlOKUgOKUgCBWSURFT19QSVBFTElORS5tZCAgICAgICAgICAgIyDop4bpopHovaznn6Xor4bljaHlrozmlbTmk43kvZzor7TmmI4K4pSc4pSA4pSAIHNjcmVlbnNob3RzLyAgICAgICAgICAgICAgICAgICAgIyDoh6rliqjpqozmlLbmiKrlm77vvIg0NSDlvKDvvIzlvIDlj5HnlKjvvIzlj6/liKDpmaTvvIkK4pSU4pSA4pSAIFJFQURNRS5tZApgYGAKCj4g6YOo572y5pe25Y+q6ZyA6KaBIGBpbmRleC5odG1sYOOAgWBtYW5pZmVzdC53ZWJtYW5pZmVzdGDjgIFgc3cuanNg44CBYGljb25zL2DvvJsgIAo+IOWNleaWh+S7tueJiOWPqumcgOimgSBgc3RhbmRhbG9uZS9pbmRleC1zdGFuZGFsb25lLmh0bWxg44CCYHNyYy9g44CBYGNvbnRlbnQvYOOAgWB0b29scy9gIOaYr+W8gOWPkea6kOaWh+S7tu+8jOS4jeS8muW9seWTjee6v+S4iui/kOihjOOAggoKLS0tCgojIyDkuozjgIHnm7TmjqXpg6jnvbLvvIjmjqjojZDvvIzmlK/mjIHigJzmt7vliqDliLDkuLvlsY/luZXigJ3vvIkKClBXQSDlronoo4XlkowgU2VydmljZSBXb3JrZXIg6ZyA6KaBICoqSFRUUFMqKu+8iGBsb2NhbGhvc3RgIOmZpOWklu+8ieOAguS7peS4i+S7u+mAieS4gOenjeOAggoKIyMjIDEuIEdpdEh1YiBQYWdlcwoKMS4g5paw5bu6IEdpdEh1YiDku5PlupPvvIjkvovlpoIgYGdkM3otc3R1ZHlg77yJ77yM5oqK5pys6aG555uuKirmoLnnm67lvZXkuIsqKueahOaWh+S7tuS4iuS8oOWIsOS7k+W6k+agueebruW9le+8iOiHs+WwkeWMheWQqyBgaW5kZXguaHRtbGDjgIFgbWFuaWZlc3Qud2VibWFuaWZlc3Rg44CBYHN3LmpzYOOAgWBpY29ucy9g77yJ44CCCjIuIOaJk+W8gOS7k+W6kyAqKlNldHRpbmdzIOKGkiBQYWdlcyoq44CCCjMuICoqQnVpbGQgYW5kIGRlcGxveW1lbnQg4oaSIFNvdXJjZSoqIOmAieaLqSBgRGVwbG95IGZyb20gYSBicmFuY2hg77yM5YiG5pSv6YCJIGBtYWluYO+8jOebruW9lemAiSBgLyAocm9vdClg77yM5L+d5a2Y44CCCjQuIOetieW+hSAx4oCTMiDliIbpkp/vvIzorr/pl64gYGh0dHBzOi8vPOS9oOeahOeUqOaIt+WQjT4uZ2l0aHViLmlvL2dkM3otc3R1ZHkvYOOAggo1LiDoi6Xku5PlupPlkI3kuI3mmK8gYDznlKjmiLflkI0+LmdpdGh1Yi5pb2DvvIzpobXpnaLkvJrov5DooYzlnKjlrZDot6/lvoTkuIvvvJvmnKzpobnnm67lhajpg6jkvb/nlKjnm7jlr7not6/lvoTvvIzlj6/ku6Xnm7TmjqXlt6XkvZzjgIIKCiMjIyAyLiBOZXRsaWZ577yI5pyA566A5Y2V77ya5ouW5ou95LiK5Lyg77yJCgoxLiDmiZPlvIAgPGh0dHBzOi8vYXBwLm5ldGxpZnkuY29tL2Ryb3A+44CCCjIuIOaLluWFpeW3sue7j+WHhuWkh+WlveeahCBgZGlzdC1uZXRsaWZ5L2Ag5paH5Lu25aS577yI5LiN6KaB5ouW6aG555uu5qC555uu5b2V77yM6YG/5YWN5oqK5rqQ56CB44CB6aKY5bqT5rqQ5paH5Lu25ZKM5oiq5Zu+5LiA6LW35Y+R5biD77yJ44CCCjMuIOetieW+heeUn+aIkCBgaHR0cHM6Ly94eHh4Lm5ldGxpZnkuYXBwYCDlnLDlnYDvvIznlKggaVBob25lIFNhZmFyaSDmiZPlvIDljbPlj6/jgIIKNC4g6Iul6L+e5o6lIEdpdCDku5PlupPpg6jnvbLvvJpCdWlsZCBjb21tYW5kIOeVmeepuu+8jFB1Ymxpc2ggZGlyZWN0b3J5IOWhqyBgZGlzdC1uZXRsaWZ5YOOAggo1LiDlvZPliY3msqHmnInlj6/nlKjnmoQgTmV0bGlmeSDlh63or4Hml7bvvIzor7fnnIsgW2Bkb2NzL05FVExJRllfREVQTE9ZLm1kYF0oZG9jcy9ORVRMSUZZX0RFUExPWS5tZCnvvJvkuI3opoHmiormnKzlnLAgNDA0IOWcsOWdgOW9k+S9nOe6v+S4iuWcsOWdgOOAggoKIyMjIDMuIFZlcmNlbAoKMS4g5ZyoIDxodHRwczovL3ZlcmNlbC5jb20+IOmAieaLqSAqKkFkZCBOZXcg4oaSIFByb2plY3QqKu+8jOWvvOWFpeWtmOaUvuacrOmhueebrueahCBHaXQg5LuT5bqT44CCCjIuIEZyYW1ld29yayBQcmVzZXQg6YCJICoqT3RoZXIqKu+8m0J1aWxkIENvbW1hbmQg55WZ56m677ybT3V0cHV0IERpcmVjdG9yeSDloasgYC5g44CCCjMuIERlcGxvee+8jOiOt+W+lyBgaHR0cHM6Ly94eHh4LnZlcmNlbC5hcHBgIOWcsOWdgOOAggoKIyMjIDQuIENsb3VkZmxhcmUgUGFnZXMKCjEuIOaJk+W8gCBDbG91ZGZsYXJlIERhc2hib2FyZCDihpIgKipXb3JrZXJzICYgUGFnZXMg4oaSIENyZWF0ZSDihpIgUGFnZXMqKuOAggoyLiDpgInmi6kgKipEaXJlY3QgVXBsb2FkKiog5LiK5Lyg6aG555uu5paH5Lu25aS577yM5oiW6L+e5o6lIEdpdCDku5PlupPjgIIKMy4gQnVpbGQgY29tbWFuZCDnlZnnqbrvvIxCdWlsZCBvdXRwdXQgZGlyZWN0b3J5IOWhqyBgL2DvvIxEZXBsb3njgIIKNC4g6I635b6XIGBodHRwczovL3h4eHgucGFnZXMuZGV2YCDlnLDlnYDjgIIKCj4gKirmm7TmlrDpg6jnvbLlkI7nnIvkuI3liLDmlrDniYjmnKzvvJ8qKiDlhYjmioogYHN3LmpzYCDnmoQgYENBQ0hFX05BTUVg77yI5b2T5YmNIGB2MS4yLjBg77yJ5pS55oiQ5LiA5Liq5paw54mI5pys5Y+35bm26YeN5paw6YOo572y44CC5paw54mI5pys5Lya5YWI5YGc5ZyoIHdhaXRpbmfvvJvlvZPliY3pobXpnaLlupXpg6jlh7rnjrDigJzlj5HnjrDmlrDniYjmnKzvvIzor7fliLfmlrDku6Xojrflj5bmnIDmlrDlhoXlrrnigJ3mj5DnpLrvvIzngrnigJzliLfmlrDigJ3lkI7lj5HpgIEgYFNLSVBfV0FJVElOR2DvvIzmjqXnrqHlrozmiJDkvJroh6rliqggcmVsb2Fk44CC6IulIDQg56eS5YaF5pyq5o6l566h77yM5o+Q56S65Lya5pS55Li64oCc5pu05paw5bey5LiL6L2977yM6K+35a6M5YWo5YWz6ZetIEFwcCDlkI7ph43mlrDmiZPlvIDigJ3vvIzkuI3kvJrnmb3lsY/miJbljaHmrbvvvJvmlrDniYjmnKzlronoo4XlpLHotKXvvIjnvJPlrZjotYTmupDnvLrlpLHnrYnvvInml7bml6fniYjmnKznu6fnu63lj6/nlKjvvIzkuI3kvJror6/lvLnmj5DnpLrjgILpppbmrKHlronoo4XkuI3kvJrlvLnmj5DnpLrvvJvljZXmlofku7bniYjkuI3ms6jlhowgU1fjgIIKCi0tLQoKIyMg5LiJ44CB5pys5Zyw6aKE6KeICgrkuI3og73lj4zlh7sgYGluZGV4Lmh0bWxgIOadpea1i+ivlSBQV0Eg5a6J6KOFL+emu+e6v+e8k+WtmO+8m+ivt+eUqOacrOWcsOmdmeaAgeacjeWKoeWZqO+8mgoKYGBgYmFzaApjZCDlub/kuJwzK+ivgeS5puWtpuS5oOezu+e7nwpweXRob24gLW0gaHR0cC5zZXJ2ZXIgODA4MApgYGAKCueEtuWQjuiuv+mXriBgaHR0cDovL2xvY2FsaG9zdDo4MDgwL2DjgIIgIArlnKjnlLXohJHkuIrlj6/ku6XnlKggQ2hyb21lL0VkZ2Ug55qE4oCc6K6+5aSH5qih5ouf4oCd5p+l55yLIGlQaG9uZSDlsLrlr7jvvJvkvYYgKirmt7vliqDliLDkuLvlsY/luZXjgIHnirbmgIHmoI/lkozlronlhajljLrlj6rmnInnnJ/mnLrmiY3og73mnIDnu4jpqozmlLYqKuOAggoKLS0tCgojIyDlm5vjgIFpUGhvbmUg5a6J6KOF5q2l6aqk77yISFRUUFMg54mI77yJCgoxLiDnlKggKipTYWZhcmkqKiDmiZPlvIDlt7Lpg6jnvbLnmoQgSFRUUFMg5Zyw5Z2A77yI5LiN6KaB55So5b6u5L+h5YaF572u5rWP6KeI5Zmo44CBQ2hyb21lIGZvciBpT1Mg5oiW5paH5Lu26aKE6KeI77yJ44CCCjIuIOmhtemdouato+W4uOWKoOi9veWQju+8jOeCuSBTYWZhcmkg5bqV6YOo55qEICoq5YiG5LqrKiog5oyJ6ZKu77yI5pa55qGG5ZCR5LiK566t5aS077yJ44CCCjMuIOWQkeS4i+aJvuWIsCAqKua3u+WKoOWIsOS4u+Wxj+W5lSoq77yM54K55a6D44CCCjQuIOWQjeensOehruiupOaYryAqKjMr6K+B5Lmm5a2m5LmgKirvvIjlpoLooqvmiKrmlq3vvIzlj6/miYvliqjmlLnnn63vvInvvIzngrnlj7PkuIrop5IgKirmt7vliqAqKuOAggo1LiDlm57liLDkuLvlsY/luZXvvIzngrnlh7vmlrDlm77moIflkK/liqjjgILlupTmu6HotrPvvJoKICAgLSDlhajlsY/lkK/liqjvvIzmsqHmnIkgU2FmYXJpIOWcsOWdgOagj+WSjOW6lemDqOW3peWFt+agj++8mwogICAtIOmhtumDqOeKtuaAgeagj+aWh+Wtl+S4uua1heiJsu+8jOWGheWuueS4jeiiq+WImOa1ty/ngbXliqjlspvpga7mjKHvvJsKICAgLSDpppbpobXjgIHnu4PkuaDjgIHplJnpopjmnKzjgIHmiJHnmoTlm5vkuKogVGFiIOato+W4uOWIh+aNouOAggoKPiDpppbmrKHlronoo4XlkI7lu7rorq7ogZTnvZHmiZPlvIDkuIDmrKHvvIzorqkgU2VydmljZSBXb3JrZXIg5oqKIGFwcCBzaGVsbCDnvJPlrZjkuIvmnaXvvJvkuYvlkI7po57ooYzmqKHlvI/kuZ/og73ov5vlhaXjgIIgIAo+IOWmguaenOWIhuS6q+mdouadv+mHjOayoeacieKAnOa3u+WKoOWIsOS4u+Wxj+W5leKAne+8muehruiupOaYryBTYWZhcmnjgIHlnLDlnYDmmK8gSFRUUFPjgIHkuI3mmK/ml6Dnl5XmtY/op4jvvJtpT1MgMTYg5Lul5LiL5pen54mI5Y+v6IO96KaB5oqK6aG16Z2i5Yqg5YWl5Lmm562+5ZCO5YaN5LuO5YiG5Lqr6I+c5Y2V5p+l5om+44CCCgotLS0KCiMjIOS6lOOAgeWNleaWh+S7tuemu+e6v+eJiO+8iEFpckRyb3Ag5YiwIGlQaG9uZe+8iQoK5paH5Lu277yaYHN0YW5kYWxvbmUvaW5kZXgtc3RhbmRhbG9uZS5odG1sYO+8iOe6piAyNzcgS0LvvIzlhajpg6jlhoXlrrnlhoXogZTvvIzmlq3nvZHlj6/nlKjvvInjgIIKCiMjIyDmk43kvZzmraXpqqQKCjEuIOWcqCBNYWMvUEMg5LiK6YCa6L+HICoqQWlyRHJvcCoqIOaKiiBgaW5kZXgtc3RhbmRhbG9uZS5odG1sYCDlj5HpgIHliLAgaVBob25l77yb5ZyoIGlQaG9uZSDkuIrpgInmi6kgKirlrZjlgqjliLDigJzmlofku7bigJ0qKuOAggoyLiDmiZPlvIAgaVBob25lIOeahCAqKuaWh+S7tiBBcHAqKu+8jOaJvuWIsOivpSBIVE1MIOaWh+S7tuOAggozLiDngrnmjInmlofku7bjgILoi6Xns7vnu5/nm7TmjqXlnKjigJzlv6vpgJ/mn6XnnIvigJ3kuK3miZPlvIDkuJTmoLflvI/mraPluLjvvIzlj6/nm7TmjqXkvb/nlKjjgIIKNC4g6Iul5b+r6YCf5p+l55yL6ZmQ5Yi26ISa5pys5oiW5qC35byP77ya54K55YiG5Lqr5oyJ6ZKuIOKGkiAqKueUqCBTYWZhcmkg5omT5byAKirvvIjkuI3lkIwgaU9TIOeJiOacrOiPnOWNleaWh+Wtl+eVpeacieW3ruW8gu+8m+S5n+WPr+WFiOWcqOKAnOaWh+S7tuKAneS4remVv+aMiSDihpIg5YWx5LqrIOKGkiDmi7fotJ3pk77mjqXvvIzlho3lnKggU2FmYXJpIOWcsOWdgOagj+aJk+W8gCBgZmlsZTovL2Ag6Lev5b6E77yJ44CCCjUuIOWcqCBTYWZhcmkg5Lit56Gu6K6k6aG16Z2i5a6M5pW077yI6IO955yL5YiwIDEwNiDpgZPpopjjgIHlm5vkuKogVGFi44CB5Zu+5qCH77yJ44CCCjYuIOeCuSBTYWZhcmkg5YiG5LqrIOKGkiAqKua3u+WKoOWIsOS4u+Wxj+W5lSoqIOKGkiDmt7vliqDjgIIKNy4g5pat572R5ZCO5LuO5Li75bGP5bmV5Zu+5qCH5ZCv5Yqo77yM56Gu6K6k5LuN5Y+v5YGa6aKY44CB6ZSZ6aKY5pys44CB6K6h5YiS44CB5pWw5o2u5oyB5LmF5YyW44CCCgojIyMg6YeN6KaB6ZmQ5Yi2CgotIGBmaWxlOi8vYCDpobXpnaIqKuS4jeiDveazqOWGjCBTZXJ2aWNlIFdvcmtlcioq77yM5LmfKirkuI3og73lronoo4UgbWFuaWZlc3QqKu+8m+WNleaWh+S7tueJiOacrOi6q+S4jeS+nei1luWug+S7rO+8jOaJgOS7peaWree9keWPr+eUqO+8jOS9huKAnOa3u+WKoOWIsOS4u+Wxj+W5leKAneWcqOmDqOWIhiBpT1Mg54mI5pys5LiK5Y+v6IO96KKr6ZmQ5Yi25oiW5LiN5pi+56S644CCCi0g6IulIGBmaWxlOi8vYCDml6Dms5Xmt7vliqDliLDkuLvlsY/luZXvvIzmnInkuKTkuKrmm7/ku6PmlrnmoYjvvJoKICAxLiAqKuaOqOiNkCoq77ya5oqK5Li76aG555uu6YOo572y5YiwIEhUVFBT77yM5YaN5oyJ56ys5Zub6IqC5a6J6KOF77yb5Y2V5paH5Lu254mI57un57ut5L2c5Li656a757q/5aSH5Lu9L+WIhuS6q+aWh+S7tuOAggogIDIuIOWcqOeUteiEkeWSjCBpUGhvbmUg5ZCM5LiAIFdpLUZpIOS4i+i/kOihjCBgcHl0aG9uIC1tIGh0dHAuc2VydmVyIDgwODBg77yMaVBob25lIFNhZmFyaSDmiZPlvIAgYGh0dHA6Ly8855S16ISR5bGA5Z+f572RSVA+OjgwODAvYOOAgueUqOS6juS4tOaXtumihOiniOWPr+S7pe+8jOS9huWxgOWfn+e9kSBIVFRQIOS4jeaYr+WuieWFqOS4iuS4i+aWh++8jFNlcnZpY2UgV29ya2VyL+WujOaVtCBQV0Eg6IO95Yqb5LiN5Y+v55So44CCCi0g5Y2V5paH5Lu254mI55qEIGBsb2NhbFN0b3JhZ2VgIOW9kuWxniBgZmlsZTovL2DvvJvlpoLmnpzmlofku7booqvnp7vliqjjgIHph43lkb3lkI3miJYgaU9TIOa4heeQhuaWh+S7tue8k+WtmO+8jOaVsOaNruWPr+iDveivu+S4jeWIsOOAgumHjeimgei/m+W6puivt+WcqOKAnOaIkeeahCDihpIg5aSH5Lu95a2m5Lmg5pWw5o2u4oCd6YeM5aSN5Yi2IEpTT04g5L+d5a2Y44CCCgotLS0KCiMjIOWFreOAgeWbvuagh+abv+aNogoK5b2T5YmNIGBpY29ucy9gIOW3suWMheWQq+WPr+eUqOeahCAxODAvMTkyLzUxMiBQTkfjgILoi6XopoHmjaLmiJDoh6rlt7HnmoTlm77moIfvvJoKCjEuIOWHhuWkh+Wbm+W8oCBQTkfvvIjlu7rorq7lkIzmupDorr7orqHvvInvvJoKICAgLSBgaWNvbnMvaWNvbi0xODAucG5nYO+8mjE4MMOXMTgw77yMaU9TIOS4u+Wxj+W5leWbvuagh++8jOW7uuiuruS4jemAj+aYju+8mwogICAtIGBpY29ucy9pY29uLTE5Mi5wbmdg77yaMTkyw5cxOTLvvJsKICAgLSBgaWNvbnMvaWNvbi01MTIucG5nYO+8mjUxMsOXNTEy77ybCiAgIC0gYGljb25zL2ljb24tbWFza2FibGUtNTEyLnBuZ2DvvJo1MTLDlzUxMu+8jOS4u+S9k+WbvuW9oueVmeWcqOS4remXtOe6piA4MCUg5a6J5YWo5Yy65YaF44CCCjIuIOimhuebluWQjOWQjeaWh+S7tuOAggozLiDlnKjpobnnm67moLnnm67lvZXov5DooYzvvJoKICAgYGBgYmFzaAogICBweXRob24gdG9vbHMvYnVpbGQucHkKICAgYGBgCiAgIOiEmuacrOS8muaKiiAxODDDlzE4MCDlm77moIfku6UgYmFzZTY0IOmHjeaWsOWGheiBlOi/myBgc3RhbmRhbG9uZS9pbmRleC1zdGFuZGFsb25lLmh0bWxg77yM5bm25pu05paw5Lik5LiqIEhUTUzjgIIKNC4g6YeN5paw6YOo572y77yMaVBob25lIOS4iuWIoOmZpOaXp+S4u+Wxj+W5leWbvuagh+WQjumHjeaWsOa3u+WKoO+8iGlPUyDkvJrnvJPlrZjml6flm77moIfvvInjgIIKCj4g5aaC5p6c546v5aKD5rKh5pyJIFB5dGhvbu+8jOS5n+WPr+S7peWPquabv+aNoiBgaWNvbnMvYCDlubbpg6jnvbLkuLvpobnnm67vvJtgaW5kZXguaHRtbGAg55qEIGBhcHBsZS10b3VjaC1pY29uYCDkvJrnm7TmjqXlvJXnlKggYGljb25zL2ljb24tMTgwLnBuZ2DjgILkvYbljZXmlofku7bniYjnmoTlhoXogZTlm77moIfpnIDopoHph43mlrDmnoTlu7rmiJbmiYvliqjmm7/mjaLlhbbkuK3nmoQgZGF0YSBVUknjgIIKCi0tLQoKIyMg5LiD44CB5pWw5o2u5L+d5a2Y5LiO5aSH5Lu9CgotIOWtmOWCqOmUru+8mmBnZDN6X3YxYO+8iGBsb2NhbFN0b3JhZ2Vg77yJ44CCCi0g5L+d5a2Y5YaF5a6577ya57Sv6K6h5L2c562UL+ato+ehruaVsOOAgeavj+aXpee7g+S5oOmHj+OAgeavj+mimOacgOi/kee7k+aenOOAgemUmemimOeKtuaAgeS4jui/nue7reetlOWvueasoeaVsOOAgee7g+S5oOi/m+W6piBzZXNzaW9u44CB6aG65bqP57uD5Lmg5ri45qCH44CB6ICD6K+V5pel5pyf44CB5LuK5pel5b6u55uu5qCHL+aYn+aYny/ov57nu63lpKnmlbAv6ZSZ5Zug57uf6K6h77yM5Lul5Y+K55+l6K+G5Zyw5Zu+5bCP6IqC5a6M5oiQ54q25oCB44CB5LiT5rOo6K6w5b2V44CB5q+P5pel6ZSZ6aKY5Y+Y5byP5ZKM5b2T5YmN5bCP6IqC5q2l6aqk44CCCi0g5Yi35paw6aG16Z2i5ZCO77ya57uD5Lmg6L+b5bqm5Lya5Lul4oCc57un57ut57uD5Lmg4oCd5Y2h54mH5Ye6546w5Zyo57uD5Lmg6aG177yb6aaW6aG16K6h5YiS5a6M5oiQ54q25oCB44CB6ZSZ6aKY5pys44CB57uf6K6h5Z2H5L+d55WZ44CCCi0g5aSH5Lu977ya5oiR55qEIOKGkiAqKuaVsOaNruWuieWFqCoqIOKGkiAqKueUn+aIkOWkh+S7veeggSoq77yM5aSN5Yi25LulIGBHRDNaMS5gIOW8gOWktOeahCBCYXNlNjQg5paH5pys77yM57KY6LS05Yiw5aSH5b+Y5b2VL+aWh+S7tuOAggotIOaBouWkje+8muaIkeeahCDihpIgKirmlbDmja7lronlhagqKiDihpIgKirmgaLlpI3lpIfku70qKiDihpIg57KY6LS0IEJhc2U2NCDlpIfku73noIEg4oaSIOehruiupOimhuebluOAggotIOa4hemZpCBTYWZhcmkg572R56uZ5pWw5o2u44CB5Yig6ZmkIEFwcCDmiJbkvb/nlKjml6Dnl5XmqKHlvI/kvJrlr7zoh7TmlbDmja7kuKLlpLHvvJvmjaLorr7lpIfor7flhYjlpIfku73lho3mgaLlpI3jgIIKLSDmnKzlupTnlKjmsqHmnInotKblj7fjgIHmsqHmnInkupHlkIzmraXjgIHkuI3kvJrkuIrkvKDku7vkvZXmlbDmja7jgIIKCj4g6K6h5YiS5Y+j5b6E77ya6aaW6aG15Y+q5L+d55WZ4oCc55yLIDEg5byg55+l6K+G5Y2h44CB5a2mIDEg5Liq5bCP6IqC44CB5raI54GtIDMg6YGT5pen6ZSZ6aKY4oCdMyDkuKrlsI/mraXvvJvlrozmiJDkuIDpobnoh6rliqjmiZPli77jgILoi6Xov57nu60gMiDlpKnmsqHmnInlrozmiJDku7vkvZXlsI/mraXvvIzkvJroh6rliqjliIfliLDkv53lupXmqKHlvI/vvIzlj6rmmL7npLogMSDlvKDnn6Xor4bljaHvvJvkv53lupXmqKHlvI/mjInmnIDov5HlrozmiJDml6Xph43mlrDorqHnrpfvvIzkuI3kvJrlnKjmgaLlpI3lvZPlpKnor6/liKTkuLrkuK3mlq3jgILkuInnp5Hpobrluo8v6ZqP5py6L+mUmemimOe7g+S5oOS7jeWcqOe7g+S5oOmhteOAggoKLS0tCgojIyDlhavjgIHkv67mlLnkuI7ph43mlrDmnoTlu7oKCui/kOihjOaXtuS4jeS+nei1luaehOW7uuW3peWFt++8m+WPquacieS/ruaUuea6kOaWh+S7tuWQjuaJjemcgOimgemHjeaWsOeUn+aIkO+8mgoKYGBgYmFzaAojIDEuIOS/ruaUuemimOW6k++8iOavj+enkSAzMCDpopjku6XkuIrvvIxKU09OIOaVsOe7hO+8iQojICAgIGNvbnRlbnQvY2hpbmVzZS5qc29uIC8gY29udGVudC9tYXRoLmpzb24gLyBjb250ZW50L2VuZ2xpc2guanNvbgojIDIuIOS/ruaUueeVjOmdoi/pgLvovpEKIyAgICBzcmMvc2hlbGwuaHRtbCAvIHNyYy9hcHAuY3NzIC8gc3JjL2FwcC5qcwojIDMuIOmHjeaWsOaehOW7uu+8iFB5dGhvbiAzLjkr77yM5Y+q55So5qCH5YeG5bqT77yJCnB5dGhvbiB0b29scy9idWlsZC5weQpgYGAKCuaehOW7uuS8mu+8mgoKMS4g5qCh6aqM5LiJ56eR6aKY5bqT77yI5a2X5q6144CB6aKY6YeP44CB6YCJ6aG55pWw44CB562U5qGI6IyD5Zu044CBSUQv6aKY5bmy5ZSv5LiA5oCn44CBQS9CL0MvRCDliIbluIPmj5DnpLrjgIHlvq7lrabkuaAgYG1pY3JvX3N0ZXBgIOWtl+aute+8ie+8mwoyLiDmoKHpqowgbWFuaWZlc3Qg55qEIGBzdGFuZGFsb25lYOOAgWBzdGFydF91cmxg44CBYHNjb3BlYCDlkowgMTgwLzE5Mi81MTIg5Zu+5qCH77ybCjMuIOagoemqjCBgc3cuanNgIOivreazleS4juacrOWcsOWbvuagh+ecn+WuniBQTkcg5bC65a+477yM6Ziy5q2iIDQwNCDlm77moIfpgKDmiJAgU1cg5a6J6KOF5aSx6LSl77ybCjQuIOaKiiBDU1PjgIHpopjlupPjgIFKUyDlhoXogZTnlJ/miJDmoLnnm67lvZUgYGluZGV4Lmh0bWxg77ybCjUuIOeUn+aIkCBgc3RhbmRhbG9uZS9pbmRleC1zdGFuZGFsb25lLmh0bWxg77yM5YaF6IGUIDE4MCDlm77moIfkuLogZGF0YSBVUknvvIznp7vpmaQgbWFuaWZlc3TvvIzorr7nva4gYHdpbmRvdy5fX1NUQU5EQUxPTkVfXyA9IHRydWVg77yM5L+d6K+B6Zu25aSW6YOo6K+35rGC44CCCgojIyMg5Y+v6YCJ6Ieq5Yqo6aqM5pS2CgrpnIDopoEgTm9kZS5qcyDkuI4gRWRnZS9DaHJvbWl1be+8jOW5tuWFiOWQr+WKqOacrOWcsOacjeWKoeWZqOWSjOaXoOWktOa1j+iniOWZqO+8iOivpuingSBgdG9vbHMvcWEubWpzYCDpobbpg6jor7TmmI7vvInvvJoKCmBgYGJhc2gKbm9kZSB0b29scy9xYS5tanMKYGBgCgrlvZPliY3lhajph48gUUEg5Li6ICoqOTMgUEFTUyAvIDAgRkFJTCoq77yM6KaG55uWIDM5MMOXODQ0IOS4u+a1geeoi+OAgTM3NcOXODEyIC8gMzIww5c1NjggLyA0MzDDlzkzMiDluIPlsYDnn6npmLXjgIHliLfmlrDkuI7nu63nu4PjgIHorqHliJLmjIHkuYXljJbjgIHov57nu63nrZTlr7kgMiDmrKHnp7vlh7rplJnpopjmnKzjgIHnnJ/nprvnur/vvIjmtY/op4jlmajnvJPlrZjnpoHnlKggKyDmlq3nvZHvvInlkozljZXmlofku7bpm7bor7fmsYLvvIzlubbovpPlh7ogMjkg5byg5YWo6YeP5oiq5Zu+44CCCgrkuqflk4HljJbkuJPpobnvvIjor77ooagv5Zub5q2l5bCP6IqCL+avj+aXpea2iOeBrS/kuJPms6gvQmFzZTY0IOWkh+S7ve+8ie+8mgoKYGBgYmFzaApub2RlIHRvb2xzL3Byb2R1Y3QtdGVzdC5tanMKYGBgCgrlvZPliY3kuqflk4HljJbkuJPpobkgKipBTEwgUEFTUyoq77yb6L+Q6KGM5ZCO5Lya6L6T5Ye6IDgg5byg6aG16Z2i5oiq5Zu+5YiwIGBzY3JlZW5zaG90cy9wcm9kdWN0LSoucG5nYOOAggoKU1cg5pu05paw5LiT6aG577yI54us56uL5Li05pe256uZ54K5IDgxMzjvvIzpnIAgRWRnZSBDRFAgOTMzM++8ie+8mgoKYGBgYmFzaApub2RlIHRvb2xzL3N3LXVwZGF0ZS10ZXN0Lm1qcwpgYGAKCuW9k+WJjSAqKjE1IFBBU1MgLyAwIEZBSUwqKu+8muecn+WuniB3YWl0aW5nIOeKtuaAgeOAgXRvYXN0IOaWh+ahiOS4juWuieWFqOWMuuS9jee9ruOAgeeCueWHu+WIt+aWsOOAgVNLSVBfV0FJVElOR+OAgWNvbnRyb2xsZXJjaGFuZ2Ug6YeN6L2944CBNCDnp5Llm57pgIDmlofmoYjjgIF2MS4yLjAg57yT5a2Y5o6l566h44CB5pen57yT5a2Y5riF55CG44CB5a6J6KOF5aSx6LSl5LiN6K+v5by55LiU5pen54mI5pys57un57ut5Y+v55So44CCCgojIyMg5pWZ5a2m6KeG6aKRCgrnn6Xor4bljaHpobXnmoTigJzmkq3mlL7op4bpopHorrLop6PigJ3kvJrkvJjlhYjkvb/nlKjpopjlupPph4znmoQgYHZpZGVvVXJsYOOAguiLseivreKAnOmYheivu+S4g+exu+mimOWei+ivhuWIq+KAneW3suWGhee9ruS4gOautSA3IOWIhumSn+inhumikeiusuino++8iOmhueebruS7k+W6kyBgdmlkZW8vcmVhZGluZy10eXBlcy13ZWIubXA0YO+8jOmaj+ermeeCueWQjOa6kOWKoOi9ve+8ie+8m+WFtuS7luWwj+iKguWPr+mAmui/h+KAnOinhumikemFjee9ruKAnee7keWumuiHquW3seeahOmTvuaOpeOAguaJi+WKqOmFjee9rueahOmTvuaOpeWPquS/neWtmOWcqOacrOacuiBgbG9jYWxTdG9yYWdlYO+8iOmUruWQjSBgZ2Qzel92aWRlb19saW5rc192MWDvvInvvIzkuI3kvJrlhpnov5vpopjlupPvvIzkuZ/kuI3kvJrot5/pmo/mlbDmja7lpIfku73kuIrkvKDjgIIKCi0g5pSv5oyB77yabXA0IC8gbTN1OCAvIHdlYm0g55u06ZO+77yI55So5YaF5bWMIGlmcmFtZSDmkq3mlL7vvInjgIFCIOermSBCViDlj7fmiJbop4bpopHpk77mjqXvvIjovazmjaLkuLogQiDnq5kgaWZyYW1lIOaSreaUvuWZqO+8ieOAgVlvdVR1YmUg6ZO+5o6l44CB5bey57uP5Y+v55u05o6l5bWM5YWl55qE5pKt5pS+6aG144CCCi0g5LiN5pSv5oyB55u05o6l5pKt5pS+55qE572R55uY6ZO+5o6l5Lya5pi+56S64oCc5Zyo5rWP6KeI5Zmo5omT5byA4oCd77yM6YG/5YWN5ZyoIGlmcmFtZSDph4znmb3lsY/jgIIKLSDlhaXlj6MgMe+8mue7g+S5oCDihpIg55+l6K+G5Zyw5Zu+IOKGkiDku7vkuIDlsI/oioIg4oaSIOW+ruivvuWNoeW6lemDqOaMiemSruOAggotIOWFpeWPoyAy77ya5oiR55qEIOKGkiDmlbDmja7lronlhagg4oaSIOKAnOaVmeWtpuinhumikemFjee9ru+8iOmakOiXj+WFpeWPo++8ieKAneOAggoK5om56YeP5o6l5YWl5paw6aKY5bqT5pe277yM5Y+v5Y+C6ICDIFtgY29udGVudC90ZW1wbGF0ZS5qc29uYF0oY29udGVudC90ZW1wbGF0ZS5qc29uKe+8muWug+a8lOekuuS6huWQjOS4gOmBk+mimOWmguS9leeUqCBgdmlkZW8uYnZpZGAg5oiWIGB2aWRlby5pZnJhbWVgIOWhq+WFpSBCIOermeinhumike+8jOS7peWPiiBgY2FyZF90aXRsZWAgLyBgY2FyZF9wb2ludHNgIOefpeivhuWNoeWtl+aute+8m+aehOW7uuiEmuacrOS8muagoemqjOaooeadv+agvOW8j++8jOS9huS4jeS8muaKiuaooeadv+mimOiuoeWFpeato+W8j+mimOW6k+OAggoK5om56YeP5oqK572R55uY6KeG6aKR6L2s5oiQ55+l6K+G5Y2h5ZKM6YWN5aWX6aKY55qE5a6M5pW05pON5L2c6KeBIFtgZG9jcy9WSURFT19QSVBFTElORS5tZGBdKGRvY3MvVklERU9fUElQRUxJTkUubWQp44CC5rKh5pyJ6KeG6aKR44CB5rKh5pyJIGBmZm1wZWdgL1doaXNwZXIg5oiW5rKh5pyJIEFJIEtleSDml7bvvIzohJrmnKzkvJrmmI7noa7miqXplJnvvIzkuI3kvJrnlJ/miJDlgYflhoXlrrnjgIIKCi0tLQoKIyMg5Lmd44CB6aKY5bqT6K+05piOCgotIOivreaWhyAzMiDpopjjgIHmlbDlraYgMzIg6aKY44CB6Iux6K+tIDQyIOmimO+8jOWFsSAxMDYg6aKY77yb5YW25Lit6Iux6K+t5paw5aKeIDEwIOmBk+KAnOmYheivu+S4g+exu+mimOWei+KAnemFjeWll+mimOOAguWFqOmDqOS4uuWOn+WIm+ekuuS+i+mimO+8jOacquWkjeWItuWPl+eJiOadg+S/neaKpOeahOecn+mimOaIluaVmei+heWGheWuueOAggotIOimhuebluivreaWh+WfuuehgO+8iOWtl+mfs+OAgeWtl+W9ouOAgeaIkOivreOAgeeXheWPpeOAgeagh+eCueOAgeS/rui+nuOAgeaWh+WtpuW4uOivhuetie+8ieOAgeaVsOWtpuWfuuehgO+8iOmbhuWQiOOAgeS4jeetieW8j+OAgeWHveaVsOOAgeS4ieinkuOAgeaVsOWIl+OAgeWQkemHj+OAgeebtOe6v+S4juWchuOAgeamgueOh+e7n+iuoeOAgeeri+S9k+WHoOS9leetie+8ieOAgeiLseivreWfuuehgO+8iOWGoOivjeOAgeaXtuaAgeOAgemdnuiwk+ivreOAgeS7juWPpeOAgeS4u+iwk+S4gOiHtOOAgeaDheaZr+S6pOmZheOAgeivjeaxh+i+qOaekOetie+8ieOAggotIOavj+mimOWMheWQq++8muenkeebruOAgeefpeivhueCueOAgemimOW5suOAgeWbm+S4qumAiemhueOAgeato+ehruetlOahiOe0ouW8leOAgeino+aekOOAguino+aekOeUqOS6juWtpuS5oO+8jOS4jeaehOaIkOiAg+ivleWRvemimOmihOa1i+OAggotIOmimOebruS7heS9nOWtpuS5oOa8lOekuu+8m+ato+W8j+Wkh+iAg+ivt+S7peW5v+S4nOecgeaVmeiCsuiAg+ivlemZouacgOaWsOiAg+ivleivtOaYjuWSjOWumOaWueaVmeadkOS4uuWHhuOAggoKLS0tCgojIyDljYHjgIFpUGhvbmUg6aqM5pS26Ieq5qOA6KGoCgrlu7rorq7mjInpobrluo/lnKjnnJ/mnLrmiafooYzvvJvmr4/pobnpg73pgJrov4flho3kuqTku5jkvb/nlKjjgIIKCnwgIyB8IOajgOafpemhuSB8IOaTjeS9nCB8IOmAmui/h+agh+WHhiB8CnwtLS18LS0tfC0tLXwtLS18CnwgMSB8IOmhtemdouWPr+aJk+W8gCB8IFNhZmFyaSDmiZPlvIAgSFRUUFMg5Zyw5Z2AIHwg6aaW6aG15a6M5pW05pi+56S677yM5peg5Lmx56CB44CB5peg5oql6ZSZIHwKfCAyIHwg5Li75bGP5bmV5a6J6KOFIHwg5YiG5LqrIOKGkiDmt7vliqDliLDkuLvlsY/luZUgfCDkuLvlsY/luZXlh7rnjrDigJwzK+ivgeS5puWtpuS5oOKAneWbvuaghyB8CnwgMyB8IOeLrOeri+eql+WPoyB8IOS7juS4u+Wxj+W5leWbvuagh+WQr+WKqCB8IOWFqOWxj+aXoCBTYWZhcmkg5bel5YW35qCP77yb54q25oCB5qCP5LiN6YGu5oyh5YaF5a65IHwKfCA0IHwg5a6J5YWo5Yy6IHwg6KeC5a+f5YiY5rW3L+eBteWKqOWym+S4juW6lemDqCBIb21lIOadoSB8IOmhtumDqOagh+mimOOAgeW6lemDqCBUYWIg5LiN6KKr6YGu5oyhIHwKfCA1IHwg5peg5qiq5ZCR5rua5YqoIHwg6aaW6aG144CB57uD5Lmg44CB562U6aKY44CB6ZSZ6aKY5pys44CB5oiR55qE6YCQ6aG15bem5Y+z5ruR77ybMzIwIC8gMzc1IC8gNDMwIOmDveeci+S4gOasoSB8IOmhtemdouS4jeW3puWPs+enu+WKqO+8jOWGheWuueS4jei2heWHuuWxj+W5lSB8CnwgNiB8IOS4ieenkeWFpeWPoyB8IOmmlumhteeCueivreaWhy/mlbDlraYv6Iux6K+tIHwg6L+b5YWl5a+55bqU56eR55uu57uD5Lmg6aG1IHwKfCA3IHwg562U6aKY5LiO5Y+N6aaIIHwg5YGaIDLigJMzIOmimCB8IOmAieS4reWQjuaYvuekuuWvuS/plJnjgIHmraPnoa7nrZTmoYjlkozop6PmnpAgfAp8IDggfCDkuK3pgJTliLfmlrDmgaLlpI0gfCDlgZogMiDpopjlkI7liLfmlrDpobXpnaIg4oaSIOe7g+S5oCBUYWIgfCDlh7rnjrDigJznu6fnu63nu4PkuaDigJ3vvIzpopjlj7fkuI7kuYvliY3kuIDoh7QgfAp8IDkgfCDlrozmiJDlkI7mjIHkuYXljJYgfCDlrozmiJAgMTAg6aKYIOKGkiDliLfmlrAgfCDmgLvkvZznrZTjgIHmraPnoa7njofjgIHplJnpopjmlbDkuI3lm57pgIDvvJvplJnpopjmnKzmnInorrDlvZUgfAp8IDEwIHwg6aaW6aG15bCP5q2lIHwg5a6M5oiQ55yL5Y2hL+Wwj+iKgi/mtojnga3plJnpopjkuK3nmoTkuIDpobkg4oaSIOWIt+aWsCB8IOWvueW6lOWwj+atpeaYvuekuuW3suWujOaIkO+8jOWIt+aWsOWQjuS7jeS/neeVmSB8CnwgMTEgfCDmr4/ml6Xmtojnga0gfCDplJnpopjmnKwg4oaSIOW8gOWni+S7iuaXpea2iOeBrSDihpIg5Y+Y5byP6aKY562U5a+5IHwg5Y6f6ZSZ6aKY5LuO5b6F5aSN5Lmg5YiX6KGo56e75Ye677yb562U6ZSZ5YiZ5L+d55WZIHwKfCAxMiB8IOiAg+ivleaXpeacnyB8IOaIkeeahCDihpIg6ICD6K+V5YCS6K6h5pe2IOKGkiDkv67mlLnml6XmnJ8gfCDpppbpobXlgJLorqHml7blkIzmraXmm7TmlrDvvIzliLfmlrDlkI7kv53nlZkgfAp8IDEzIHwg5pat572R5Y+v55SoIHwg5a6J6KOF5bm26aaW5qyh5omT5byA6L+H5LiA5qyh5ZCO5byA6aOe6KGM5qih5byP77yM5LuO5Li75bGP5bmV5ZCv5YqoIHwg5LuN6IO96L+b5YWl5bm25YGa6aKY77yIUFdBIOe8k+WtmOeJiO+8iSB8CnwgMTQgfCDljZXmlofku7bnprvnur8gfCBBaXJEcm9wIGBpbmRleC1zdGFuZGFsb25lLmh0bWxgIOKGkiDmlofku7Yg4oaSIFNhZmFyaSDmiZPlvIAgfCAxMDYg6aKY5a6M5pW077yM5pat572R5Y+v55So77yM5peg5aSW6YOo6K+35rGC77yb5YaF572u6KeG6aKR5LiN5YyF5ZCr5Zyo5Y2V5paH5Lu254mI5LitIHwKfCAxNSB8IOWNleaWh+S7tuWuieijhe+8iOWPr+mAie+8iSB8IFNhZmFyaSDliIbkuqsg4oaSIOa3u+WKoOWIsOS4u+Wxj+W5lSB8IOiLpeezu+e7n+WFgeiuuOWImeeLrOeri+aJk+W8gO+8m+S4jeWFgeiuuOWImeaMieesrOS6lOiKguabv+S7o+aWueahiCB8CnwgMTYgfCDlpIfku73mgaLlpI0gfCDmiJHnmoQg4oaSIOaVsOaNruWuieWFqCDihpIg55Sf5oiQ5aSH5Lu956CBIOKGkiDmgaLlpI0gfCDmgaLlpI3lkI7nu5/orqEv6ZSZ6aKYL+Wwj+iKgi/orqHliJLkuI7lpIfku73liY3kuIDoh7QgfAp8IDE3IHwg5peg55eV5qih5byP5ZGK6K2mIHwg5Zyo5peg55eV56qX5Y+j5omT5byAIHwg6aG16Z2i5Y+v55So77yb6Iul5a2Y5YKo5LiN5Y+v55So5Lya5pi+56S64oCc5pys5Zyw5a2Y5YKo5LiN5Y+v55So4oCd5o+Q56S6IHwKfCAxOCB8IOabtOaWsOajgOafpSB8IOS/ruaUuSBgQ0FDSEVfTkFNRWAg5bm26YeN5paw6YOo572y77yM5L+d5oyB6aG16Z2i5omT5byAIHwg5bqV6YOo5Ye6546w4oCc5Y+R546w5paw54mI5pys4oCd77yb54K54oCc5Yi35paw4oCd5ZCO6Ieq5YqoIHJlbG9hZO+8mzQg56eS5peg5o6l566h5Ye6546w5YWz6ZetIEFwcCDlm57pgIDmlofmoYjvvJvlronoo4XlpLHotKXkuI3or6/lvLkgfAp8IDE5IHwgMjUg5YiG6ZKf5LiT5rOoIHwg6aaW6aG1IOKGkiAyNSDliIbpkp/kuJPms6ggfCDorqHml7bnu5PmnZ/oh6rliqjnu5PnrpcgKzEg5pif77yb5Lit6YCU5Yi35paw5Y+v5oGi5aSN5Ymp5L2Z5pe26Ze0IHwKfCAyMCB8IOefpeivhuWcsOWbviB8IOe7g+S5oCDihpIg55+l6K+G5Zyw5Zu+IOKGkiDpgInmi6nlsI/oioIgfCDlvq7or77ihpLkvovpopjihpLln7rnoYDihpLlj5jlvI/lm5vmraXlj6/otbDlrozvvIzlrozmiJDnirbmgIHliLfmlrDlkI7kv53nlZkgfAp8IDIxIHwg5L+d5bqV5qih5byPIHwg5qih5ouf6L+e57utIDIg5aSp5pyq5a6M5oiQIOKGkiDmiZPlvIDpppbpobUgfCDpppbpobXlj6rmmL7npLogMSDlvKDnn6Xor4bljaHlkowgMSDkuKrlvIDlp4vmjInpkq7vvJvlrozmiJDmiJbmraPluLjlrabkuaDlkI7mgaLlpI0gfAoKLS0tCgojIyDljYHkuIDjgIHluLjop4Hpl67popgKCioqUe+8mmlQaG9uZSDliIbkuqvpnaLmnb/msqHmnInigJzmt7vliqDliLDkuLvlsY/luZXigJ3vvJ8qKiAgCkHvvJrnoa7orqTnlKggU2FmYXJpIOaJk+W8gOOAgeWcsOWdgOaYryBIVFRQU+OAgeS4jeaYr+aXoOeXleaooeW8j++8m+WFiOato+W4uOa7muWKqOmhtemdouWHoOenkuWGjeeCueWIhuS6q+OAgmlPUyAxNSDku6XkuIvml6fniYjmnKzlj6/lsJ3or5XliqDlhaXkuabnrb7lkI7lho3ku47liIbkuqvoj5zljZXmn6Xmib7jgIIKCioqUe+8muWuieijheWQjuWbvuagh+aYr+aXp+Wbvuagh++8nyoqICAKQe+8muWIoOmZpOS4u+Wxj+W5leWbvuagh+WQjumHjeaWsOa3u+WKoO+8m2lPUyDkvJrnvJPlrZggdG91Y2ggaWNvbuOAggoKKipR77ya5pat572R5ZCO5omT5LiN5byA77yfKiogIApB77ya5b+F6aG75YWI55SoIEhUVFBTIOato+W4uOaJk+W8gOS4gOasoe+8jOetiSBTZXJ2aWNlIFdvcmtlciDlrozmiJDnvJPlrZjvvIjnuqYgMSDnp5LvvInvvJvmo4Dmn6XigJzmiJHnmoTigJ3pobXmiJbmtY/op4jlmajlt6Xlhbfph4wgU1cg5piv5ZCm5r+A5rS744CC5Y2V5paH5Lu254mI5LiN5L6d6LWW572R57uc44CCCgoqKlHvvJrmm7TmlrDlkI7ku43mmK/ml6fpobXpnaLvvJ8qKiAgCkHvvJrnoa7orqTlt7Lmm7TmlrAgYHN3LmpzYCDnmoQgYENBQ0hFX05BTUVgIOW5tumHjeaWsOmDqOe9su+8m+mhtemdouS/neaMgeaXp+eJiOacrOaXtuW6lemDqOW6lOWHuueOsOKAnOWPkeeOsOaWsOeJiOacrOKAneaPkOekuu+8jOeCueKAnOWIt+aWsOKAneWNs+WPr+aOpeeuoeOAguiLpSA0IOenkuWGheayoeacieiHquWKqOmHjei9ve+8jOmhtemdouS8muaPkOekuuKAnOabtOaWsOW3suS4i+i9ve+8jOivt+WujOWFqOWFs+mXrSBBcHAg5ZCO6YeN5paw5omT5byA4oCd44CC6Iul5o+Q56S65LiN5Ye6546w77yM5YWI5a6M5YWo5YWz6ZetIEFwcCDlho3ph43lvIDvvJvku43kuI3ooYzlho3muIXpmaTor6Xnq5nngrnmlbDmja7jgILmlrDniYjmnKzlronoo4XlpLHotKXml7bml6fniYjmnKznu6fnu63lj6/nlKjvvIzkuI3kvJrljaHlnKjplJnor6/pobXjgIIKCioqUe+8muS4uuS7gOS5iOmmlumhteWPquaciSAzIOS4quWwj+atpe+8nyoqICAKQe+8mui/meaYr+WIu+aEj+WBmueahOKAnOWwj+atpeS8mOWFiOKAne+8muWFiOeciyAxIOW8oOefpeivhuWNoeOAgeWtpiAxIOS4quWwj+iKguOAgea2iOeBrSAzIOmBk+aXp+mUmemimO+8jOWujOaIkOS4gOmhueWwseeul+S7iuWkqeaciei/m+atpeOAguS4ieenkemhuuW6jy/pmo/mnLrnu4PkuaDku43kv53nlZnlnKjigJznu4PkuaDigJ1UYWLvvIzkuI3mjKTljaDpppbpobXjgIIKCioqUe+8muS4uuS7gOS5iOi/nue7reS4pOWkqeayoeWtpuWQjummlumhteWPquWJqeS4gOW8oOWNoe+8nyoqICAKQe+8mui/meaYr+S/neW6leaooeW8j++8jOS4jeaYr+aVsOaNruS4ouWkse+8m+WujOaIkOi/meW8oOWNoeaIluato+W4uOWtpuS5oOWQju+8jOesrOS6jOWkqeS8muaBouWkjSAzIOS4quWwj+atpeOAggoKKipR77ya5pWw5o2u5Lya5ZCM5q2l5Yiw5YW25LuW6K6+5aSH5ZCX77yfKiogIApB77ya5LiN5Lya44CC5pys6aG555uu5rKh5pyJ5ZCO56uv5ZKM6LSm5Y+377yM6K+355So4oCc5aSH5Lu9L+aBouWkjeKAneaJi+WKqOi/geenu+OAggoKKipR77ya5Y+v5Lul5ZWG55So5oiW55So5LqO55yf5a6e6ICD6K+V5ZG96aKY5ZCX77yfKiogIApB77ya6aKY5bqT5Li65Y6f5Yib5ryU56S65YaF5a6577yM5Y+v6Ieq55Sx5L+u5pS577yb5q2j5byP6ICD6K+V6K+35Lul5a6Y5pa56ICD6K+V6K+05piO5Li65YeG77yM5bm26Ieq6KGM56Gu5L+d5paw5aKe6aKY55uu55qE54mI5p2D5ZCI6KeE44CCCg==
+# 广东高职高考（3+证书）学习系统
+
+一个面向 iPhone 的纯静态备考应用：语文、数学、英语三科原创选择题，默认只给“今日 3 个小步”的极简课表，支持知识地图、四步小节、25 分钟专注、每日消灭旧错题、练习进度自动保存、考试倒计时与 Base64 数据备份，并可安装到 iPhone 主屏幕离线使用。
+
+**线上地址（GitHub Pages）：** <https://tangyongxuan10-max.github.io/gd3z-study/>
+
+- **零后端、零框架依赖**：全部 HTML/CSS/JS 和题库内联在页面中；英语阅读视频随项目一起部署，通过同源 `<iframe>` 内嵌播放，不影响其余离线功能。
+- **移动优先**：按 320–430px 竖屏设计，375×812 为基准，页面不出现横向滚动。
+- **本地数据**：所有学习数据保存在 `localStorage`，不上传任何服务器。
+- **两套形态**：HTTPS/PWA 版（可添加到主屏幕）＋ 单文件离线版（可 AirDrop 到 iPhone）。
+
+---
+
+## 一、项目文件
+
+```text
+广东3+证书学习系统/
+├── index.html                      # 主应用（已内联 CSS/JS/题库，部署入口）
+├── manifest.webmanifest            # PWA 配置（standalone / 相对 start_url、scope）
+├── sw.js                           # 可选 Service Worker，离线缓存 app shell
+├── icons/
+│   ├── icon-180.png                # iOS 主屏幕图标（apple-touch-icon）
+│   ├── icon-192.png                # Android/PWA 常用图标
+│   ├── icon-512.png                # PWA 高分辨率图标
+│   └── icon-maskable-512.png       # Android 自适应遮罩图标
+├── standalone/
+│   └── index-standalone.html       # 单文件离线版（图标、题库、逻辑全部内联）
+├── content/                        # 原始题库（构建源，非运行时依赖）
+│   ├── chinese.json
+│   ├── math.json
+│   └── english.json
+├── src/                            # 构建源（改这里的文件后重新生成）
+│   ├── shell.html                  # HTML 骨架与 PWA meta
+│   ├── app.css                     # 全部样式
+│   └── app.js                      # 全部交互逻辑
+├── tools/
+│   ├── build.py                    # 构建：校验题库 → 内联生成两个 HTML
+│   ├── make_icons.py               # 重新生成 icons/ 下的 PNG 图标
+│   ├── qa.mjs                      # 全量 Edge/Chromium 验收（93 项）
+│   ├── sw-update-test.mjs          # SW 更新提示 / 接管 / 安装失败专项（15 项）
+│   ├── micro-test.mjs              # 微学习专项验收
+│   ├── product-test.mjs            # 产品化专项验收（课表/小节/错题/专注/备份）
+│   ├── video-test.mjs              # 教学视频播放专项验收
+│   ├── render_report.py            # 生成送审报告 HTML
+│   └── package_submission.py       # 生成交付 zip
+├── auto_process_videos.py          # 视频 → 音频 → Whisper 转写（阶段一）
+├── ai_extract_cards.py             # 转写 → 知识卡 + 配套题（阶段二）
+├── docs/
+│   └── VIDEO_PIPELINE.md           # 视频转知识卡完整操作说明
+├── screenshots/                    # 自动验收截图（45 张，开发用，可删除）
+└── README.md
+```
+
+> 部署时只需要 `index.html`、`manifest.webmanifest`、`sw.js`、`icons/`；  
+> 单文件版只需要 `standalone/index-standalone.html`。`src/`、`content/`、`tools/` 是开发源文件，不会影响线上运行。
+
+---
+
+## 二、直接部署（推荐，支持“添加到主屏幕”）
+
+PWA 安装和 Service Worker 需要 **HTTPS**（`localhost` 除外）。以下任选一种。
+
+### 1. GitHub Pages
+
+1. 新建 GitHub 仓库（例如 `gd3z-study`），把本项目**根目录下**的文件上传到仓库根目录（至少包含 `index.html`、`manifest.webmanifest`、`sw.js`、`icons/`）。
+2. 打开仓库 **Settings → Pages**。
+3. **Build and deployment → Source** 选择 `Deploy from a branch`，分支选 `main`，目录选 `/ (root)`，保存。
+4. 等待 1–2 分钟，访问 `https://<你的用户名>.github.io/gd3z-study/`。
+5. 若仓库名不是 `<用户名>.github.io`，页面会运行在子路径下；本项目全部使用相对路径，可以直接工作。
+
+### 2. Netlify（最简单：拖拽上传）
+
+1. 打开 <https://app.netlify.com/drop>。
+2. 拖入已经准备好的 `dist-netlify/` 文件夹（不要拖项目根目录，避免把源码、题库源文件和截图一起发布）。
+3. 等待生成 `https://xxxx.netlify.app` 地址，用 iPhone Safari 打开即可。
+4. 若连接 Git 仓库部署：Build command 留空，Publish directory 填 `dist-netlify`。
+5. 当前没有可用的 Netlify 凭证时，请看 [`docs/NETLIFY_DEPLOY.md`](docs/NETLIFY_DEPLOY.md)；不要把本地 404 地址当作线上地址。
+
+### 3. Vercel
+
+1. 在 <https://vercel.com> 选择 **Add New → Project**，导入存放本项目的 Git 仓库。
+2. Framework Preset 选 **Other**；Build Command 留空；Output Directory 填 `.`。
+3. Deploy，获得 `https://xxxx.vercel.app` 地址。
+
+### 4. Cloudflare Pages
+
+1. 打开 Cloudflare Dashboard → **Workers & Pages → Create → Pages**。
+2. 选择 **Direct Upload** 上传项目文件夹，或连接 Git 仓库。
+3. Build command 留空，Build output directory 填 `/`，Deploy。
+4. 获得 `https://xxxx.pages.dev` 地址。
+
+> **更新部署后看不到新版本？** 先把 `sw.js` 的 `CACHE_NAME`（当前 `v1.2.0`）改成一个新版本号并重新部署。新版本会先停在 waiting；当前页面底部出现“发现新版本，请刷新以获取最新内容”提示，点“刷新”后发送 `SKIP_WAITING`，接管完成会自动 reload。若 4 秒内未接管，提示会改为“更新已下载，请完全关闭 App 后重新打开”，不会白屏或卡死；新版本安装失败（缓存资源缺失等）时旧版本继续可用，不会误弹提示。首次安装不会弹提示；单文件版不注册 SW。
+
+---
+
+## 三、本地预览
+
+不能双击 `index.html` 来测试 PWA 安装/离线缓存；请用本地静态服务器：
+
+```bash
+cd 广东3+证书学习系统
+python -m http.server 8080
+```
+
+然后访问 `http://localhost:8080/`。  
+在电脑上可以用 Chrome/Edge 的“设备模拟”查看 iPhone 尺寸；但 **添加到主屏幕、状态栏和安全区只有真机才能最终验收**。
+
+---
+
+## 四、iPhone 安装步骤（HTTPS 版）
+
+1. 用 **Safari** 打开已部署的 HTTPS 地址（不要用微信内置浏览器、Chrome for iOS 或文件预览）。
+2. 页面正常加载后，点 Safari 底部的 **分享** 按钮（方框向上箭头）。
+3. 向下找到 **添加到主屏幕**，点它。
+4. 名称确认是 **3+证书学习**（如被截断，可手动改短），点右上角 **添加**。
+5. 回到主屏幕，点击新图标启动。应满足：
+   - 全屏启动，没有 Safari 地址栏和底部工具栏；
+   - 顶部状态栏文字为浅色，内容不被刘海/灵动岛遮挡；
+   - 首页、练习、错题本、我的四个 Tab 正常切换。
+
+> 首次安装后建议联网打开一次，让 Service Worker 把 app shell 缓存下来；之后飞行模式也能进入。  
+> 如果分享面板里没有“添加到主屏幕”：确认是 Safari、地址是 HTTPS、不是无痕浏览；iOS 16 以下旧版可能要把页面加入书签后再从分享菜单查找。
+
+---
+
+## 五、单文件离线版（AirDrop 到 iPhone）
+
+文件：`standalone/index-standalone.html`（约 277 KB，全部内容内联，断网可用）。
+
+### 操作步骤
+
+1. 在 Mac/PC 上通过 **AirDrop** 把 `index-standalone.html` 发送到 iPhone；在 iPhone 上选择 **存储到“文件”**。
+2. 打开 iPhone 的 **文件 App**，找到该 HTML 文件。
+3. 点按文件。若系统直接在“快速查看”中打开且样式正常，可直接使用。
+4. 若快速查看限制脚本或样式：点分享按钮 → **用 Safari 打开**（不同 iOS 版本菜单文字略有差异；也可先在“文件”中长按 → 共享 → 拷贝链接，再在 Safari 地址栏打开 `file://` 路径）。
+5. 在 Safari 中确认页面完整（能看到 106 道题、四个 Tab、图标）。
+6. 点 Safari 分享 → **添加到主屏幕** → 添加。
+7. 断网后从主屏幕图标启动，确认仍可做题、错题本、计划、数据持久化。
+
+### 重要限制
+
+- `file://` 页面**不能注册 Service Worker**，也**不能安装 manifest**；单文件版本身不依赖它们，所以断网可用，但“添加到主屏幕”在部分 iOS 版本上可能被限制或不显示。
+- 若 `file://` 无法添加到主屏幕，有两个替代方案：
+  1. **推荐**：把主项目部署到 HTTPS，再按第四节安装；单文件版继续作为离线备份/分享文件。
+  2. 在电脑和 iPhone 同一 Wi-Fi 下运行 `python -m http.server 8080`，iPhone Safari 打开 `http://<电脑局域网IP>:8080/`。用于临时预览可以，但局域网 HTTP 不是安全上下文，Service Worker/完整 PWA 能力不可用。
+- 单文件版的 `localStorage` 归属 `file://`；如果文件被移动、重命名或 iOS 清理文件缓存，数据可能读不到。重要进度请在“我的 → 备份学习数据”里复制 JSON 保存。
+
+---
+
+## 六、图标替换
+
+当前 `icons/` 已包含可用的 180/192/512 PNG。若要换成自己的图标：
+
+1. 准备四张 PNG（建议同源设计）：
+   - `icons/icon-180.png`：180×180，iOS 主屏幕图标，建议不透明；
+   - `icons/icon-192.png`：192×192；
+   - `icons/icon-512.png`：512×512；
+   - `icons/icon-maskable-512.png`：512×512，主体图形留在中间约 80% 安全区内。
+2. 覆盖同名文件。
+3. 在项目根目录运行：
+   ```bash
+   python tools/build.py
+   ```
+   脚本会把 180×180 图标以 base64 重新内联进 `standalone/index-standalone.html`，并更新两个 HTML。
+4. 重新部署，iPhone 上删除旧主屏幕图标后重新添加（iOS 会缓存旧图标）。
+
+> 如果环境没有 Python，也可以只替换 `icons/` 并部署主项目；`index.html` 的 `apple-touch-icon` 会直接引用 `icons/icon-180.png`。但单文件版的内联图标需要重新构建或手动替换其中的 data URI。
+
+---
+
+## 七、数据保存与备份
+
+- 存储键：`gd3z_v1`（`localStorage`）。
+- 保存内容：累计作答/正确数、每日练习量、每题最近结果、错题状态与连续答对次数、练习进度 session、顺序练习游标、考试日期、今日微目标/星星/连续天数/错因统计，以及知识地图小节完成状态、专注记录、每日错题变式和当前小节步骤。
+- 刷新页面后：练习进度会以“继续练习”卡片出现在练习页；首页计划完成状态、错题本、统计均保留。
+- 备份：我的 → **数据安全** → **生成备份码**，复制以 `GD3Z1.` 开头的 Base64 文本，粘贴到备忘录/文件。
+- 恢复：我的 → **数据安全** → **恢复备份** → 粘贴 Base64 备份码 → 确认覆盖。
+- 清除 Safari 网站数据、删除 App 或使用无痕模式会导致数据丢失；换设备请先备份再恢复。
+- 本应用没有账号、没有云同步、不会上传任何数据。
+
+> 计划口径：首页只保留“看 1 张知识卡、学 1 个小节、消灭 3 道旧错题”3 个小步；完成一项自动打勾。若连续 2 天没有完成任何小步，会自动切到保底模式，只显示 1 张知识卡；保底模式按最近完成日重新计算，不会在恢复当天误判为中断。三科顺序/随机/错题练习仍在练习页。
+
+---
+
+## 八、修改与重新构建
+
+运行时不依赖构建工具；只有修改源文件后才需要重新生成：
+
+```bash
+# 1. 修改题库（每科 30 题以上，JSON 数组）
+#    content/chinese.json / content/math.json / content/english.json
+# 2. 修改界面/逻辑
+#    src/shell.html / src/app.css / src/app.js
+# 3. 重新构建（Python 3.9+，只用标准库）
+python tools/build.py
+```
+
+构建会：
+
+1. 校验三科题库（字段、题量、选项数、答案范围、ID/题干唯一性、A/B/C/D 分布提示、微学习 `micro_step` 字段）；
+2. 校验 manifest 的 `standalone`、`start_url`、`scope` 和 180/192/512 图标；
+3. 校验 `sw.js` 语法与本地图标真实 PNG 尺寸，防止 404 图标造成 SW 安装失败；
+4. 把 CSS、题库、JS 内联生成根目录 `index.html`；
+5. 生成 `standalone/index-standalone.html`，内联 180 图标为 data URI，移除 manifest，设置 `window.__STANDALONE__ = true`，保证零外部请求。
+
+### 可选自动验收
+
+需要 Node.js 与 Edge/Chromium，并先启动本地服务器和无头浏览器（详见 `tools/qa.mjs` 顶部说明）：
+
+```bash
+node tools/qa.mjs
+```
+
+当前全量 QA 为 **93 PASS / 0 FAIL**，覆盖 390×844 主流程、375×812 / 320×568 / 430×932 布局矩阵、刷新与续练、计划持久化、连续答对 2 次移出错题本、真离线（浏览器缓存禁用 + 断网）和单文件零请求，并输出 29 张全量截图。
+
+产品化专项（课表/四步小节/每日消灭/专注/Base64 备份）：
+
+```bash
+node tools/product-test.mjs
+```
+
+当前产品化专项 **ALL PASS**；运行后会输出 8 张页面截图到 `screenshots/product-*.png`。
+
+SW 更新专项（独立临时站点 8138，需 Edge CDP 9333）：
+
+```bash
+node tools/sw-update-test.mjs
+```
+
+当前 **15 PASS / 0 FAIL**：真实 waiting 状态、toast 文案与安全区位置、点击刷新、SKIP_WAITING、controllerchange 重载、4 秒回退文案、v1.2.0 缓存接管、旧缓存清理、安装失败不误弹且旧版本继续可用。
+
+### 教学视频
+
+知识卡页的“播放视频讲解”会优先使用题库里的 `videoUrl`。英语“阅读七类题型识别”已内置一段 7 分钟视频讲解（项目仓库 `video/reading-types-web.mp4`，随站点同源加载）；其他小节可通过“视频配置”绑定自己的链接。手动配置的链接只保存在本机 `localStorage`（键名 `gd3z_video_links_v1`），不会写进题库，也不会跟随数据备份上传。
+
+- 支持：mp4 / m3u8 / webm 直链（用内嵌 iframe 播放）、B 站 BV 号或视频链接（转换为 B 站 iframe 播放器）、YouTube 链接、已经可直接嵌入的播放页。
+- 不支持直接播放的网盘链接会显示“在浏览器打开”，避免在 iframe 里白屏。
+- 入口 1：练习 → 知识地图 → 任一小节 → 微课卡底部按钮。
+- 入口 2：我的 → 数据安全 → “教学视频配置（隐藏入口）”。
+
+批量接入新题库时，可参考 [`content/template.json`](content/template.json)：它演示了同一道题如何用 `video.bvid` 或 `video.iframe` 填入 B 站视频，以及 `card_title` / `card_points` 知识卡字段；构建脚本会校验模板格式，但不会把模板题计入正式题库。
+
+批量把网盘视频转成知识卡和配套题的完整操作见 [`docs/VIDEO_PIPELINE.md`](docs/VIDEO_PIPELINE.md)。没有视频、没有 `ffmpeg`/Whisper 或没有 AI Key 时，脚本会明确报错，不会生成假内容。
+
+---
+
+## 九、题库说明
+
+- 语文 32 题、数学 32 题、英语 42 题，共 106 题；其中英语新增 10 道“阅读七类题型”配套题。全部为原创示例题，未复制受版权保护的真题或教辅内容。
+- 覆盖语文基础（字音、字形、成语、病句、标点、修辞、文学常识等）、数学基础（集合、不等式、函数、三角、数列、向量、直线与圆、概率统计、立体几何等）、英语基础（冠词、时态、非谓语、从句、主谓一致、情景交际、词汇辨析等）。
+- 每题包含：科目、知识点、题干、四个选项、正确答案索引、解析。解析用于学习，不构成考试命题预测。
+- 题目仅作学习演示；正式备考请以广东省教育考试院最新考试说明和官方教材为准。
+
+---
+
+## 十、iPhone 验收自检表
+
+建议按顺序在真机执行；每项都通过再交付使用。
+
+| # | 检查项 | 操作 | 通过标准 |
+|---|---|---|---|
+| 1 | 页面可打开 | Safari 打开 HTTPS 地址 | 首页完整显示，无乱码、无报错 |
+| 2 | 主屏幕安装 | 分享 → 添加到主屏幕 | 主屏幕出现“3+证书学习”图标 |
+| 3 | 独立窗口 | 从主屏幕图标启动 | 全屏无 Safari 工具栏；状态栏不遮挡内容 |
+| 4 | 安全区 | 观察刘海/灵动岛与底部 Home 条 | 顶部标题、底部 Tab 不被遮挡 |
+| 5 | 无横向滚动 | 首页、练习、答题、错题本、我的逐页左右滑；320 / 375 / 430 都看一次 | 页面不左右移动，内容不超出屏幕 |
+| 6 | 三科入口 | 首页点语文/数学/英语 | 进入对应科目练习页 |
+| 7 | 答题与反馈 | 做 2–3 题 | 选中后显示对/错、正确答案和解析 |
+| 8 | 中途刷新恢复 | 做 2 题后刷新页面 → 练习 Tab | 出现“继续练习”，题号与之前一致 |
+| 9 | 完成后持久化 | 完成 10 题 → 刷新 | 总作答、正确率、错题数不回退；错题本有记录 |
+| 10 | 首页小步 | 完成看卡/小节/消灭错题中的一项 → 刷新 | 对应小步显示已完成，刷新后仍保留 |
+| 11 | 每日消灭 | 错题本 → 开始今日消灭 → 变式题答对 | 原错题从待复习列表移出；答错则保留 |
+| 12 | 考试日期 | 我的 → 考试倒计时 → 修改日期 | 首页倒计时同步更新，刷新后保留 |
+| 13 | 断网可用 | 安装并首次打开过一次后开飞行模式，从主屏幕启动 | 仍能进入并做题（PWA 缓存版） |
+| 14 | 单文件离线 | AirDrop `index-standalone.html` → 文件 → Safari 打开 | 106 题完整，断网可用，无外部请求；内置视频不包含在单文件版中 |
+| 15 | 单文件安装（可选） | Safari 分享 → 添加到主屏幕 | 若系统允许则独立打开；不允许则按第五节替代方案 |
+| 16 | 备份恢复 | 我的 → 数据安全 → 生成备份码 → 恢复 | 恢复后统计/错题/小节/计划与备份前一致 |
+| 17 | 无痕模式告警 | 在无痕窗口打开 | 页面可用；若存储不可用会显示“本地存储不可用”提示 |
+| 18 | 更新检查 | 修改 `CACHE_NAME` 并重新部署，保持页面打开 | 底部出现“发现新版本”；点“刷新”后自动 reload；4 秒无接管出现关闭 App 回退文案；安装失败不误弹 |
+| 19 | 25 分钟专注 | 首页 → 25 分钟专注 | 计时结束自动结算 +1 星；中途刷新可恢复剩余时间 |
+| 20 | 知识地图 | 练习 → 知识地图 → 选择小节 | 微课→例题→基础→变式四步可走完，完成状态刷新后保留 |
+| 21 | 保底模式 | 模拟连续 2 天未完成 → 打开首页 | 首页只显示 1 张知识卡和 1 个开始按钮；完成或正常学习后恢复 |
+
+---
+
+## 十一、常见问题
+
+**Q：iPhone 分享面板没有“添加到主屏幕”？**  
+A：确认用 Safari 打开、地址是 HTTPS、不是无痕模式；先正常滚动页面几秒再点分享。iOS 15 以下旧版本可尝试加入书签后再从分享菜单查找。
+
+**Q：安装后图标是旧图标？**  
+A：删除主屏幕图标后重新添加；iOS 会缓存 touch icon。
+
+**Q：断网后打不开？**  
+A：必须先用 HTTPS 正常打开一次，等 Service Worker 完成缓存（约 1 秒）；检查“我的”页或浏览器工具里 SW 是否激活。单文件版不依赖网络。
+
+**Q：更新后仍是旧页面？**  
+A：确认已更新 `sw.js` 的 `CACHE_NAME` 并重新部署；页面保持旧版本时底部应出现“发现新版本”提示，点“刷新”即可接管。若 4 秒内没有自动重载，页面会提示“更新已下载，请完全关闭 App 后重新打开”。若提示不出现，先完全关闭 App 再重开；仍不行再清除该站点数据。新版本安装失败时旧版本继续可用，不会卡在错误页。
+
+**Q：为什么首页只有 3 个小步？**  
+A：这是刻意做的“小步优先”：先看 1 张知识卡、学 1 个小节、消灭 3 道旧错题，完成一项就算今天有进步。三科顺序/随机练习仍保留在“练习”Tab，不挤占首页。
+
+**Q：为什么连续两天没学后首页只剩一张卡？**  
+A：这是保底模式，不是数据丢失；完成这张卡或正常学习后，第二天会恢复 3 个小步。
+
+**Q：数据会同步到其他设备吗？**  
+A：不会。本项目没有后端和账号，请用“备份/恢复”手动迁移。
+
+**Q：可以商用或用于真实考试命题吗？**  
+A：题库为原创演示内容，可自由修改；正式考试请以官方考试说明为准，并自行确保新增题目的版权合规。
