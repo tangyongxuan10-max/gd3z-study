@@ -5706,10 +5706,11 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
   }
 
   function markUpdatePending(latestVersion) {
-    if (latestVersion && latestVersion === APP_VERSION) return;
+    var version = latestVersion || APP_VERSION;
+    if (version === APP_VERSION) return;
     pendingUpdate = true;
     if (ui.route === 'quiz' || ui.route === 'focus' || ui.route === 'lesson') return;
-    showUpdateBar(latestVersion || APP_VERSION);
+    showUpdateBar(version);
   }
 
   function showUpdateBar(latestVersion) {
