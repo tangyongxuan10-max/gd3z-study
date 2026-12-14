@@ -5706,6 +5706,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
   }
 
   function markUpdatePending(latestVersion) {
+    if (latestVersion && latestVersion === APP_VERSION) return;
     pendingUpdate = true;
     if (ui.route === 'quiz' || ui.route === 'focus' || ui.route === 'lesson') return;
     showUpdateBar(latestVersion || APP_VERSION);
@@ -8899,13 +8900,13 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
         var newWorker = registration.installing;
         if (!newWorker) return;
         newWorker.addEventListener('statechange', function () {
-          if (newWorker.state === 'installed' || newWorker.state === 'activated') markUpdatePending();
+          if (registration.active && (newWorker.state === 'installed' || newWorker.state === 'activated')) markUpdatePending();
         });
       });
     }
 
     sw.addEventListener('controllerchange', function () {
-      markUpdatePending();
+      /* 新 SW 接管后由页面重新加载接管，不在此重复弹出更新提示。 */
     });
 
     try {
