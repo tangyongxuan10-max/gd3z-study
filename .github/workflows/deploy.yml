@@ -20,23 +20,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Apply v1.6.3 patch to study page
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          if grep -q "APP_VERSION = '1.6.3'" index.html; then
-            echo "index.html is already on v1.6.3."
-            exit 0
-          fi
-
-          patch index.html -p0 < v1.6.3.patch
-          git add index.html
-
-          if git diff --cached --quiet; then
-            echo "No page change to commit."
-            exit 0
-          fi
-
-          git commit -m "feat: apply v1.6.3 minimal home, rescue fallback, answer feedback"
-          git push
+      - name: Page already includes v1.6.3+ home feedback changes
+        run: echo "No legacy patch step is required for the current index.html."
