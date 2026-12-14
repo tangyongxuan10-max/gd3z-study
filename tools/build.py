@@ -1,1 +1,353 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLmnoTlu7rlub/kuJzpq5jogYzpq5jogIMgMyvor4HkuablrabkuaDns7vnu5/jgIIKCui+k+WFpe+8mgogIHNyYy9zaGVsbC5odG1sLCBzcmMvYXBwLmNzcywgc3JjL2FwcC5qcywgY29udGVudC8qLmpzb24sIGljb25zLyoK6L6T5Ye677yaCiAgaW5kZXguaHRtbCAgICAgICAgICAgICAgICAgICAgUFdBIOS4u+W6lOeUqO+8iENTUy9KUy/popjlupPlhajpg6jlhoXogZTvvIkKICBzdGFuZGFsb25lL2luZGV4LXN0YW5kYWxvbmUuaHRtbCAg5Y2V5paH5Lu256a757q/54mI77yI5Zu+5qCH5Lmf55SoIGRhdGEgVVJJIOWGheiBlO+8iQoK5Y+q5L2/55SoIFB5dGhvbiDmoIflh4blupPjgILph43lpI3ov5DooYzkvJropobnm5bkuKTkuKrnlJ/miJDmlofku7bjgIIKIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBiYXNlNjQKaW1wb3J0IGpzb24KaW1wb3J0IHNodXRpbAppbXBvcnQgc3RydWN0CmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgppZiBoYXNhdHRyKHN5cy5zdGRvdXQsICJyZWNvbmZpZ3VyZSIpOgogICAgc3lzLnN0ZG91dC5yZWNvbmZpZ3VyZShlbmNvZGluZz0idXRmLTgiKQoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdClNSQyA9IFJPT1QgLyAic3JjIgpDT05URU5UID0gUk9PVCAvICJjb250ZW50IgpJQ09OUyA9IFJPT1QgLyAiaWNvbnMiClNUQU5EQUxPTkVfRElSID0gUk9PVCAvICJzdGFuZGFsb25lIgoKU1VCSkVDVF9OQU1FUyA9IHsiY2hpbmVzZSI6ICLor63mlociLCAibWF0aCI6ICLmlbDlraYiLCAiZW5nbGlzaCI6ICLoi7Hor60ifQpFWFBFQ1RFRF9TVUJKRUNUUyA9IHsiY2hpbmVzZSI6ICJjaGluZXNlIiwgIm1hdGgiOiAibWF0aCIsICJlbmdsaXNoIjogImVuZ2xpc2gifQpNSUNST19TVEVQX1RZUEVTID0geyJyZWFkX2NhcmQiLCAic2luZ2xlX2Nob2ljZSIsICJ2YXJpYW50In0KUkVRVUlSRURfU0hFTEwgPSBbCiAgICAnPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLCB2aWV3cG9ydC1maXQ9Y292ZXIiPicsCiAgICAnPG1ldGEgbmFtZT0iYXBwbGUtbW9iaWxlLXdlYi1hcHAtY2FwYWJsZSIgY29udGVudD0ieWVzIj4nLAogICAgJzxtZXRhIG5hbWU9ImFwcGxlLW1vYmlsZS13ZWItYXBwLXN0YXR1cy1iYXItc3R5bGUiIGNvbnRlbnQ9ImJsYWNrLXRyYW5zbHVjZW50Ij4nLAogICAgJzxtZXRhIG5hbWU9ImFwcGxlLW1vYmlsZS13ZWItYXBwLXRpdGxlIiBjb250ZW50PSIzK+ivgeS5puWtpuS5oCI+JywKICAgICc8bWV0YSBuYW1lPSJ0aGVtZS1jb2xvciIgY29udGVudD0iI2Y3ZjdmNSI+JywKICAgICc8bGluayByZWw9ImFwcGxlLXRvdWNoLWljb24iIGhyZWY9Imljb25zL2ljb24tMTgwLnBuZyI+JywKICAgICc8bGluayByZWw9Im1hbmlmZXN0IiBocmVmPSJtYW5pZmVzdC53ZWJtYW5pZmVzdCI+JywKICAgICIvKl9fQVBQX0NTU19fKi8iLAogICAgIi8qX19RVUVTVElPTl9CQU5LX18qLyIsCiAgICAiLypfX0FQUF9KU19fKi8iLApdCgoKZGVmIGZhaWwobWVzc2FnZTogc3RyKSAtPiBOb25lOgogICAgcHJpbnQoIkJVSUxEIEZBSUxFRDogIiArIG1lc3NhZ2UpCiAgICByYWlzZSBTeXN0ZW1FeGl0KDEpCgoKZGVmIHJlYWRfdXRmOChwYXRoOiBQYXRoKSAtPiBzdHI6CiAgICB0cnk6CiAgICAgICAgcmV0dXJuIHBhdGgucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpCiAgICBleGNlcHQgT1NFcnJvciBhcyBleGM6CiAgICAgICAgZmFpbChmIuivu+WPluWksei0pSB7cGF0aH06IHtleGN9IikKCgpkZWYgbG9hZF9iYW5rKCkgLT4gbGlzdFtkaWN0XToKICAgIGFsbF9pZHM6IHNldFtzdHJdID0gc2V0KCkKICAgIGFsbF9zdGVtczogc2V0W3N0cl0gPSBzZXQoKQogICAgYmFuazogbGlzdFtkaWN0XSA9IFtdCiAgICBmb3Igc3ViamVjdCwgZXhwZWN0ZWQgaW4gRVhQRUNURURfU1VCSkVDVFMuaXRlbXMoKToKICAgICAgICBwYXRoID0gQ09OVEVOVCAvIGYie3N1YmplY3R9Lmpzb24iCiAgICAgICAgaWYgbm90IHBhdGguaXNfZmlsZSgpOgogICAgICAgICAgICBmYWlsKGYi57y65bCR6aKY5bqT5paH5Lu2IHtwYXRofSIpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBpdGVtcyA9IGpzb24ubG9hZHMocmVhZF91dGY4KHBhdGgpKQogICAgICAgIGV4Y2VwdCBqc29uLkpTT05EZWNvZGVFcnJvciBhcyBleGM6CiAgICAgICAgICAgIGZhaWwoZiJ7cGF0aC5uYW1lfSDkuI3mmK/lkIjms5UgSlNPTjoge2V4Y30iKQogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKGl0ZW1zLCBsaXN0KToKICAgICAgICAgICAgZmFpbChmIntwYXRoLm5hbWV9IOmhtuWxguW/hemhu+aYr+aVsOe7hCIpCiAgICAgICAgaWYgbGVuKGl0ZW1zKSA8IDMwOgogICAgICAgICAgICBmYWlsKGYie3BhdGgubmFtZX0g5Y+q5pyJIHtsZW4oaXRlbXMpfSDpopjvvIzoh7PlsJHpnIDopoEgMzAg6aKYIikKCiAgICAgICAgY291bnRzID0gezA6IDAsIDE6IDAsIDI6IDAsIDM6IDB9CiAgICAgICAgZm9yIGksIHEgaW4gZW51bWVyYXRlKGl0ZW1zKToKICAgICAgICAgICAgd2hlcmUgPSBmIntwYXRoLm5hbWV9W3tpfV0iCiAgICAgICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKHEsIGRpY3QpOgogICAgICAgICAgICAgICAgZmFpbChmInt3aGVyZX0g5LiN5piv5a+56LGhIikKICAgICAgICAgICAgZm9yIGtleSBpbiAoImlkIiwgInN1YmplY3QiLCAidG9waWMiLCAic3RlbSIsICJvcHRpb25zIiwgImFuc3dlciIsICJleHBsYW5hdGlvbiIpOgogICAgICAgICAgICAgICAgaWYga2V5IG5vdCBpbiBxOgogICAgICAgICAgICAgICAgICAgIGZhaWwoZiJ7d2hlcmV9IOe8uuWwkeWtl+autSB7a2V5fSIpCiAgICAgICAgICAgIGlmIHFbInN1YmplY3QiXSAhPSBleHBlY3RlZDoKICAgICAgICAgICAgICAgIGZhaWwoZiJ7d2hlcmV9IHN1YmplY3Q9e3FbJ3N1YmplY3QnXSFyfe+8jOW6lOS4uiB7ZXhwZWN0ZWQhcn0iKQogICAgICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShxWyJpZCJdLCBzdHIpIG9yIG5vdCBxWyJpZCJdLnN0cmlwKCk6CiAgICAgICAgICAgICAgICBmYWlsKGYie3doZXJlfSBpZCDpnZ7ms5UiKQogICAgICAgICAgICBpZiBxWyJpZCJdIGluIGFsbF9pZHM6CiAgICAgICAgICAgICAgICBmYWlsKGYi6aKY55uuIGlkIOmHjeWkjToge3FbJ2lkJ119IikKICAgICAgICAgICAgYWxsX2lkcy5hZGQocVsiaWQiXSkKICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UocVsic3RlbSJdLCBzdHIpIG9yIG5vdCBxWyJzdGVtIl0uc3RyaXAoKToKICAgICAgICAgICAgICAgIGZhaWwoZiJ7d2hlcmV9IHN0ZW0g5Li656m6IikKICAgICAgICAgICAgc3RlbV9rZXkgPSBxWyJzdGVtIl0uc3RyaXAoKQogICAgICAgICAgICBpZiBzdGVtX2tleSBpbiBhbGxfc3RlbXM6CiAgICAgICAgICAgICAgICBmYWlsKGYie3doZXJlfSDpopjlubLkuI7lhbbku5bpopjph43lpI06IHtzdGVtX2tleVs6MzBdfS4uLiIpCiAgICAgICAgICAgIGFsbF9zdGVtcy5hZGQoc3RlbV9rZXkpCiAgICAgICAgICAgIG9wdHMgPSBxWyJvcHRpb25zIl0KICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2Uob3B0cywgbGlzdCkgb3IgbGVuKG9wdHMpICE9IDQ6CiAgICAgICAgICAgICAgICBmYWlsKGYie3doZXJlfSBvcHRpb25zIOW/hemhu+ato+WlvSA0IOmhuSIpCiAgICAgICAgICAgIGlmIGFueShub3QgaXNpbnN0YW5jZSh4LCBzdHIpIG9yIG5vdCB4LnN0cmlwKCkgZm9yIHggaW4gb3B0cyk6CiAgICAgICAgICAgICAgICBmYWlsKGYie3doZXJlfSBvcHRpb25zIOWtmOWcqOepuumhuSIpCiAgICAgICAgICAgIGlmIGxlbihzZXQoeC5zdHJpcCgpIGZvciB4IGluIG9wdHMpKSAhPSA0OgogICAgICAgICAgICAgICAgZmFpbChmInt3aGVyZX0gb3B0aW9ucyDlrZjlnKjph43lpI3pobkiKQogICAgICAgICAgICBhbnMgPSBxWyJhbnN3ZXIiXQogICAgICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShhbnMsIGludCkgb3IgaXNpbnN0YW5jZShhbnMsIGJvb2wpIG9yIG5vdCAwIDw9IGFucyA8PSAzOgogICAgICAgICAgICAgICAgZmFpbChmInt3aGVyZX0gYW5zd2VyIOW/hemhu+aYryAwLi4zIOeahOaVtOaVsCIpCiAgICAgICAgICAgIGNvdW50c1thbnNdICs9IDEKICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UocVsiZXhwbGFuYXRpb24iXSwgc3RyKSBvciBub3QgcVsiZXhwbGFuYXRpb24iXS5zdHJpcCgpOgogICAgICAgICAgICAgICAgZmFpbChmInt3aGVyZX0gZXhwbGFuYXRpb24g5Li656m6IikKICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UocVsidG9waWMiXSwgc3RyKSBvciBub3QgcVsidG9waWMiXS5zdHJpcCgpOgogICAgICAgICAgICAgICAgZmFpbChmInt3aGVyZX0gdG9waWMg5Li656m6IikKICAgICAgICAgICAgdmlkZW9fdXJsID0gcS5nZXQoInZpZGVvVXJsIiwgIiIpCiAgICAgICAgICAgIGlmIHZpZGVvX3VybCBhbmQgKG5vdCBpc2luc3RhbmNlKHZpZGVvX3VybCwgc3RyKSBvciBub3QgKAogICAgICAgICAgICAgICAgdmlkZW9fdXJsLnN0YXJ0c3dpdGgoKCJodHRwOi8vIiwgImh0dHBzOi8vIikpCiAgICAgICAgICAgICAgICBvciB2aWRlb191cmwuc3RhcnRzd2l0aCgidmlkZW8vIikKICAgICAgICAgICAgKSk6CiAgICAgICAgICAgICAgICBmYWlsKGYie3doZXJlfSB2aWRlb1VybCDlv4XpobvkuLrnqbrjgIFodHRwKHMpIOmTvuaOpeaIliB2aWRlby8g55u45a+56Lev5b6EIikKICAgICAgICAgICAgY2FyZF9wb2ludHMgPSBxLmdldCgiY2FyZF9wb2ludHMiLCBbXSkKICAgICAgICAgICAgaWYgY2FyZF9wb2ludHMgYW5kIChub3QgaXNpbnN0YW5jZShjYXJkX3BvaW50cywgbGlzdCkgb3Igbm90IGFsbChpc2luc3RhbmNlKHBvaW50LCBzdHIpIGFuZCBwb2ludC5zdHJpcCgpIGZvciBwb2ludCBpbiBjYXJkX3BvaW50cykpOgogICAgICAgICAgICAgICAgZmFpbChmInt3aGVyZX0gY2FyZF9wb2ludHMg5b+F6aG75piv5a2X56ym5Liy5pWw57uEIikKICAgICAgICAgICAgc3RlcCA9IHEuZ2V0KCJtaWNyb19zdGVwIikKICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2Uoc3RlcCwgZGljdCk6CiAgICAgICAgICAgICAgICBmYWlsKGYie3doZXJlfSDnvLrlsJEgbWljcm9fc3RlcCDlr7nosaEiKQogICAgICAgICAgICBpZiBzdGVwLmdldCgic3RlcF90eXBlIikgbm90IGluIE1JQ1JPX1NURVBfVFlQRVM6CiAgICAgICAgICAgICAgICBmYWlsKGYie3doZXJlfSBtaWNyb19zdGVwLnN0ZXBfdHlwZSDpnZ7ms5UiKQogICAgICAgICAgICBzZWNvbmRzID0gc3RlcC5nZXQoImVzdGltYXRlZF9zZWNvbmRzIikKICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2Uoc2Vjb25kcywgaW50KSBvciBpc2luc3RhbmNlKHNlY29uZHMsIGJvb2wpIG9yIG5vdCAxNSA8PSBzZWNvbmRzIDw9IDMwMDoKICAgICAgICAgICAgICAgIGZhaWwoZiJ7d2hlcmV9IG1pY3JvX3N0ZXAuZXN0aW1hdGVkX3NlY29uZHMg5b+F6aG75pivIDE1Li4zMDAg55qE5pW05pWwIikKCiAgICAgICAgcHJpbnQoZiIgIHtTVUJKRUNUX05BTUVTW3N1YmplY3RdfToge2xlbihpdGVtcyk6MmR9IOmimCB8IOetlOahiCBBL0IvQy9EID0gIgogICAgICAgICAgICAgIGYie2NvdW50c1swXX0ve2NvdW50c1sxXX0ve2NvdW50c1syXX0ve2NvdW50c1szXX0iKQogICAgICAgIGJhbmsuZXh0ZW5kKGl0ZW1zKQoKICAgICMg57uf5LiA5a2X5q616aG65bqP77yM5L+d6K+B5YaF6IGUIEpTT04g56iz5a6a77yb5L+d55WZIGV4cGxhbmF0aW9uIOWtl+auteOAggogICAgbm9ybWFsaXplZCA9IFtdCiAgICBmb3IgcSBpbiBiYW5rOgogICAgICAgIG5vcm1hbGl6ZWQuYXBwZW5kKHsKICAgICAgICAgICAgImlkIjogcVsiaWQiXSwKICAgICAgICAgICAgInN1YmplY3QiOiBxWyJzdWJqZWN0Il0sCiAgICAgICAgICAgICJ0b3BpYyI6IHFbInRvcGljIl0sCiAgICAgICAgICAgICJzdGVtIjogcVsic3RlbSJdLAogICAgICAgICAgICAib3B0aW9ucyI6IHFbIm9wdGlvbnMiXSwKICAgICAgICAgICAgImFuc3dlciI6IHFbImFuc3dlciJdLAogICAgICAgICAgICAiZXhwbGFuYXRpb24iOiBxWyJleHBsYW5hdGlvbiJdLAogICAgICAgICAgICAidmlkZW9VcmwiOiBxLmdldCgidmlkZW9VcmwiLCAiIiksCiAgICAgICAgICAgICJjYXJkX3RpdGxlIjogcS5nZXQoImNhcmRfdGl0bGUiLCAiIiksCiAgICAgICAgICAgICJjYXJkX3BvaW50cyI6IHEuZ2V0KCJjYXJkX3BvaW50cyIsIFtdKSwKICAgICAgICAgICAgIm1pY3JvX3N0ZXAiOiB7CiAgICAgICAgICAgICAgICAic3RlcF90eXBlIjogcVsibWljcm9fc3RlcCJdWyJzdGVwX3R5cGUiXSwKICAgICAgICAgICAgICAgICJlc3RpbWF0ZWRfc2Vjb25kcyI6IHFbIm1pY3JvX3N0ZXAiXVsiZXN0aW1hdGVkX3NlY29uZHMiXSwKICAgICAgICAgICAgfSwKICAgICAgICB9KQogICAgcmV0dXJuIG5vcm1hbGl6ZWQKCgpkZWYgdmFsaWRhdGVfbWFuaWZlc3QoKSAtPiBOb25lOgogICAgcGF0aCA9IFJPT1QgLyAibWFuaWZlc3Qud2VibWFuaWZlc3QiCiAgICBpZiBub3QgcGF0aC5pc19maWxlKCk6CiAgICAgICAgZmFpbCgi57y65bCRIG1hbmlmZXN0LndlYm1hbmlmZXN0IikKICAgIHRyeToKICAgICAgICBtYW5pZmVzdCA9IGpzb24ubG9hZHMocmVhZF91dGY4KHBhdGgpKQogICAgZXhjZXB0IGpzb24uSlNPTkRlY29kZUVycm9yIGFzIGV4YzoKICAgICAgICBmYWlsKGYibWFuaWZlc3Qud2VibWFuaWZlc3Qg5LiN5piv5ZCI5rOVIEpTT046IHtleGN9IikKICAgIGZvciBrZXksIGV4cGVjdGVkIGluICgKICAgICAgICAoImRpc3BsYXkiLCAic3RhbmRhbG9uZSIpLAogICAgICAgICgic3RhcnRfdXJsIiwgIi4vIiksCiAgICAgICAgKCJzY29wZSIsICIuLyIpLAogICAgKToKICAgICAgICBpZiBtYW5pZmVzdC5nZXQoa2V5KSAhPSBleHBlY3RlZDoKICAgICAgICAgICAgZmFpbChmIm1hbmlmZXN0IHtrZXl9IOW6lOS4uiB7ZXhwZWN0ZWQhcn0iKQogICAgc2l6ZXMgPSBzZXQoKQogICAgZm9yIGljb24gaW4gbWFuaWZlc3QuZ2V0KCJpY29ucyIsIFtdKToKICAgICAgICBzcmMgPSBpY29uLmdldCgic3JjIiwgIiIpCiAgICAgICAgc2l6ZXMuYWRkKGljb24uZ2V0KCJzaXplcyIpKQogICAgICAgIGlmIG5vdCAoUk9PVCAvIHNyYykuaXNfZmlsZSgpOgogICAgICAgICAgICBmYWlsKGYibWFuaWZlc3Qg5Zu+5qCH5LiN5a2Y5ZyoOiB7c3JjfSIpCiAgICBmb3IgcmVxdWlyZWQgaW4gKCIxODB4MTgwIiwgIjE5MngxOTIiLCAiNTEyeDUxMiIpOgogICAgICAgIGlmIHJlcXVpcmVkIG5vdCBpbiBzaXplczoKICAgICAgICAgICAgZmFpbChmIm1hbmlmZXN0IOe8uuWwkSB7cmVxdWlyZWR9IOWbvuagh+WjsOaYjiIpCiAgICBmb3IgaWNvbiBpbiBtYW5pZmVzdC5nZXQoImljb25zIiwgW10pOgogICAgICAgIHNyYyA9IGljb24uZ2V0KCJzcmMiLCAiIikKICAgICAgICBzaXplID0gaWNvbi5nZXQoInNpemVzIiwgIiIpCiAgICAgICAgaWYgc2l6ZSBpbiAoIjE4MHgxODAiLCAiMTkyeDE5MiIsICI1MTJ4NTEyIik6CiAgICAgICAgICAgIHZhbGlkYXRlX3BuZyhST09UIC8gc3JjLCBpbnQoc2l6ZS5zcGxpdCgieCIpWzBdKSwgaW50KHNpemUuc3BsaXQoIngiKVsxXSkpCiAgICBwcmludCgiICBtYW5pZmVzdDogZGlzcGxheT1zdGFuZGFsb25lLCBzdGFydF91cmw9Li8sIHNjb3BlPS4vLCAxODAvMTkyLzUxMiDlm77moIfpvZDlhagiKQoKCmRlZiB2YWxpZGF0ZV9wbmcocGF0aDogUGF0aCwgd2lkdGg6IGludCwgaGVpZ2h0OiBpbnQpIC0+IE5vbmU6CiAgICAiIiLmoKHpqowgUE5HIOetvuWQjeS4jiBJSERSIOWuvemrmO+8jOmBv+WFjSAxw5cxIOWbvuagh+mAmui/h+WtmOWcqOaAp+ajgOafpeOAgiIiIgogICAgdHJ5OgogICAgICAgIGRhdGEgPSBwYXRoLnJlYWRfYnl0ZXMoKQogICAgZXhjZXB0IE9TRXJyb3IgYXMgZXhjOgogICAgICAgIGZhaWwoZiLlm77moIfor7vlj5blpLHotKUge3BhdGh9OiB7ZXhjfSIpCiAgICBpZiBsZW4oZGF0YSkgPCAyNCBvciBkYXRhWzo4XSAhPSBiIlx4ODlQTkdcclxuXHgxYVxuIiBvciBkYXRhWzEyOjE2XSAhPSBiIklIRFIiOgogICAgICAgIGZhaWwoZiLlm77moIfkuI3mmK/lkIjms5UgUE5HOiB7cGF0aC5yZWxhdGl2ZV90byhST09UKX0iKQogICAgYWN0dWFsX3dpZHRoLCBhY3R1YWxfaGVpZ2h0ID0gc3RydWN0LnVucGFjaygiPklJIiwgZGF0YVsxNjoyNF0pCiAgICBpZiAoYWN0dWFsX3dpZHRoLCBhY3R1YWxfaGVpZ2h0KSAhPSAod2lkdGgsIGhlaWdodCk6CiAgICAgICAgZmFpbCgKICAgICAgICAgICAgZiLlm77moIflsLrlr7jplJnor68ge3BhdGgucmVsYXRpdmVfdG8oUk9PVCl9OiAiCiAgICAgICAgICAgIGYi5aOw5piOIHt3aWR0aH14e2hlaWdodH3vvIzlrp7pmYUge2FjdHVhbF93aWR0aH14e2FjdHVhbF9oZWlnaHR9IgogICAgICAgICkKCgpkZWYgdmFsaWRhdGVfc2VydmljZV93b3JrZXIoKSAtPiBOb25lOgogICAgcGF0aCA9IFJPT1QgLyAic3cuanMiCiAgICBpZiBub3QgcGF0aC5pc19maWxlKCk6CiAgICAgICAgZmFpbCgi57y65bCRIHN3LmpzIikKICAgIG5vZGUgPSBzaHV0aWwud2hpY2goIm5vZGUiKQogICAgaWYgbm90IG5vZGU6CiAgICAgICAgcHJpbnQoIiAgc3cuanM6IOacquaJvuWIsCBub2Rl77yM6Lez6L+H6K+t5rOV5qOA5p+l77yI5bu66K6u5a6J6KOFIE5vZGUuanMg5ZCO5aSN6aqM77yJIikKICAgICAgICByZXR1cm4KICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKAogICAgICAgIFtub2RlLCAiLS1jaGVjayIsIHN0cihwYXRoKV0sCiAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwKICAgICAgICB0ZXh0PVRydWUsCiAgICAgICAgZW5jb2Rpbmc9InV0Zi04IiwKICAgICAgICBlcnJvcnM9InJlcGxhY2UiLAogICAgKQogICAgaWYgcmVzdWx0LnJldHVybmNvZGUgIT0gMDoKICAgICAgICBmYWlsKCJzdy5qcyDor63ms5Xmo4Dmn6XlpLHotKU6ICIgKyAocmVzdWx0LnN0ZGVyciBvciByZXN1bHQuc3Rkb3V0KS5zdHJpcCgpWzozMDBdKQogICAgcHJpbnQoIiAgc3cuanM6IG5vZGUgLS1jaGVjayDpgJrov4ciKQoKCmRlZiB2YWxpZGF0ZV90ZW1wbGF0ZSgpIC0+IE5vbmU6CiAgICBwYXRoID0gUk9PVCAvICJjb250ZW50IiAvICJ0ZW1wbGF0ZS5qc29uIgogICAgaWYgbm90IHBhdGguaXNfZmlsZSgpOgogICAgICAgIGZhaWwoIue8uuWwkSBjb250ZW50L3RlbXBsYXRlLmpzb24iKQogICAgdHJ5OgogICAgICAgIGRhdGEgPSBqc29uLmxvYWRzKHJlYWRfdXRmOChwYXRoKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOgogICAgICAgIGZhaWwoImNvbnRlbnQvdGVtcGxhdGUuanNvbiDkuI3mmK/lkIjms5UgSlNPTjogIiArIHN0cihleGMpKQogICAgaWYgbm90IGlzaW5zdGFuY2UoZGF0YSwgZGljdCkgb3Igbm90IGlzaW5zdGFuY2UoZGF0YS5nZXQoInF1ZXN0aW9ucyIpLCBsaXN0KSBvciBub3QgZGF0YVsicXVlc3Rpb25zIl06CiAgICAgICAgZmFpbCgiY29udGVudC90ZW1wbGF0ZS5qc29uIOe8uuWwkemdnuepuiBxdWVzdGlvbnMg5pWw57uEIikKICAgIGZvciBpbmRleCwgcSBpbiBlbnVtZXJhdGUoZGF0YVsicXVlc3Rpb25zIl0sIHN0YXJ0PTEpOgogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKHEsIGRpY3QpOgogICAgICAgICAgICBmYWlsKGYidGVtcGxhdGUg56ysIHtpbmRleH0g6aKY5LiN5piv5a+56LGhIikKICAgICAgICBmb3Iga2V5IGluICgiaWQiLCAic3RlbSIsICJvcHRpb25zIiwgImFuc3dlciIsICJ2aWRlbyIpOgogICAgICAgICAgICBpZiBrZXkgbm90IGluIHE6CiAgICAgICAgICAgICAgICBmYWlsKGYidGVtcGxhdGUg56ysIHtpbmRleH0g6aKY57y65bCRIHtrZXl9IikKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShxWyJvcHRpb25zIl0sIGxpc3QpIG9yIGxlbihxWyJvcHRpb25zIl0pIDwgMjoKICAgICAgICAgICAgZmFpbChmInRlbXBsYXRlIOesrCB7aW5kZXh9IOmimCBvcHRpb25zIOiHs+WwkSAyIOmhuSIpCiAgICAgICAgYW5zd2VyID0gcVsiYW5zd2VyIl0KICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShhbnN3ZXIsIGludCkgb3IgYW5zd2VyIDwgMCBvciBhbnN3ZXIgPj0gbGVuKHFbIm9wdGlvbnMiXSk6CiAgICAgICAgICAgIGZhaWwoZiJ0ZW1wbGF0ZSDnrKwge2luZGV4fSDpopggYW5zd2VyIOi2iueVjCIpCiAgICAgICAgdmlkZW8gPSBxWyJ2aWRlbyJdCiAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UodmlkZW8sIGRpY3QpIG9yIG5vdCAodmlkZW8uZ2V0KCJidmlkIikgb3IgdmlkZW8uZ2V0KCJpZnJhbWUiKSk6CiAgICAgICAgICAgIGZhaWwoZiJ0ZW1wbGF0ZSDnrKwge2luZGV4fSDpopggdmlkZW8g6ZyA6KaBIGJ2aWQg5oiWIGlmcmFtZSIpCiAgICBwcmludChmIiAgdGVtcGxhdGUuanNvbjoge2xlbihkYXRhWydxdWVzdGlvbnMnXSl9IOS4quekuuS+i++8jGJ2aWQvaWZyYW1lIOWtl+autemAmui/hyIpCgoKZGVmIHJlcGxhY2Vfb25jZSh0ZXh0OiBzdHIsIG1hcmtlcjogc3RyLCByZXBsYWNlbWVudDogc3RyLCBsYWJlbDogc3RyKSAtPiBzdHI6CiAgICBjb3VudCA9IHRleHQuY291bnQobWFya2VyKQogICAgaWYgY291bnQgIT0gMToKICAgICAgICBmYWlsKGYie2xhYmVsfSDljaDkvY3nrKblupTlh7rnjrAgMSDmrKHvvIzlrp7pmYUge2NvdW50fSDmrKE6IHttYXJrZXJ9IikKICAgIHJldHVybiB0ZXh0LnJlcGxhY2UobWFya2VyLCByZXBsYWNlbWVudCkKCgpkZWYgYnVpbGRfaHRtbChjc3M6IHN0ciwganM6IHN0ciwgYmFuazogbGlzdFtkaWN0XSwgc3RhbmRhbG9uZTogYm9vbCkgLT4gc3RyOgogICAgc2hlbGwgPSByZWFkX3V0ZjgoU1JDIC8gInNoZWxsLmh0bWwiKQogICAgZm9yIG5lZWRsZSBpbiBSRVFVSVJFRF9TSEVMTDoKICAgICAgICBpZiBuZWVkbGUgbm90IGluIHNoZWxsOgogICAgICAgICAgICBmYWlsKGYic2hlbGwuaHRtbCDnvLrlsJHlv4XpnIDlhoXlrrk6IHtuZWVkbGV9IikKCiAgICBiYW5rX2pzb24gPSBqc29uLmR1bXBzKGJhbmssIGVuc3VyZV9hc2NpaT1GYWxzZSwgc2VwYXJhdG9ycz0oIiwiLCAiOiIpKQogICAgIyDpmLLmraLpopjlupPmlofmnKzmhI/lpJbpl63lkIggPHNjcmlwdD7vvJvlr7kgSlMg5a2X56ym5Liy6ICM6KiAIFwvIOetieS7t+S6jiAv44CCCiAgICBiYW5rX2pzb24gPSBiYW5rX2pzb24ucmVwbGFjZSgiPC8iLCAiPFxcLyIpCiAgICBiYW5rX2pzb24gPSBiYW5rX2pzb24ucmVwbGFjZSgiXHUyMDI4IiwgIlxcdTIwMjgiKS5yZXBsYWNlKCJcdTIwMjkiLCAiXFx1MjAyOSIpCgogICAgaWYgIjwvc3R5bGU+IiBpbiBjc3MubG93ZXIoKToKICAgICAgICBmYWlsKCJhcHAuY3NzIOWQq+aciSA8L3N0eWxlPu+8jOaXoOazleWuieWFqOWGheiBlCIpCiAgICBpZiAiPC9zY3JpcHQ+IiBpbiBqcy5sb3dlcigpOgogICAgICAgIGZhaWwoImFwcC5qcyDlkKvmnIkgPC9zY3JpcHQ+77yM5peg5rOV5a6J5YWo5YaF6IGUIikKCiAgICBodG1sID0gc2hlbGwKICAgIGh0bWwgPSByZXBsYWNlX29uY2UoaHRtbCwgIi8qX19BUFBfQ1NTX18qLyIsIGNzcywgIkNTUyIpCiAgICBodG1sID0gcmVwbGFjZV9vbmNlKGh0bWwsICIvKl9fUVVFU1RJT05fQkFOS19fKi8iLCBiYW5rX2pzb24sICLpopjlupMiKQogICAgYXBwX3NvdXJjZSA9IGpzCiAgICBpZiBzdGFuZGFsb25lOgogICAgICAgIGFwcF9zb3VyY2UgPSAid2luZG93Ll9fU1RBTkRBTE9ORV9fID0gdHJ1ZTtcbiIgKyBhcHBfc291cmNlCiAgICBodG1sID0gcmVwbGFjZV9vbmNlKGh0bWwsICIvKl9fQVBQX0pTX18qLyIsIGFwcF9zb3VyY2UsICJKUyIpCgogICAgaWYgc3RhbmRhbG9uZToKICAgICAgICBpY29uX2I2NCA9IGJhc2U2NC5iNjRlbmNvZGUoKElDT05TIC8gImljb24tMTgwLnBuZyIpLnJlYWRfYnl0ZXMoKSkuZGVjb2RlKCJhc2NpaSIpCiAgICAgICAgaHRtbCA9IGh0bWwucmVwbGFjZSgKICAgICAgICAgICAgJzxsaW5rIHJlbD0iYXBwbGUtdG91Y2gtaWNvbiIgaHJlZj0iaWNvbnMvaWNvbi0xODAucG5nIj4nLAogICAgICAgICAgICAnPGxpbmsgcmVsPSJhcHBsZS10b3VjaC1pY29uIiBocmVmPSJkYXRhOmltYWdlL3BuZztiYXNlNjQsJyArIGljb25fYjY0ICsgJyI+JywKICAgICAgICApCiAgICAgICAgaHRtbCA9IGh0bWwucmVwbGFjZSgKICAgICAgICAgICAgJzxsaW5rIHJlbD0ibWFuaWZlc3QiIGhyZWY9Im1hbmlmZXN0LndlYm1hbmlmZXN0Ij5cbicsCiAgICAgICAgICAgICI8IS0tIOWNleaWh+S7tuemu+e6v+eJiO+8mm1hbmlmZXN0IOS4jiBTZXJ2aWNlIFdvcmtlciDlnYfkuI3kvb/nlKjvvIzmiYDmnInotYTmupDlt7LlhoXogZTjgIIgLS0+XG4iLAogICAgICAgICkKICAgICAgICBodG1sID0gaHRtbC5yZXBsYWNlKAogICAgICAgICAgICAiPHRpdGxlPjMr6K+B5Lmm5a2m5LmgIMK3IOW5v+S4nOmrmOiBjOmrmOiAgzwvdGl0bGU+IiwKICAgICAgICAgICAgIjx0aXRsZT4zK+ivgeS5puWtpuS5oCDCtyDljZXmlofku7bnprvnur/niYg8L3RpdGxlPiIsCiAgICAgICAgKQoKICAgIGJhbm5lciA9ICgKICAgICAgICAiPCEtLSDmraTmlofku7bnlLEgdG9vbHMvYnVpbGQucHkg55Sf5oiQ77yM6K+357yW6L6RIHNyYy8g5LiOIGNvbnRlbnQvIOWQjumHjeaWsOaehOW7uuOAgiAtLT5cbiIKICAgICAgICBpZiBub3Qgc3RhbmRhbG9uZQogICAgICAgIGVsc2UgIjwhLS0g5Y2V5paH5Lu256a757q/54mI77ya55SxIHRvb2xzL2J1aWxkLnB5IOeUn+aIkO+8jENTUy9KUy/popjlupMv5Zu+5qCH5Z2H5bey5YaF6IGU44CCIC0tPlxuIgogICAgKQogICAgaHRtbCA9IGh0bWwucmVwbGFjZSgiPCFET0NUWVBFIGh0bWw+XG4iLCAiPCFET0NUWVBFIGh0bWw+XG4iICsgYmFubmVyLCAxKQoKICAgIGlmIHN0YW5kYWxvbmU6CiAgICAgICAgZm9yIGJyb2tlbiBpbiAoJ2hyZWY9Imljb25zLycsICdocmVmPSJtYW5pZmVzdC53ZWJtYW5pZmVzdCInLCAnc3JjPSJzdy5qcyInKToKICAgICAgICAgICAgaWYgYnJva2VuIGluIGh0bWw6CiAgICAgICAgICAgICAgICBmYWlsKGYi5Y2V5paH5Lu254mI5LuN5byV55So5aSW6YOo6LWE5rqQOiB7YnJva2VufSIpCiAgICAgICAgaWYgIndpbmRvdy5fX1NUQU5EQUxPTkVfXyA9IHRydWU7IiBub3QgaW4gaHRtbDoKICAgICAgICAgICAgZmFpbCgi5Y2V5paH5Lu254mI57y65bCRIF9fU1RBTkRBTE9ORV9fIOagh+iusCIpCiAgICByZXR1cm4gaHRtbAoKCmRlZiB3cml0ZV9vdXRwdXQocGF0aDogUGF0aCwgaHRtbDogc3RyKSAtPiBOb25lOgogICAgcGF0aC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgcGF0aC53cml0ZV90ZXh0KGh0bWwsIGVuY29kaW5nPSJ1dGYtOCIsIG5ld2xpbmU9IlxuIikKICAgIHNpemUgPSBwYXRoLnN0YXQoKS5zdF9zaXplCiAgICBwcmludChmIiAg5YaZ5YWlIHtwYXRoLnJlbGF0aXZlX3RvKFJPT1QpfSAgKHtzaXplIC8gMTAyNDouMWZ9IEtCKSIpCgoKZGVmIG1haW4oKSAtPiBOb25lOgogICAgcHJpbnQoIuaehOW7uiDlub/kuJzpq5jogYzpq5jogIMgMyvor4HkuablrabkuaDns7vnu58iKQogICAgcHJpbnQoIlsxLzRdIOagoemqjOmimOW6kyIpCiAgICBiYW5rID0gbG9hZF9iYW5rKCkKICAgIHByaW50KGYiICDlkIjorqEge2xlbihiYW5rKX0g6aKY77yM5YWo6YOo5a2X5q615qCh6aqM6YCa6L+HIikKICAgIHByaW50KCJbMi80XSDmoKHpqowgbWFuaWZlc3QiKQogICAgdmFsaWRhdGVfbWFuaWZlc3QoKQogICAgdmFsaWRhdGVfc2VydmljZV93b3JrZXIoKQogICAgdmFsaWRhdGVfdGVtcGxhdGUoKQogICAgcHJpbnQoIlszLzRdIOivu+WPlua6kOaWh+S7tiIpCiAgICBjc3MgPSByZWFkX3V0ZjgoU1JDIC8gImFwcC5jc3MiKQogICAganMgPSByZWFkX3V0ZjgoU1JDIC8gImFwcC5qcyIpCiAgICBwcmludChmIiAgYXBwLmNzcyB7bGVuKGNzcykgLyAxMDI0Oi4xZn0gS0IgfCBhcHAuanMge2xlbihqcykgLyAxMDI0Oi4xZn0gS0IiKQoKICAgIHByaW50KCJbNC80XSDlhoXogZTmnoTlu7oiKQogICAgaW5kZXhfaHRtbCA9IGJ1aWxkX2h0bWwoY3NzLCBqcywgYmFuaywgc3RhbmRhbG9uZT1GYWxzZSkKICAgIHN0YW5kYWxvbmVfaHRtbCA9IGJ1aWxkX2h0bWwoY3NzLCBqcywgYmFuaywgc3RhbmRhbG9uZT1UcnVlKQogICAgd3JpdGVfb3V0cHV0KFJPT1QgLyAiaW5kZXguaHRtbCIsIGluZGV4X2h0bWwpCiAgICB3cml0ZV9vdXRwdXQoU1RBTkRBTE9ORV9ESVIgLyAiaW5kZXgtc3RhbmRhbG9uZS5odG1sIiwgc3RhbmRhbG9uZV9odG1sKQoKICAgICMg55Sf5oiQ5ZCO5aSN5qC45YWz6ZSu56Gs5oCn6KaB5rGC44CCCiAgICBjaGVjayA9IHJlYWRfdXRmOChST09UIC8gImluZGV4Lmh0bWwiKQogICAgZm9yIG5lZWRsZSBpbiBSRVFVSVJFRF9TSEVMTFs6LTNdOgogICAgICAgIGlmIG5lZWRsZSBub3QgaW4gY2hlY2s6CiAgICAgICAgICAgIGZhaWwoZiJpbmRleC5odG1sIOeUn+aIkOWQjue8uuWwkToge25lZWRsZX0iKQogICAgaWYgIi8qX19RVUVTVElPTl9CQU5LX18qLyIgaW4gY2hlY2sgb3IgIi8qX19BUFBfSlNfXyovIiBpbiBjaGVjayBvciAiLypfX0FQUF9DU1NfXyovIiBpbiBjaGVjazoKICAgICAgICBmYWlsKCJpbmRleC5odG1sIOS7jeacieacquabv+aNoueahOWNoOS9jeespiIpCiAgICBwcmludCgi5p6E5bu65a6M5oiQ77ya5qGM6Z2iL0hUVFBTIOeJiOS4juWNleaWh+S7tuemu+e6v+eJiOWdh+W3sueUn+aIkOOAgiIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""构建广东高职高考 3+证书学习系统。
+
+输入：
+  src/shell.html, src/app.css, src/app.js, content/*.json, icons/*
+输出：
+  index.html                    PWA 主应用（CSS/JS/题库全部内联）
+  standalone/index-standalone.html  单文件离线版（图标也用 data URI 内联）
+
+只使用 Python 标准库。重复运行会覆盖两个生成文件。
+"""
+from __future__ import annotations
+
+import base64
+import json
+import shutil
+import struct
+import subprocess
+import sys
+from pathlib import Path
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "src"
+CONTENT = ROOT / "content"
+ICONS = ROOT / "icons"
+STANDALONE_DIR = ROOT / "standalone"
+
+SUBJECT_NAMES = {"chinese": "语文", "math": "数学", "english": "英语"}
+EXPECTED_SUBJECTS = {"chinese": "chinese", "math": "math", "english": "english"}
+MICRO_STEP_TYPES = {"read_card", "single_choice", "variant"}
+REQUIRED_SHELL = [
+    '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
+    '<meta name="apple-mobile-web-app-capable" content="yes">',
+    '<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">',
+    '<meta name="apple-mobile-web-app-title" content="3+证书学习">',
+    '<meta name="theme-color" content="#f7f7f5">',
+    '<link rel="apple-touch-icon" href="icons/icon-180.png">',
+    '<link rel="manifest" href="manifest.webmanifest">',
+    "/*__APP_CSS__*/",
+    "/*__QUESTION_BANK__*/",
+    "/*__APP_JS__*/",
+]
+
+
+def fail(message: str) -> None:
+    print("BUILD FAILED: " + message)
+    raise SystemExit(1)
+
+
+def read_utf8(path: Path) -> str:
+    try:
+        return path.read_text(encoding="utf-8")
+    except OSError as exc:
+        fail(f"读取失败 {path}: {exc}")
+
+
+def load_bank() -> list[dict]:
+    all_ids: set[str] = set()
+    all_stems: set[str] = set()
+    bank: list[dict] = []
+    for subject, expected in EXPECTED_SUBJECTS.items():
+        path = CONTENT / f"{subject}.json"
+        if not path.is_file():
+            fail(f"缺少题库文件 {path}")
+        try:
+            items = json.loads(read_utf8(path))
+        except json.JSONDecodeError as exc:
+            fail(f"{path.name} 不是合法 JSON: {exc}")
+        if not isinstance(items, list):
+            fail(f"{path.name} 顶层必须是数组")
+        if len(items) < 30:
+            fail(f"{path.name} 只有 {len(items)} 题，至少需要 30 题")
+
+        counts = {0: 0, 1: 0, 2: 0, 3: 0}
+        for i, q in enumerate(items):
+            where = f"{path.name}[{i}]"
+            if not isinstance(q, dict):
+                fail(f"{where} 不是对象")
+            for key in ("id", "subject", "topic", "stem", "options", "answer", "explanation"):
+                if key not in q:
+                    fail(f"{where} 缺少字段 {key}")
+            if q["subject"] != expected:
+                fail(f"{where} subject={q['subject']!r}，应为 {expected!r}")
+            if not isinstance(q["id"], str) or not q["id"].strip():
+                fail(f"{where} id 非法")
+            if q["id"] in all_ids:
+                fail(f"题目 id 重复: {q['id']}")
+            all_ids.add(q["id"])
+            if not isinstance(q["stem"], str) or not q["stem"].strip():
+                fail(f"{where} stem 为空")
+            stem_key = q["stem"].strip()
+            if stem_key in all_stems:
+                fail(f"{where} 题干与其他题重复: {stem_key[:30]}...")
+            all_stems.add(stem_key)
+            opts = q["options"]
+            if not isinstance(opts, list) or len(opts) != 4:
+                fail(f"{where} options 必须正好 4 项")
+            if any(not isinstance(x, str) or not x.strip() for x in opts):
+                fail(f"{where} options 存在空项")
+            if len(set(x.strip() for x in opts)) != 4:
+                fail(f"{where} options 存在重复项")
+            ans = q["answer"]
+            if not isinstance(ans, int) or isinstance(ans, bool) or not 0 <= ans <= 3:
+                fail(f"{where} answer 必须是 0..3 的整数")
+            counts[ans] += 1
+            if not isinstance(q["explanation"], str) or not q["explanation"].strip():
+                fail(f"{where} explanation 为空")
+            if not isinstance(q["topic"], str) or not q["topic"].strip():
+                fail(f"{where} topic 为空")
+            video_url = q.get("videoUrl", "")
+            if video_url and (not isinstance(video_url, str) or not (
+                video_url.startswith(("http://", "https://"))
+                or video_url.startswith("video/")
+            )):
+                fail(f"{where} videoUrl 必须为空、http(s) 链接或 video/ 相对路径")
+            card_points = q.get("card_points", [])
+            if card_points and (not isinstance(card_points, list) or not all(isinstance(point, str) and point.strip() for point in card_points)):
+                fail(f"{where} card_points 必须是字符串数组")
+            step = q.get("micro_step")
+            if not isinstance(step, dict):
+                fail(f"{where} 缺少 micro_step 对象")
+            if step.get("step_type") not in MICRO_STEP_TYPES:
+                fail(f"{where} micro_step.step_type 非法")
+            seconds = step.get("estimated_seconds")
+            if not isinstance(seconds, int) or isinstance(seconds, bool) or not 15 <= seconds <= 300:
+                fail(f"{where} micro_step.estimated_seconds 必须是 15..300 的整数")
+
+        print(f"  {SUBJECT_NAMES[subject]}: {len(items):2d} 题 | 答案 A/B/C/D = "
+              f"{counts[0]}/{counts[1]}/{counts[2]}/{counts[3]}")
+        bank.extend(items)
+
+    # 统一字段顺序，保证内联 JSON 稳定；保留 explanation 字段。
+    normalized = []
+    for q in bank:
+        normalized.append({
+            "id": q["id"],
+            "subject": q["subject"],
+            "topic": q["topic"],
+            "stem": q["stem"],
+            "options": q["options"],
+            "answer": q["answer"],
+            "explanation": q["explanation"],
+            "videoUrl": q.get("videoUrl", ""),
+            "card_title": q.get("card_title", ""),
+            "card_points": q.get("card_points", []),
+            "micro_step": {
+                "step_type": q["micro_step"]["step_type"],
+                "estimated_seconds": q["micro_step"]["estimated_seconds"],
+            },
+        })
+    return normalized
+
+
+def validate_manifest() -> None:
+    path = ROOT / "manifest.webmanifest"
+    if not path.is_file():
+        fail("缺少 manifest.webmanifest")
+    try:
+        manifest = json.loads(read_utf8(path))
+    except json.JSONDecodeError as exc:
+        fail(f"manifest.webmanifest 不是合法 JSON: {exc}")
+    for key, expected in (
+        ("display", "standalone"),
+        ("start_url", "./"),
+        ("scope", "./"),
+    ):
+        if manifest.get(key) != expected:
+            fail(f"manifest {key} 应为 {expected!r}")
+    sizes = set()
+    for icon in manifest.get("icons", []):
+        src = icon.get("src", "")
+        sizes.add(icon.get("sizes"))
+        if not (ROOT / src).is_file():
+            fail(f"manifest 图标不存在: {src}")
+    for required in ("180x180", "192x192", "512x512"):
+        if required not in sizes:
+            fail(f"manifest 缺少 {required} 图标声明")
+    for icon in manifest.get("icons", []):
+        src = icon.get("src", "")
+        size = icon.get("sizes", "")
+        if size in ("180x180", "192x192", "512x512"):
+            validate_png(ROOT / src, int(size.split("x")[0]), int(size.split("x")[1]))
+    print("  manifest: display=standalone, start_url=./, scope=./, 180/192/512 图标齐全")
+
+
+def validate_png(path: Path, width: int, height: int) -> None:
+    """校验 PNG 签名与 IHDR 宽高，避免 1×1 图标通过存在性检查。"""
+    try:
+        data = path.read_bytes()
+    except OSError as exc:
+        fail(f"图标读取失败 {path}: {exc}")
+    if len(data) < 24 or data[:8] != b"\x89PNG\r\n\x1a\n" or data[12:16] != b"IHDR":
+        fail(f"图标不是合法 PNG: {path.relative_to(ROOT)}")
+    actual_width, actual_height = struct.unpack(">II", data[16:24])
+    if (actual_width, actual_height) != (width, height):
+        fail(
+            f"图标尺寸错误 {path.relative_to(ROOT)}: "
+            f"声明 {width}x{height}，实际 {actual_width}x{actual_height}"
+        )
+
+
+def validate_service_worker() -> None:
+    path = ROOT / "sw.js"
+    if not path.is_file():
+        fail("缺少 sw.js")
+    node = shutil.which("node")
+    if not node:
+        print("  sw.js: 未找到 node，跳过语法检查（建议安装 Node.js 后复验）")
+        return
+    result = subprocess.run(
+        [node, "--check", str(path)],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+    )
+    if result.returncode != 0:
+        fail("sw.js 语法检查失败: " + (result.stderr or result.stdout).strip()[:300])
+    print("  sw.js: node --check 通过")
+
+
+def validate_template() -> None:
+    path = ROOT / "content" / "template.json"
+    if not path.is_file():
+        fail("缺少 content/template.json")
+    try:
+        data = json.loads(read_utf8(path))
+    except Exception as exc:
+        fail("content/template.json 不是合法 JSON: " + str(exc))
+    if not isinstance(data, dict) or not isinstance(data.get("questions"), list) or not data["questions"]:
+        fail("content/template.json 缺少非空 questions 数组")
+    for index, q in enumerate(data["questions"], start=1):
+        if not isinstance(q, dict):
+            fail(f"template 第 {index} 题不是对象")
+        for key in ("id", "stem", "options", "answer", "video"):
+            if key not in q:
+                fail(f"template 第 {index} 题缺少 {key}")
+        if not isinstance(q["options"], list) or len(q["options"]) < 2:
+            fail(f"template 第 {index} 题 options 至少 2 项")
+        answer = q["answer"]
+        if not isinstance(answer, int) or answer < 0 or answer >= len(q["options"]):
+            fail(f"template 第 {index} 题 answer 越界")
+        video = q["video"]
+        if not isinstance(video, dict) or not (video.get("bvid") or video.get("iframe")):
+            fail(f"template 第 {index} 题 video 需要 bvid 或 iframe")
+    print(f"  template.json: {len(data['questions'])} 个示例，bvid/iframe 字段通过")
+
+
+def replace_once(text: str, marker: str, replacement: str, label: str) -> str:
+    count = text.count(marker)
+    if count != 1:
+        fail(f"{label} 占位符应出现 1 次，实际 {count} 次: {marker}")
+    return text.replace(marker, replacement)
+
+
+def build_html(css: str, js: str, bank: list[dict], standalone: bool) -> str:
+    shell = read_utf8(SRC / "shell.html")
+    for needle in REQUIRED_SHELL:
+        if needle not in shell:
+            fail(f"shell.html 缺少必需内容: {needle}")
+
+    bank_json = json.dumps(bank, ensure_ascii=False, separators=(",", ":"))
+    # 防止题库文本意外闭合 <script>；对 JS 字符串而言 \/ 等价于 /。
+    bank_json = bank_json.replace("</", "<\\/")
+    bank_json = bank_json.replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+
+    if "</style>" in css.lower():
+        fail("app.css 含有 </style>，无法安全内联")
+    if "</script>" in js.lower():
+        fail("app.js 含有 </script>，无法安全内联")
+
+    html = shell
+    html = replace_once(html, "/*__APP_CSS__*/", css, "CSS")
+    html = replace_once(html, "/*__QUESTION_BANK__*/", bank_json, "题库")
+    app_source = js
+    if standalone:
+        app_source = "window.__STANDALONE__ = true;\n" + app_source
+    html = replace_once(html, "/*__APP_JS__*/", app_source, "JS")
+
+    if standalone:
+        icon_b64 = base64.b64encode((ICONS / "icon-180.png").read_bytes()).decode("ascii")
+        html = html.replace(
+            '<link rel="apple-touch-icon" href="icons/icon-180.png">',
+            '<link rel="apple-touch-icon" href="data:image/png;base64,' + icon_b64 + '">',
+        )
+        html = html.replace(
+            '<link rel="manifest" href="manifest.webmanifest">\n',
+            "<!-- 单文件离线版：manifest 与 Service Worker 均不使用，所有资源已内联。 -->\n",
+        )
+        html = html.replace(
+            "<title>3+证书学习 · 广东高职高考</title>",
+            "<title>3+证书学习 · 单文件离线版</title>",
+        )
+
+    banner = (
+        "<!-- 此文件由 tools/build.py 生成，请编辑 src/ 与 content/ 后重新构建。 -->\n"
+        if not standalone
+        else "<!-- 单文件离线版：由 tools/build.py 生成，CSS/JS/题库/图标均已内联。 -->\n"
+    )
+    html = html.replace("<!DOCTYPE html>\n", "<!DOCTYPE html>\n" + banner, 1)
+
+    if standalone:
+        for broken in ('href="icons/', 'href="manifest.webmanifest"', 'src="sw.js"'):
+            if broken in html:
+                fail(f"单文件版仍引用外部资源: {broken}")
+        if "window.__STANDALONE__ = true;" not in html:
+            fail("单文件版缺少 __STANDALONE__ 标记")
+    return html
+
+
+def write_output(path: Path, html: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(html, encoding="utf-8", newline="\n")
+    size = path.stat().st_size
+    print(f"  写入 {path.relative_to(ROOT)}  ({size / 1024:.1f} KB)")
+
+
+def main() -> None:
+    print("构建 广东高职高考 3+证书学习系统")
+    print("[1/4] 校验题库")
+    bank = load_bank()
+    print(f"  合计 {len(bank)} 题，全部字段校验通过")
+    print("[2/4] 校验 manifest")
+    validate_manifest()
+    validate_service_worker()
+    validate_template()
+    print("[3/4] 读取源文件")
+    css = read_utf8(SRC / "app.css")
+    js = read_utf8(SRC / "app.js")
+    print(f"  app.css {len(css) / 1024:.1f} KB | app.js {len(js) / 1024:.1f} KB")
+
+    print("[4/4] 内联构建")
+    index_html = build_html(css, js, bank, standalone=False)
+    standalone_html = build_html(css, js, bank, standalone=True)
+    write_output(ROOT / "index.html", index_html)
+    write_output(STANDALONE_DIR / "index-standalone.html", standalone_html)
+
+    # 生成后复核关键硬性要求。
+    check = read_utf8(ROOT / "index.html")
+    for needle in REQUIRED_SHELL[:-3]:
+        if needle not in check:
+            fail(f"index.html 生成后缺少: {needle}")
+    if "/*__QUESTION_BANK__*/" in check or "/*__APP_JS__*/" in check or "/*__APP_CSS__*/" in check:
+        fail("index.html 仍有未替换的占位符")
+    print("构建完成：桌面/HTTPS 版与单文件离线版均已生成。")
+
+
+if __name__ == "__main__":
+    main()
