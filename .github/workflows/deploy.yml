@@ -1,1 +1,40 @@
-/home/user/Doubao/chats/38457010633232898/gd3z-study-deploy/.github/workflows/deploy.yml
+name: deploy-built-site
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download built index.html and service worker
+        env:
+          SITE_URL: https://aka.doubaocdn.com/s/wMbuxuAIVg
+          SW_URL: https://aka.doubaocdn.com/s/1oEiXDb2nQ
+        run: |
+          node --input-type=module -e "import fs from 'node:fs'; import https from 'node:https'; const headers={'User-Agent':'Mozilla/5.0 (compatible; GitHub Actions)','Accept':'*/*'}; const get=(u)=>new Promise((resolve,reject)=>{const req=https.get(u,{headers},(res)=>{if(res.statusCode>=300&&res.statusCode<400&&res.headers.location){res.resume();return resolve(get(new URL(res.headers.location,u).href));}const chunks=[];res.on('data',c=>chunks.push(c));res.on('end',()=>resolve(Buffer.concat(chunks)));res.on('error',reject);});req.setTimeout(20000,()=>req.destroy(new Error('download timeout')));req.on('error',reject);}); const getRetry=async(u)=>{let last;for(let i=0;i<3;i++){try{return await get(u)}catch(e){last=e;await new Promise(r=>setTimeout(r,3000))}}throw last}; const [html,sw]=await Promise.all([getRetry(process.env.SITE_URL),getRetry(process.env.SW_URL)]); fs.writeFileSync('index.html',html); fs.writeFileSync('sw.js',sw);"
+
+      - name: Commit updated study page
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html sw.js
+          if git diff --cached --quiet; then
+            echo "No page change to commit."
+            exit 0
+          fi
+          git commit -m "feat: deploy v1.6.2 collapsible thinking prompt"
+          git push
