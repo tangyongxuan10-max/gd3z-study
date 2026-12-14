@@ -497,6 +497,13 @@ svg {
   box-shadow: var(--shadow);
 }
 
+.btn,
+.option,
+.round-btn {
+  min-width: 44px;
+  min-height: 44px;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -1752,6 +1759,152 @@ svg {
 
 .option.review {
   cursor: default;
+}
+
+/* ---------- 沉浸式答题与行为反馈 ---------- */
+
+body.is-quiz .tabbar {
+  display: none;
+}
+
+body.is-quiz .quiz-title,
+body.is-quiz .quiz-score {
+  display: none;
+}
+
+body.is-quiz .quiz-main {
+  position: relative;
+  padding-top: 14px;
+}
+
+.home-cta-card {
+  margin-top: 18px;
+}
+
+.home-cta {
+  min-height: 66px;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.home-cta b {
+  display: block;
+}
+
+.home-cta small {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  opacity: 0.82;
+}
+
+.option.is-correct {
+  animation: option-pop 0.2s ease both;
+}
+
+@keyframes option-pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.025); }
+  100% { transform: scale(1); }
+}
+
+.float-star {
+  position: absolute;
+  right: 18px;
+  top: 10px;
+  color: var(--gold);
+  font-weight: 800;
+  pointer-events: none;
+  animation: star-float 0.8s ease both;
+}
+
+@keyframes star-float {
+  from { opacity: 0; transform: translateY(8px) scale(0.8); }
+  to { opacity: 1; transform: translateY(-18px) scale(1.08); }
+}
+
+.feedback-comfort,
+.feedback-praise {
+  margin-bottom: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.feedback-comfort {
+  color: var(--danger);
+}
+
+.feedback-praise {
+  color: var(--ok);
+}
+
+.break-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  background: rgba(12, 20, 17, 0.56);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.break-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 22px;
+  border-radius: 24px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.break-card h2 {
+  margin-top: 10px;
+  font-size: 19px;
+  line-height: 1.35;
+}
+
+.break-copy {
+  margin-top: 8px;
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.break-card-body {
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--bg-soft);
+}
+
+.break-card-body b {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.break-card-body li {
+  display: flex;
+  gap: 8px;
+  margin-top: 7px;
+  color: var(--ink-2);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.break-card-body li span {
+  flex: 0 0 auto;
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.break-actions {
+  margin-top: 17px;
 }
 
 .feedback {
@@ -4556,7 +4709,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
   var API_BASE = '';
   var AUTH_KEY = 'gd3z_auth_v1';
   var account = loadAccount();
-  var APP_VERSION = '1.5.1';
+  var APP_VERSION = '1.6.0';
   var DEFAULT_EXAM_DATE = '2027-01-09';
   var DAILY_TARGET = 30;
   var DAY_MS = 86400000;
@@ -4602,6 +4755,39 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     '这一步没走顺，不代表前面都白学了。',
     '错在这里不丢人，正好把漏洞找出来了。'
   ];
+  var PRAISE_LINES = [
+    '审题很稳，关键词一下就抓住了。',
+    '思路清楚，这一步完全跟上了。',
+    '没有被选项绕进去，判断很果断。',
+    '这个知识点已经接上了，继续保持。',
+    '稳稳拿下，下一小步也不会太难。'
+  ];
+  var COMFORT_LINES = [
+    '别急，这题很多同学都容易看错。',
+    '卡一下很正常，这里正好值得补一补。',
+    '先别否定自己，混淆相近概念很常见。',
+    '这一步没走顺，不代表前面都白学了。',
+    '错在这里正好暴露漏洞，补上就会更牢。'
+  ];
+
+  function randomLine(lines) {
+    return lines[Math.floor(Math.random() * lines.length)];
+  }
+
+  function hapticFeedback(correct) {
+    try {
+      if (correct && navigator.vibrate) navigator.vibrate(30);
+    } catch (e) { /* 不支持震动时用视觉反馈降级 */ }
+  }
+
+  function appendFloatStar(container) {
+    if (!container) return;
+    var star = document.createElement('span');
+    star.className = 'float-star';
+    star.textContent = '+1 ★';
+    container.appendChild(star);
+  }
+
   var ERROR_TAGS = [
     { key: 'concept', label: '概念混淆', tip: '回看知识卡，把定义和适用条件分清。' },
     { key: 'careless', label: '审题/粗心', tip: '下次先圈出题干里的“不、最、正确”等关键词。' },
@@ -5188,7 +5374,8 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       idx: idx,
       picks: picks,
       startedAt: toNum(raw.startedAt, Date.now()) || Date.now(),
-      nextCursor: nextCursor
+      nextCursor: nextCursor,
+      wrongStreak: Math.max(0, toNum(raw.wrongStreak, 0))
     };
     if (mode === 'micro') {
       var m = raw.micro && typeof raw.micro === 'object' ? raw.micro : {};
@@ -6265,6 +6452,51 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     return Math.max(0, active.startedAt + active.minutes * 60000 - Date.now());
   }
 
+  function homeCTAState() {
+    if (state.session) {
+      var s = state.session;
+      return {
+        action: 'resume-session',
+        iconName: 'play',
+        title: '继续刚才的进度',
+        sub: '第 ' + (s.idx + 1) + ' / ' + s.ids.length + ' 题 · 进度已自动保存'
+      };
+    }
+    var goal = ensureMicroGoal();
+    if (goal && !goal.completed) {
+      return {
+        action: 'start-micro',
+        iconName: 'target',
+        title: '开始今天的 3 分钟任务',
+        sub: '先看一张知识卡，再做两道小题'
+      };
+    }
+    var dueCount = dueWrongIds(null).length;
+    if (dueCount > 0) {
+      return {
+        action: 'start-recommend',
+        iconName: 'target',
+        title: '先复习 ' + dueCount + ' 道到期错题',
+        sub: '薄弱点优先组队，每组 10 题'
+      };
+    }
+    return {
+      action: 'start-recommend',
+      iconName: 'target',
+      title: '开始今天的 3 分钟练习',
+      sub: '按推荐顺序进入，答错会自动安排复习'
+    };
+  }
+
+  function homePrimaryCTAHTML() {
+    var cta = homeCTAState();
+    return '<section class="plan-card home-cta-card">'
+      + '<button type="button" class="btn btn-primary btn-block home-cta" data-action="' + cta.action + '">'
+      + icon(cta.iconName)
+      + '<span><b>' + esc(cta.title) + '</b><small>' + esc(cta.sub) + '</small></span>'
+      + '</button></section>';
+  }
+
   function recommendHomeHTML() {
     var dueCount = dueWrongIds(null).length;
     var wrongTotal = Object.keys(state.wrong).length;
@@ -6580,8 +6812,8 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       + '</header>'
       + '<main class="main home-main">'
       + notice
+      + homePrimaryCTAHTML()
       + todayPlanHTML(goal)
-      + recommendHomeHTML()
       + focusEntryHTML()
       + '<section class="section">'
       + '<div class="section-head"><h2>科目练习</h2><span class="section-hint">共 ' + BANK.length + ' 道原创题</span></div>'
@@ -6601,11 +6833,6 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       }).join('')
       + '</div>'
       + '</section>'
-      + '<div class="stats-strip">'
-      + '<div class="stat"><b>★ ' + badge.stars + '</b><span>累计星星</span></div>'
-      + '<div class="stat"><b>' + state.totals.answered + '</b><span>累计作答</span></div>'
-      + '<div class="stat"><b>' + (overall === null ? '—' : overall + '%') + '</b><span>总正确率</span></div>'
-      + '</div>'
       + (count ? '<button type="button" class="reminder" data-action="goto-wrong"><span class="reminder-icon">' + icon('flag') + '</span><span class="reminder-text"><b>错题本还有 ' + count + ' 题待复习</b><span>微目标会优先抽到这些薄弱点</span></span>' + icon('chevron') + '</button>' : '')
       + (!isAppMode() && !state.tipDismissed ? '<div class="tip">' + icon('info', 'tip-icon') + '<p><b>装进口袋：</b>用 Safari 打开后，点底部「分享」→「添加到主屏幕」，下次可全屏使用。</p><button type="button" class="tip-close" data-action="dismiss-tip" aria-label="关闭安装提示">' + icon('close') + '</button></div>' : '')
       + '<p class="footnote">数据仅保存在本机浏览器 · 无需账号 · 可断网使用</p>'
@@ -7155,6 +7382,11 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     var ok = picked === q.answer;
     var html = '<div class="feedback ' + (ok ? 'ok' : 'bad') + '" aria-live="polite">';
     html += '<div class="feedback-title">' + icon(ok ? 'checkCircle' : 'closeCircle') + (ok ? '答对了' : '答错了，正确答案是 ' + letter(q.answer)) + '</div>';
+    if (ok) {
+      html += '<p class="feedback-praise">' + esc(randomLine(PRAISE_LINES)) + '</p>';
+    } else {
+      html += '<p class="feedback-comfort">' + esc(randomLine(COMFORT_LINES)) + '</p>';
+    }
     if (!ok) {
       html += '<p><b>你的选择：</b>' + letter(picked) + '. ' + esc(q.options[picked] || '') + '</p>';
     }
@@ -7420,6 +7652,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       else output = viewHome();
     }
     app.innerHTML = output;
+    document.body.classList.toggle('is-quiz', ui.route === 'quiz' && !!state.session);
     if (ui.route === 'focus') mountFocusClock();
     if (ui.scrollTop) {
       window.scrollTo(0, 0);
@@ -7684,10 +7917,45 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     render();
   }
 
+  function breakConditionsMet() {
+    var s = state.session;
+    if (!s || s.mode === 'micro') return false;
+    var day = ensureToday();
+    var accuracy = day.answered ? day.correct / day.answered : 1;
+    return (s.wrongStreak || 0) >= 3 && day.answered >= 3 && accuracy < 0.40;
+  }
+
+  function closeBreakModal() {
+    var el = document.getElementById('break-overlay');
+    if (el) el.remove();
+  }
+
+  function openBreakModal() {
+    closeBreakModal();
+    var s = state.session;
+    var q = s && BANK_MAP[s.ids[s.idx]] ? BANK_MAP[s.ids[s.idx]] : BANK[0];
+    var points = (q && q.cardPoints && q.cardPoints.length ? q.cardPoints : ['先看清题干问什么。', '回看相关概念，不急着背整段。']).slice(0, 2);
+    var overlay = document.createElement('div');
+    overlay.id = 'break-overlay';
+    overlay.className = 'break-overlay';
+    overlay.innerHTML = '<div class="break-card">'
+      + '<span class="eyebrow">温柔兜底</span>'
+      + '<h2>今天状态可能不太好</h2>'
+      + '<p class="break-copy">我们停下来，看一张简易知识卡就结束好吗？</p>'
+      + '<section class="break-card-body"><b>' + SUBJECTS[q.subject].name + ' · ' + esc(q.topic) + '</b><ul>'
+      + points.map(function (point, index) {
+        return '<li><span>' + (index + 1) + '</span><p>' + esc(point) + '</p></li>';
+      }).join('')
+      + '</ul></section>'
+      + '<div class="break-actions"><button type="button" class="btn btn-primary btn-block" data-action="break-rest">看知识卡，收下 1 颗星</button></div>'
+      + '</div>';
+    document.body.appendChild(overlay);
+  }
+
   function discardSession() {
     if (!state.session) return;
     var wasMicro = state.session.mode === 'micro';
-    
+
     if (wasMicro) {
       var goal = microGoalForSession(state.session);
       if (goal && !goal.completed) {
@@ -7723,6 +7991,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     }
 
     var correct = selected === q.answer;
+    s.wrongStreak = correct ? 0 : ((s.wrongStreak || 0) + 1);
     var day = ensureToday();
     var wasWrong = !!state.wrong[q.id];
     var originId = s.mode === 'wrong' && s.originMap ? s.originMap[q.id] : null;
@@ -7803,6 +8072,9 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     saveState();
     ui.scrollFeedback = true;
     render();
+    hapticFeedback(correct);
+    if (correct) appendFloatStar($('.quiz-main'));
+    if (!correct && breakConditionsMet()) setTimeout(openBreakModal, 450);
     if (removed) toast(originId ? '这道旧错题已经消灭' : '连续答对 2 次，已移出错题本');
     if (removed) markDailyTouched();
   }
@@ -8437,6 +8709,18 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
         break;
       case 'discard-session':
         discardSession();
+        break;
+      case 'break-rest':
+        closeBreakModal();
+        state.session = null;
+        state.stars_count = (state.stars_count || 0) + 1;
+        markDailyTouched();
+        saveState();
+        ui.route = 'tab';
+        ui.tab = 'home';
+        ui.scrollTop = true;
+        render();
+        toast('已收下 1 颗星，今天先到这里');
         break;
       case 'exit-quiz':
         exitQuiz();
