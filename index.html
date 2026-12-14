@@ -4704,12 +4704,11 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
 
   var STORE_KEY = 'gd3z_v1';
   var VIDEO_LINKS_KEY = 'gd3z_video_links_v1';
-  // 后端部署到 Render 后填入服务地址，例如：https://gd3z-study-server.onrender.com
-  // 留空时账号与云端备份不可用，离线刷题、错题和本机备份码不受影响。
-  var API_BASE = '';
+  // Railway 后端服务地址；留空时账号与云端备份不可用，离线刷题、错题和本机备份码不受影响。
+  var API_BASE = 'https://gd3z-study-server-production.up.railway.app';
   var AUTH_KEY = 'gd3z_auth_v1';
   var account = loadAccount();
-  var APP_VERSION = '1.6.0';
+  var APP_VERSION = '1.6.1';
   var DEFAULT_EXAM_DATE = '2027-01-09';
   var DAILY_TARGET = 30;
   var DAY_MS = 86400000;
