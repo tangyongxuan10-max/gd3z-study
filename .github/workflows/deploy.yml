@@ -22,8 +22,8 @@ jobs:
 
       - name: Download built index.html and service worker
         env:
-          SITE_URL: https://aka.doubaocdn.com/s/s2VCbKwQbd
-          SW_URL: https://aka.doubaocdn.com/s/egxvULu00y
+          SITE_URL: https://aka.doubaocdn.com/s/QUgZGeWTqN
+          SW_URL: https://aka.doubaocdn.com/s/MY5bxKX4Is
         run: |
           node --input-type=module -e "import fs from 'node:fs'; import https from 'node:https'; const headers={'User-Agent':'Mozilla/5.0 (compatible; GitHub Actions)','Accept':'*/*'}; const get=(u)=>new Promise((resolve,reject)=>{const req=https.get(u,{headers},(res)=>{if(res.statusCode>=300&&res.statusCode<400&&res.headers.location){res.resume();return resolve(get(new URL(res.headers.location,u).href));}const chunks=[];res.on('data',c=>chunks.push(c));res.on('end',()=>resolve(Buffer.concat(chunks)));res.on('error',reject);});req.setTimeout(20000,()=>req.destroy(new Error('download timeout')));req.on('error',reject);}); const getRetry=async(u)=>{let last;for(let i=0;i<3;i++){try{return await get(u)}catch(e){last=e;await new Promise(r=>setTimeout(r,3000))}}throw last}; const [html,sw]=await Promise.all([getRetry(process.env.SITE_URL),getRetry(process.env.SW_URL)]); fs.writeFileSync('index.html',html); fs.writeFileSync('sw.js',sw);"
 
@@ -36,5 +36,5 @@ jobs:
             echo "No page change to commit."
             exit 0
           fi
-          git commit -m "feat: deploy v1.5.1 silent background update takeover"
+          git commit -m "feat: deploy v1.6.0 behavior UX interaction upgrade"
           git push
