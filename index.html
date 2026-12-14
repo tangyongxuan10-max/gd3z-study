@@ -118,6 +118,8 @@ body {
   line-height: 1.5;
   color: var(--ink);
   background: var(--frame-bg);
+  background-image: radial-gradient(circle at 50% 0%, rgba(122, 199, 169, 0.08), transparent 42%);
+  background-repeat: no-repeat;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -318,36 +320,48 @@ svg {
 .home-asset-row {
   position: relative;
   z-index: 1;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  justify-content: flex-end;
-  flex-wrap: wrap;
-  gap: 8px;
+  gap: 7px;
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 8px 24px rgba(0, 0, 0, 0.18);
 }
 
 .asset-chip {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  min-height: 32px;
-  padding: 6px 11px;
+  min-height: 28px;
+  padding: 4px 8px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.09);
-  color: rgba(255, 255, 255, 0.88);
-  font-size: 11.5px;
-  font-weight: 650;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 10.5px;
+  font-weight: 500;
   line-height: 1;
   white-space: nowrap;
 }
 
+.asset-chip + .asset-chip {
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0;
+}
+
 .asset-chip .asset-icon {
-  font-size: 13px;
-  line-height: 1;
+  width: 13px;
+  height: 13px;
+  color: var(--brand);
+  opacity: 0.9;
 }
 
 .asset-chip b {
+  color: var(--brand);
   font-weight: 700;
+  letter-spacing: 0.01em;
 }
 
 .hello {
@@ -1835,59 +1849,57 @@ body.is-quiz .quiz-main {
   opacity: 0.82;
 }
 
+.home-cta-card {
+  overflow: hidden;
+}
+
+.home-cta {
+  min-height: 72px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--btn-primary-bg);
+  box-shadow: 0 12px 28px rgba(20, 88, 67, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  animation: home-cta-breathe 3.2s ease-in-out infinite;
+}
+
 .home-cta-progress {
   display: block;
   margin-top: 4px;
   font-size: 10px;
-  font-weight: 550;
-  letter-spacing: 0.02em;
-  opacity: 0.72;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  opacity: 0.62;
 }
 
-.home-greeting-emoji {
-  display: inline-block;
-  margin-left: 8px;
-  font-size: 23px;
-  animation: greeting-breathe 2.6s ease-in-out infinite;
-  transform-origin: center;
+@keyframes home-cta-breathe {
+  0%, 100% { box-shadow: 0 12px 28px rgba(20, 88, 67, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
+  50% { box-shadow: 0 14px 34px rgba(20, 88, 67, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.16); }
 }
 
-@keyframes greeting-breathe {
-  0%, 100% { transform: scale(1); opacity: 0.88; }
-  50% { transform: scale(1.08); opacity: 1; }
-}
-
-.daily-message-card {
-  margin-top: 18px;
-  padding: 16px 18px;
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.055);
+.daily-message {
+  margin: 22px 4px 0;
   text-align: center;
+  color: #666;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.8;
+  letter-spacing: 0.01em;
 }
 
-.daily-message-card .message-emoji {
+.daily-message::before {
+  content: "“";
   display: block;
-  margin-bottom: 8px;
-  font-size: 20px;
+  margin-bottom: 2px;
+  color: rgba(255, 255, 255, 0.18);
+  font-size: 18px;
+  line-height: 1;
 }
 
-.daily-message-card p {
+.daily-message p {
   margin: 0;
-  color: rgba(255, 255, 255, 0.58);
-  font-size: 12px;
-  line-height: 1.7;
-  animation: message-breathe 3.2s ease-in-out infinite;
-}
-
-@keyframes message-breathe {
-  0%, 100% { opacity: 0.56; }
-  50% { opacity: 0.78; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .home-greeting-emoji,
-  .daily-message-card p {
+  .home-cta {
     animation: none !important;
   }
 }
@@ -4855,7 +4867,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
   var API_BASE = 'https://gd3z-study-server-production.up.railway.app';
   var AUTH_KEY = 'gd3z_auth_v1';
   var account = loadAccount();
-  var APP_VERSION = '1.6.4';
+  var APP_VERSION = '1.6.5';
   var DEFAULT_EXAM_DATE = '2027-01-09';
   var DAILY_TARGET = 30;
   var DAY_MS = 86400000;
@@ -5010,6 +5022,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     flag: '<path d="M5.5 21V3.5"/><path d="M5.5 4.5h11.7l-2.4 4.3 2.4 4.3H5.5"/>',
     user: '<circle cx="12" cy="8" r="3.6"/><path d="M4.5 20.5c.9-3.7 3.7-5.6 7.5-5.6s6.6 1.9 7.5 5.6"/>',
     flame: '<path d="M12 3.2c.5 3.1-2.9 4.3-2.9 7a2.9 2.9 0 0 0 5.8 0c0-.9-.4-1.7-.4-1.7 1.9 1.1 3.2 3 3.2 5.3A5.7 5.7 0 0 1 6.3 14c0-4.4 4.3-6.3 5.7-10.8Z"/>',
+    star: '<path d="m12 3.8 2.3 4.7 5.2.8-3.8 3.7.9 5.2-4.6-2.4-4.6 2.4.9-5.2L4.5 9.3l5.2-.8L12 3.8Z"/>',
     chevron: '<path d="m9 5.5 6.5 6.5L9 18.5"/>',
     check: '<path d="m5 12.6 4.3 4.3L19 6.7"/>',
     calendar: '<rect x="3.5" y="5" width="17" height="15.5" rx="2.6"/><path d="M8 3v4M16 3v4M3.5 9.5h17"/>',
@@ -6664,16 +6677,16 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     var stars = toNum(state.stars_count, 0);
     var streak = toNum(state.micro_streak && state.micro_streak.current, 0);
     return '<div class="home-asset-row">'
-      + '<span class="asset-chip"><span class="asset-icon">🌟</span><b>' + stars + '</b><span>星星</span></span>'
-      + '<span class="asset-chip"><span class="asset-icon">🔥</span><b>' + streak + '</b><span>连击</span></span>'
+      + '<span class="asset-chip">' + icon('star', 'asset-icon') + '<b>' + stars + '</b><span>星星</span></span>'
+      + '<span class="asset-chip">' + icon('flame', 'asset-icon') + '<b>' + streak + '</b><span>连击</span></span>'
       + '</div>';
   }
 
   function homeDailyMessageHTML() {
     var streak = toNum(state.micro_streak && state.micro_streak.current, 0);
     var messages = [
+      '慢一点也没关系，只要今天还在往前走。',
       '今天先看懂一个小知识点，节奏稳了就会越来越轻松。',
-      '每完成一张卡片，都是在给明天的自己攒底气。',
       '不用和别人比，比昨天多往前一小步就很好。',
       '把难题拆成小步骤，卡壳时也可以先休息一下。',
       '今天的注意力留给一道题，剩下的交给慢慢积累。'
@@ -6681,9 +6694,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
     if (streak >= 3) messages.push('你已经连续完成 ' + streak + ' 天了，这份坚持很珍贵。');
     var seed = streak + state.stars_count + (state.totals.answered || 0);
     var message = messages[Math.abs(seed) % messages.length];
-    var emojis = ['🌱', '🐱', '☕️', '✨', '📘'];
-    var emoji = emojis[Math.abs(seed) % emojis.length];
-    return '<section class="daily-message-card"><span class="message-emoji">' + emoji + '</span><p>' + esc(message) + '</p></section>';
+    return '<section class="daily-message"><p>' + esc(message) + '</p></section>';
   }
 
   function recommendHomeHTML() {
@@ -6967,16 +6978,12 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       notice += '<div class="notice notice-danger">题库未能加载，请确认 index.html 已内联题库数据。</div>';
     }
 
-    var greetingEmojis = ['🐱', '🌱', '☕️'];
-    var greetingSeed = (state.stars_count || 0) + (state.totals.answered || 0);
-    var greetingEmoji = greetingEmojis[Math.abs(greetingSeed) % greetingEmojis.length];
-
     return '<header class="hero">'
       + '<div class="hero-top">'
       + '<div class="brand"><span class="brand-mark">3+</span><div><div class="brand-kicker">GUANGDONG · VOCATIONAL</div><div class="brand-name">3+证书学习</div></div></div>'
       + homeAssetRowHTML()
       + '</div>'
-      + '<h1 class="hello">今天先完成一小步<span class="home-greeting-emoji">' + greetingEmoji + '</span></h1>'
+      + '<h1 class="hello">今天先完成一小步</h1>'
       + '</header>'
       + '<main class="main home-main">'
       + notice
