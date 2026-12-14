@@ -315,6 +315,41 @@ svg {
   height: 14px;
 }
 
+.home-asset-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.asset-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.09);
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 11.5px;
+  font-weight: 650;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.asset-chip .asset-icon {
+  font-size: 13px;
+  line-height: 1;
+}
+
+.asset-chip b {
+  font-weight: 700;
+}
+
 .hello {
   position: relative;
   z-index: 1;
@@ -1798,6 +1833,63 @@ body.is-quiz .quiz-main {
   font-size: 11px;
   font-weight: 500;
   opacity: 0.82;
+}
+
+.home-cta-progress {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  font-weight: 550;
+  letter-spacing: 0.02em;
+  opacity: 0.72;
+}
+
+.home-greeting-emoji {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 23px;
+  animation: greeting-breathe 2.6s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes greeting-breathe {
+  0%, 100% { transform: scale(1); opacity: 0.88; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+.daily-message-card {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.055);
+  text-align: center;
+}
+
+.daily-message-card .message-emoji {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.daily-message-card p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 12px;
+  line-height: 1.7;
+  animation: message-breathe 3.2s ease-in-out infinite;
+}
+
+@keyframes message-breathe {
+  0%, 100% { opacity: 0.56; }
+  50% { opacity: 0.78; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-greeting-emoji,
+  .daily-message-card p {
+    animation: none !important;
+  }
 }
 
 .option.is-correct {
@@ -4763,7 +4855,7 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
   var API_BASE = 'https://gd3z-study-server-production.up.railway.app';
   var AUTH_KEY = 'gd3z_auth_v1';
   var account = loadAccount();
-  var APP_VERSION = '1.6.3';
+  var APP_VERSION = '1.6.4';
   var DEFAULT_EXAM_DATE = '2027-01-09';
   var DAILY_TARGET = 30;
   var DAY_MS = 86400000;
@@ -6555,11 +6647,43 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
 
   function homePrimaryCTAHTML() {
     var cta = homeCTAState();
+    var goal = state.daily_micro_goal;
+    var answered = goal ? toNum(goal.answered, 0) : 0;
+    var target = goal ? toNum(goal.target, microTargetToday()) : microTargetToday();
+    var progressText = cta.action === 'resume-session'
+      ? cta.sub
+      : '今日进度：' + answered + '/' + target + ' 个微目标';
     return '<section class="plan-card home-cta-card">'
       + '<button type="button" class="btn btn-primary btn-block home-cta" data-action="' + cta.action + '">'
       + icon(cta.iconName)
-      + '<span><b>' + esc(cta.title) + '</b><small>' + esc(cta.sub) + '</small></span>'
+      + '<span><b>' + esc(cta.title) + '</b><small>' + esc(cta.sub) + '</small><span class="home-cta-progress">' + esc(progressText) + '</span></span>'
       + '</button></section>';
+  }
+
+  function homeAssetRowHTML() {
+    var stars = toNum(state.stars_count, 0);
+    var streak = toNum(state.micro_streak && state.micro_streak.current, 0);
+    return '<div class="home-asset-row">'
+      + '<span class="asset-chip"><span class="asset-icon">🌟</span><b>' + stars + '</b><span>星星</span></span>'
+      + '<span class="asset-chip"><span class="asset-icon">🔥</span><b>' + streak + '</b><span>连击</span></span>'
+      + '</div>';
+  }
+
+  function homeDailyMessageHTML() {
+    var streak = toNum(state.micro_streak && state.micro_streak.current, 0);
+    var messages = [
+      '今天先看懂一个小知识点，节奏稳了就会越来越轻松。',
+      '每完成一张卡片，都是在给明天的自己攒底气。',
+      '不用和别人比，比昨天多往前一小步就很好。',
+      '把难题拆成小步骤，卡壳时也可以先休息一下。',
+      '今天的注意力留给一道题，剩下的交给慢慢积累。'
+    ];
+    if (streak >= 3) messages.push('你已经连续完成 ' + streak + ' 天了，这份坚持很珍贵。');
+    var seed = streak + state.stars_count + (state.totals.answered || 0);
+    var message = messages[Math.abs(seed) % messages.length];
+    var emojis = ['🌱', '🐱', '☕️', '✨', '📘'];
+    var emoji = emojis[Math.abs(seed) % emojis.length];
+    return '<section class="daily-message-card"><span class="message-emoji">' + emoji + '</span><p>' + esc(message) + '</p></section>';
   }
 
   function recommendHomeHTML() {
@@ -6843,15 +6967,21 @@ window.__QUESTION_BANK__ = [{"id":"zh-001","subject":"chinese","topic":"字音",
       notice += '<div class="notice notice-danger">题库未能加载，请确认 index.html 已内联题库数据。</div>';
     }
 
+    var greetingEmojis = ['🐱', '🌱', '☕️'];
+    var greetingSeed = (state.stars_count || 0) + (state.totals.answered || 0);
+    var greetingEmoji = greetingEmojis[Math.abs(greetingSeed) % greetingEmojis.length];
+
     return '<header class="hero">'
       + '<div class="hero-top">'
       + '<div class="brand"><span class="brand-mark">3+</span><div><div class="brand-kicker">GUANGDONG · VOCATIONAL</div><div class="brand-name">3+证书学习</div></div></div>'
+      + homeAssetRowHTML()
       + '</div>'
-      + '<h1 class="hello">今天先完成一小步</h1>'
+      + '<h1 class="hello">今天先完成一小步<span class="home-greeting-emoji">' + greetingEmoji + '</span></h1>'
       + '</header>'
       + '<main class="main home-main">'
       + notice
       + homePrimaryCTAHTML()
+      + homeDailyMessageHTML()
       + '<p class="footnote">数据仅保存在本机浏览器 · 无需账号 · 可断网使用</p>'
       + '</main>'
       + tabbar('home');
