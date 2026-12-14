@@ -1,1 +1,140 @@
-Lyog5bm/5Lic6auY6IGM6auY6ICDIDMr6K+B5Lmm5a2m5LmgIOKAlOKAlCDlj6/pgInnprvnur/nvJPlrZggU2VydmljZSBXb3JrZXIKICog57yT5a2Y562W55Wl77yaCiAqICAtIOmhtemdouWvvOiIqu+8mue9kee7nOS8mOWFiO+8jOWksei0peaXtuWbnumAgOWIsOe8k+WtmOeahCBpbmRleC5odG1sCiAqICAtIOmdmeaAgei1hOa6kO+8mue8k+WtmOS8mOWFiO+8jOWQjuWPsOmdmem7mOabtOaWsAogKiAgLSDlj6rlpITnkIblkIzmupAgR0VUIOivt+axgu+8m+WFtuWug+ivt+axguWujOWFqOS4jeW5sumihAogKiDms6jlhozlpLHotKXkuI3kvJrlvbHlk43lupTnlKjkuLvlip/og73jgIIKICog5pu05paw54mI5pys5pe25Y+q6ZyA5L+u5pS5IENBQ0hFX05BTUUg55qE54mI5pys5Y+344CCCiAqLwondXNlIHN0cmljdCc7Cgpjb25zdCBDQUNIRV9OQU1FID0gJ2dkM3otc3R1ZHktdjEuMi4wJzsKY29uc3QgQ0FDSEVfUFJFRklYID0gJ2dkM3otc3R1ZHktJzsKY29uc3QgQVBQX1NIRUxMID0gWwogICcuLycsCiAgJy4vaW5kZXguaHRtbCcsCiAgJy4vbWFuaWZlc3Qud2VibWFuaWZlc3QnLAogICcuL2ljb25zL2ljb24tMTgwLnBuZycsCiAgJy4vaWNvbnMvaWNvbi0xOTIucG5nJywKICAnLi9pY29ucy9pY29uLTUxMi5wbmcnLAogICcuL2ljb25zL2ljb24tbWFza2FibGUtNTEyLnBuZycKXTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignaW5zdGFsbCcsIChldmVudCkgPT4gewogIGV2ZW50LndhaXRVbnRpbCgKICAgIGNhY2hlcwogICAgICAub3BlbihDQUNIRV9OQU1FKQogICAgICAudGhlbigoY2FjaGUpID0+CiAgICAgICAgY2FjaGUKICAgICAgICAgIC5hZGRBbGwoQVBQX1NIRUxMKQogICAgICAgICAgLnRoZW4oKCkgPT4gY2FjaGUubWF0Y2goJy4vaW5kZXguaHRtbCcpKQogICAgICAgICAgLnRoZW4oKGNhY2hlZCkgPT4gewogICAgICAgICAgICBpZiAoIWNhY2hlZCkgdGhyb3cgbmV3IEVycm9yKCdhcHAgc2hlbGwg6Ieq5qOA5aSx6LSl77yaaW5kZXguaHRtbCDkuI3lnKjnvJPlrZjkuK0nKTsKICAgICAgICAgIH0pCiAgICAgICAgICAuY2F0Y2goKGVycm9yKSA9PiB7CiAgICAgICAgICAgIGNvbnNvbGUuZXJyb3IoJ1szK+ivgeS5pl0gU2VydmljZSBXb3JrZXIg5a6J6KOF5aSx6LSl77yM5bCG5L+d55WZ5pen54mI5pys77yaJywgZXJyb3IpOwogICAgICAgICAgICB0aHJvdyBlcnJvcjsKICAgICAgICAgIH0pCiAgICAgICkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignYWN0aXZhdGUnLCAoZXZlbnQpID0+IHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMKICAgICAgLmtleXMoKQogICAgICAudGhlbigoa2V5cykgPT4KICAgICAgICBQcm9taXNlLmFsbCgKICAgICAgICAgIGtleXMKICAgICAgICAgICAgLmZpbHRlcigoa2V5KSA9PiBrZXkuaW5kZXhPZihDQUNIRV9QUkVGSVgpID09PSAwICYmIGtleSAhPT0gQ0FDSEVfTkFNRSkKICAgICAgICAgICAgLm1hcCgoa2V5KSA9PiBjYWNoZXMuZGVsZXRlKGtleSkpCiAgICAgICAgKQogICAgICApCiAgICAgIC50aGVuKCgpID0+IHNlbGYuY2xpZW50cy5jbGFpbSgpKQogICAgICAuY2F0Y2goKGVycm9yKSA9PiB7CiAgICAgICAgY29uc29sZS5lcnJvcignWzMr6K+B5LmmXSBTZXJ2aWNlIFdvcmtlciDmv4DmtLvmuIXnkIblpLHotKXvvJonLCBlcnJvcik7CiAgICAgIH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ2ZldGNoJywgKGV2ZW50KSA9PiB7CiAgY29uc3QgcmVxdWVzdCA9IGV2ZW50LnJlcXVlc3Q7CiAgaWYgKHJlcXVlc3QubWV0aG9kICE9PSAnR0VUJykgcmV0dXJuOwogIC8vIOinhumikeS4juWGheW1jOaSreaUvuWZqOWPr+iDveadpeiHqui3qOWfnyBDRE7vvIzkuqTnu5nmtY/op4jlmajnm7TmjqXor7fmsYLvvIzkuI3otbDnvJPlrZjmi6bmiKrjgIIKICBpZiAocmVxdWVzdC5kZXN0aW5hdGlvbiA9PT0gJ3ZpZGVvJyB8fCByZXF1ZXN0LmRlc3RpbmF0aW9uID09PSAnaWZyYW1lJykgcmV0dXJuOwoKICBsZXQgdXJsOwogIHRyeSB7CiAgICB1cmwgPSBuZXcgVVJMKHJlcXVlc3QudXJsKTsKICB9IGNhdGNoIChlcnJvcikgewogICAgcmV0dXJuOwogIH0KICBpZiAodXJsLm9yaWdpbiAhPT0gc2VsZi5sb2NhdGlvbi5vcmlnaW4pIHJldHVybjsKCiAgaWYgKHJlcXVlc3QubW9kZSA9PT0gJ25hdmlnYXRlJykgewogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIChhc3luYyAoKSA9PiB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2gocmVxdWVzdCk7CiAgICAgICAgICBjb25zdCByZXNwb25zZVVybCA9IG5ldyBVUkwocmVzcG9uc2UudXJsLCBzZWxmLmxvY2F0aW9uLmhyZWYpOwogICAgICAgICAgY29uc3Qgc2NvcGVVcmwgPSBuZXcgVVJMKCcuLycsIHNlbGYubG9jYXRpb24uaHJlZik7CiAgICAgICAgICBjb25zdCBpc1Njb3BlSG9tZSA9CiAgICAgICAgICAgIHJlc3BvbnNlVXJsLm9yaWdpbiA9PT0gc2VsZi5sb2NhdGlvbi5vcmlnaW4gJiYKICAgICAgICAgICAgKHJlc3BvbnNlVXJsLnBhdGhuYW1lID09PSBzY29wZVVybC5wYXRobmFtZSB8fAogICAgICAgICAgICAgIHJlc3BvbnNlVXJsLnBhdGhuYW1lID09PSBuZXcgVVJMKCdpbmRleC5odG1sJywgc2NvcGVVcmwpLnBhdGhuYW1lKTsKICAgICAgICAgIGNvbnN0IGlzSHRtbCA9IChyZXNwb25zZS5oZWFkZXJzLmdldCgnY29udGVudC10eXBlJykgfHwgJycpLnRvTG93ZXJDYXNlKCkuaW5kZXhPZigndGV4dC9odG1sJykgPj0gMDsKCiAgICAgICAgICBpZiAocmVzcG9uc2Uub2sgJiYgaXNTY29wZUhvbWUgJiYgaXNIdG1sKSB7CiAgICAgICAgICAgIGNvbnN0IGNhY2hlID0gYXdhaXQgY2FjaGVzLm9wZW4oQ0FDSEVfTkFNRSk7CiAgICAgICAgICAgIGF3YWl0IGNhY2hlLnB1dCgnLi9pbmRleC5odG1sJywgcmVzcG9uc2UuY2xvbmUoKSk7CiAgICAgICAgICB9CiAgICAgICAgICByZXR1cm4gcmVzcG9uc2U7CiAgICAgICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICAgIGNvbnN0IGNhY2hlZCA9IGF3YWl0IGNhY2hlcy5tYXRjaCgnLi9pbmRleC5odG1sJyk7CiAgICAgICAgICBpZiAoY2FjaGVkKSByZXR1cm4gY2FjaGVkOwogICAgICAgICAgcmV0dXJuIG5ldyBSZXNwb25zZSgn56a757q/57yT5a2Y5bCa5pyq5bCx57uq77yM6K+36IGU572R5omT5byA5LiA5qyh5ZCO5YaN6K+V44CCJywgewogICAgICAgICAgICBzdGF0dXM6IDUwNCwKICAgICAgICAgICAgc3RhdHVzVGV4dDogJ0dhdGV3YXkgVGltZW91dCcsCiAgICAgICAgICAgIGhlYWRlcnM6IHsgJ0NvbnRlbnQtVHlwZSc6ICd0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04JyB9CiAgICAgICAgICB9KTsKICAgICAgICB9CiAgICAgIH0pKCkKICAgICk7CiAgICByZXR1cm47CiAgfQoKICBldmVudC5yZXNwb25kV2l0aCgKICAgIChhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IGNhY2hlZCA9IGF3YWl0IGNhY2hlcy5tYXRjaChyZXF1ZXN0KTsKICAgICAgaWYgKGNhY2hlZCkgewogICAgICAgIGNvbnN0IHJlZnJlc2ggPSBmZXRjaChyZXF1ZXN0KQogICAgICAgICAgLnRoZW4oYXN5bmMgKHJlc3BvbnNlKSA9PiB7CiAgICAgICAgICAgIGlmICghcmVzcG9uc2UgfHwgIXJlc3BvbnNlLm9rKSByZXR1cm47CiAgICAgICAgICAgIGNvbnN0IGNhY2hlID0gYXdhaXQgY2FjaGVzLm9wZW4oQ0FDSEVfTkFNRSk7CiAgICAgICAgICAgIGF3YWl0IGNhY2hlLnB1dChyZXF1ZXN0LCByZXNwb25zZS5jbG9uZSgpKTsKICAgICAgICAgIH0pCiAgICAgICAgICAuY2F0Y2goKCkgPT4gdW5kZWZpbmVkKTsKICAgICAgICBldmVudC53YWl0VW50aWwocmVmcmVzaCk7CiAgICAgICAgcmV0dXJuIGNhY2hlZDsKICAgICAgfQogICAgICB0cnkgewogICAgICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2gocmVxdWVzdCk7CiAgICAgICAgaWYgKHJlc3BvbnNlICYmIHJlc3BvbnNlLm9rKSB7CiAgICAgICAgICBjb25zdCBjYWNoZSA9IGF3YWl0IGNhY2hlcy5vcGVuKENBQ0hFX05BTUUpOwogICAgICAgICAgYXdhaXQgY2FjaGUucHV0KHJlcXVlc3QsIHJlc3BvbnNlLmNsb25lKCkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzcG9uc2U7CiAgICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgcmV0dXJuIFJlc3BvbnNlLmVycm9yKCk7CiAgICAgIH0KICAgIH0pKCkKICApOwp9KTsKCi8qIOS4u+e6v+eoi+eCueWHu+KAnOWIt+aWsOKAneWQju+8jOiuqeetieW+heS4reeahOaWsOeJiOacrOeri+WNs+aOpeeuoemhtemdouOAggogKiDlv4XpobvmlL7lnKjmnIDlpJblsYLvvIzkuI3og73ljIXlnKggaW5zdGFsbCAvIGZldGNoIOetieS6i+S7tuWHveaVsOmHjOOAgiAqLwpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ21lc3NhZ2UnLCAoZXZlbnQpID0+IHsKICBpZiAoZXZlbnQuZGF0YSAmJiBldmVudC5kYXRhLnR5cGUgPT09ICdTS0lQX1dBSVRJTkcnKSB7CiAgICBzZWxmLnNraXBXYWl0aW5nKCk7CiAgfQp9KTsK
+/* 广东高职高考 3+证书学习 —— 可选离线缓存 Service Worker
+ * 缓存策略：
+ *  - 页面导航：网络优先，失败时回退到缓存的 index.html
+ *  - 静态资源：缓存优先，后台静默更新
+ *  - 只处理同源 GET 请求；其它请求完全不干预
+ * 注册失败不会影响应用主功能。
+ * 更新版本时只需修改 CACHE_NAME 的版本号。
+ */
+'use strict';
+
+const CACHE_NAME = 'gd3z-study-v1.2.0';
+const CACHE_PREFIX = 'gd3z-study-';
+const APP_SHELL = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './icons/icon-180.png',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/icon-maskable-512.png'
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches
+      .open(CACHE_NAME)
+      .then((cache) =>
+        cache
+          .addAll(APP_SHELL)
+          .then(() => cache.match('./index.html'))
+          .then((cached) => {
+            if (!cached) throw new Error('app shell 自检失败：index.html 不在缓存中');
+          })
+          .catch((error) => {
+            console.error('[3+证书] Service Worker 安装失败，将保留旧版本：', error);
+            throw error;
+          })
+      )
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) =>
+        Promise.all(
+          keys
+            .filter((key) => key.indexOf(CACHE_PREFIX) === 0 && key !== CACHE_NAME)
+            .map((key) => caches.delete(key))
+        )
+      )
+      .then(() => self.clients.claim())
+      .catch((error) => {
+        console.error('[3+证书] Service Worker 激活清理失败：', error);
+      })
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const request = event.request;
+  if (request.method !== 'GET') return;
+  // 视频与内嵌播放器可能来自跨域 CDN，交给浏览器直接请求，不走缓存拦截。
+  if (request.destination === 'video' || request.destination === 'iframe') return;
+
+  let url;
+  try {
+    url = new URL(request.url);
+  } catch (error) {
+    return;
+  }
+  if (url.origin !== self.location.origin) return;
+
+  if (request.mode === 'navigate') {
+    event.respondWith(
+      (async () => {
+        try {
+          const response = await fetch(request);
+          const responseUrl = new URL(response.url, self.location.href);
+          const scopeUrl = new URL('./', self.location.href);
+          const isScopeHome =
+            responseUrl.origin === self.location.origin &&
+            (responseUrl.pathname === scopeUrl.pathname ||
+              responseUrl.pathname === new URL('index.html', scopeUrl).pathname);
+          const isHtml = (response.headers.get('content-type') || '').toLowerCase().indexOf('text/html') >= 0;
+
+          if (response.ok && isScopeHome && isHtml) {
+            const cache = await caches.open(CACHE_NAME);
+            await cache.put('./index.html', response.clone());
+          }
+          return response;
+        } catch (error) {
+          const cached = await caches.match('./index.html');
+          if (cached) return cached;
+          return new Response('离线缓存尚未就绪，请联网打开一次后再试。', {
+            status: 504,
+            statusText: 'Gateway Timeout',
+            headers: { 'Content-Type': 'text/plain; charset=utf-8' }
+          });
+        }
+      })()
+    );
+    return;
+  }
+
+  event.respondWith(
+    (async () => {
+      const cached = await caches.match(request);
+      if (cached) {
+        const refresh = fetch(request)
+          .then(async (response) => {
+            if (!response || !response.ok) return;
+            const cache = await caches.open(CACHE_NAME);
+            await cache.put(request, response.clone());
+          })
+          .catch(() => undefined);
+        event.waitUntil(refresh);
+        return cached;
+      }
+      try {
+        const response = await fetch(request);
+        if (response && response.ok) {
+          const cache = await caches.open(CACHE_NAME);
+          await cache.put(request, response.clone());
+        }
+        return response;
+      } catch (error) {
+        return Response.error();
+      }
+    })()
+  );
+});
+
+/* 主线程点击“刷新”后，让等待中的新版本立即接管页面。
+ * 必须放在最外层，不能包在 install / fetch 等事件函数里。 */
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
